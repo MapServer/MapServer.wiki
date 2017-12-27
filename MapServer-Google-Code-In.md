@@ -8,9 +8,9 @@ A page for the Google Code-In initiative (28 November to January 18).
 
 # <a name="logo"> Design a laptop sticker
 
-* *student name:*
-* *submission:*
-* *description/vision:*
+* *student name:Jayasahan Hansana
+* *submission:https://codein.withgoogle.com/serve/6589198549123072/
+* *description/vision:I have seen the map server is fast as a horse.So i insert a horse to show that how fast is map server.For full image,open the document on Inkscape
 
 ---
 
