@@ -68,8 +68,7 @@ A page for the Google Code-In initiative (28 November to January 18).
 # <a name="ms4w"> Task: Install MS4W
 
 * *student name:*
-* *submission:*
-* *description:*
+* *submission:* (link to screenshot)
 
 # <a name="bug"> Fix any bug in the issue tracker
 
