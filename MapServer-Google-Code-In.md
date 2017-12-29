@@ -77,8 +77,8 @@ A page for the Google Code-In initiative (28 November to January 18).
 
 ---
 
-* *student name:* 
-* *submission:* (Link to Screenshot)
+* *student name:* Sai Harsha
+* *submission:* [Link to Screenshot](https://docs.google.com/document/d/1TqB851AFzljng1wMDvjjaY5J9Xk-cuzjCb8S-lvhno0/edit?usp=drivesdk)
 
 # <a name="bug"> Fix any bug in the issue tracker
 
