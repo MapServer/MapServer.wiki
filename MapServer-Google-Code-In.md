@@ -80,6 +80,13 @@ A page for the Google Code-In initiative (28 November to January 18).
 * *student name:* Sai Harsha
 * *submission:* [Link to Screenshot](https://docs.google.com/document/d/1TqB851AFzljng1wMDvjjaY5J9Xk-cuzjCb8S-lvhno0/edit?usp=drivesdk)
 
+---
+
+* *student name:* Ruchi Tilva
+* *submission:* [Link to Screenshot] (https://docs.google.com/drawings/d/1wrIU70Zv0bgypxBEP2mXYxGFG3-I7HtS9YpxUyVWBqQ/edit?usp=sharing)
+
+---
+
 # <a name="bug"> Fix any bug in the issue tracker
 
 * *student name:* Jerry Huang
