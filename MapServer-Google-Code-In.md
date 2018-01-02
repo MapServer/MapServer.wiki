@@ -83,12 +83,12 @@ A page for the Google Code-In initiative (28 November to January 18).
 ---
 
 * *student name:* Ruchi Tilva
-* *submission:* [Link to Screenshot] (https://docs.google.com/drawings/d/1wrIU70Zv0bgypxBEP2mXYxGFG3-I7HtS9YpxUyVWBqQ/edit?usp=sharing)
+* *submission:* [Link to Screenshot](https://docs.google.com/drawings/d/1wrIU70Zv0bgypxBEP2mXYxGFG3-I7HtS9YpxUyVWBqQ/edit?usp=sharing)
 
 ---
 
 * *student name:* Fida Aslam
-* *submission:* [Link to Screenshot] (https://drive.google.com/file/d/1y8y1tlVP-GWIOu_dEdxLBQwobg418ufu/view?usp=sharing)
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1y8y1tlVP-GWIOu_dEdxLBQwobg418ufu/view?usp=sharing)
 
 ---
 
