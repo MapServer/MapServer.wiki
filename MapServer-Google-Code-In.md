@@ -87,6 +87,12 @@ A page for the Google Code-In initiative (28 November to January 18).
 
 ---
 
+* *student name:* Fida Aslam
+* *submission:* [Link to Screenshot] (https://drive.google.com/file/d/1y8y1tlVP-GWIOu_dEdxLBQwobg418ufu/view?usp=sharing)
+
+---
+
+
 # <a name="bug"> Fix any bug in the issue tracker
 
 * *student name:* Jerry Huang
