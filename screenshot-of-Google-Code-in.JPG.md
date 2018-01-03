@@ -1,1 +1,1 @@
-![[screenshot of Google Code in.JPG]]([screenshot of Google Code in.JPG])
+![](https://drive.google.com/file/d/1lfFHnI1NW0cRnOjn8s5qfvqQHMMgEgDf/view?usp=sharing)
