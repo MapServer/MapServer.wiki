@@ -127,7 +127,4 @@ A page for the Google Code-In initiative (28 November to January 18).
 * *submission:* [Link To Change](https://github.com/mapserver/docs/pull/224)
 * *description:* Multiple URL/spelling fixes
 
-# <a name="logo"> Add yourself to the Osgeo member map
-student name: Bhuvan Hawargi
-* submission: [link to screenshot](https://drive.google.com/file/d/1xMHtan-HabWcCJx4i3hKoQmgttV_J0T2/view?usp=sharing)
 ---
