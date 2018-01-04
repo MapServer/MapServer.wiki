@@ -72,6 +72,9 @@ A page for the Google Code-In initiative (28 November to January 18).
 
 # <a name="ms4w"> Task: Install MS4W
 
+* *student name:* Sanyam Punia
+* *submission:* [Link to Screenshot](https://drive.google.com/open?id=1ZRnxSB93eWtyKoomEpf8-LNmxkpjCTS2)
+
 * *student name:* Nayana Vallamkondu
 * *submission:* [Link to Screenshot](https://docs.google.com/document/d/1pCSu3e93oePQMVxUgW00zqbaEy4plr5e1kFFxE9Uahw/edit?usp=sharing)
 
