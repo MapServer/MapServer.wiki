@@ -3,7 +3,7 @@ A page for the Google Code-In initiative (28 November to January 18).
 **CONTENTS**
 * [Task: Design a laptop sticker](#logo)
 * [Task: Make a MapServer Promotion Video](#video)
-* [Task: Install MS4W](#ms4w)
+* [Task: Install MS4W & take Screenshot](#ms4w)
 * [Task: Make a Tutorial video for MS4W](#ms4w-video)
 * [Task: Fix any bug in the issue tracker](#bug)
 
@@ -49,7 +49,7 @@ A page for the Google Code-In initiative (28 November to January 18).
 * submission: [link to design](https://lut.im/R4A3qvw62y/t5K1esCxe7hZ1Myh.svg)
 * description/vision: A simple I <3 MAPS design. The font is Futura, as used in the official logo, except for a custom glyph for the `I` to distinguish it from an `l`.
 
-# <a name="video"> Task: Make a Promotion Video
+# <a name="video"> Task: Make a MapServer Promotion Video
 
 * *student name: Ohm Omar
 * *submission: [Link To Video](https://www.youtube.com/watch?v=7UEI-OX0Kk8&t=6s)
@@ -71,7 +71,7 @@ A page for the Google Code-In initiative (28 November to January 18).
 * Submission: [Link To Video](https://youtu.be/iCRgcmJRUB8)
 * Description/Vision: This Video contains MapServer features and it's Project History :)
 
-# <a name="ms4w"> Task: Install MS4W
+# <a name="ms4w"> Task: Install MS4W & take Screenshot
 
 * *student name:* Nayana Vallamkondu
 * *submission:* [Link to Screenshot](https://docs.google.com/document/d/1pCSu3e93oePQMVxUgW00zqbaEy4plr5e1kFFxE9Uahw/edit?usp=sharing)
