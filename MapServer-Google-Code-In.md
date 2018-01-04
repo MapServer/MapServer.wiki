@@ -73,7 +73,7 @@ A page for the Google Code-In initiative (28 November to January 18).
 ---
 
 * *student name:* Prakhar Tibrewal
-* *submission:* [Link to Screenshot](https://photos.google.com/photo/AF1QipOCuwnXQYFuizsXm-nDYKHIBnaYQhzue6z-Wx43)
+* *submission:* [Link to Screenshot](https://photos.app.goo.gl/zHCkTmRg7mtsJkB63)
 
 ---
 
