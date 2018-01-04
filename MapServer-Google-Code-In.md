@@ -117,6 +117,8 @@ A page for the Google Code-In initiative (28 November to January 18).
 * *student name:* Sunveer Singh
 * *submission:* [Link To Change](https://github.com/mapserver/docs/pull/205)
 * *description:* Logical expressions Documentation was wrong so i corrected it
-
-
+---
+* *student name:* Jerry Huang
+* *submission:* [Link To Change](https://github.com/mapserver/docs/pull/224)
+* *description:* Multiple URL/spelling fixes
 ---
