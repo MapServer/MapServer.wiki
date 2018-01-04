@@ -106,7 +106,7 @@ A page for the Google Code-In initiative (28 November to January 18).
 
 ---
 * *student name:* Vedang Injal
-* *submission:* [jpeg](https://drive.google.com/file/d/1lfFHnI1NW0cRnOjn8s5qfvqQHMMgEgDf/view?usp=sharing) 
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1lfFHnI1NW0cRnOjn8s5qfvqQHMMgEgDf/view?usp=sharing) 
 ---
 # <a name="bug"> Fix any bug in the issue tracker
 
