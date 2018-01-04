@@ -121,7 +121,7 @@ A page for the Google Code-In initiative (28 November to January 18).
 # <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
 
 * *student name:* 
-* *submission:* [Link to Screenshot]
+* *submission:* [Link to Video]
 
 # <a name="bug"> Fix any bug in the issue tracker
 
