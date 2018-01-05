@@ -129,10 +129,14 @@ A page for the Google Code-In initiative (28 November to January 18).
 * *student name:* Sanyam Punia
 * *submission:* [Link to Screenshot](https://drive.google.com/open?id=1ZRnxSB93eWtyKoomEpf8-LNmxkpjCTS2) 
 
+---
+
 # <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
 
 * *student name:* Nayana Vallamkondu 
-* *submission:* [Link to Video] (https://youtu.be/eLRvKgLTxEY)
+* *submission:* [Link to Video](https://youtu.be/eLRvKgLTxEY)
+
+---
 
 # <a name="bug"> Fix any bug in the issue tracker
 
