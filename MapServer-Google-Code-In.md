@@ -79,6 +79,11 @@ A page for the Google Code-In initiative (28 November to January 18).
 
 # <a name="ms4w"> Task: Install MS4W & take Screenshot
 
+* *student name:* Aditya Thapa
+* *submission:* [Link to Screenshot](https://i.imgur.com/1XG5KP6.png)
+
+---
+
 * *student name:* Nayana Vallamkondu
 * *submission:* [Link to Screenshot](https://docs.google.com/document/d/1pCSu3e93oePQMVxUgW00zqbaEy4plr5e1kFFxE9Uahw/edit?usp=sharing)
 
