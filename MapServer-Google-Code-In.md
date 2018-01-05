@@ -82,6 +82,8 @@ A page for the Google Code-In initiative (28 November to January 18).
 * *student name:* Gaurang Bharti
 * *submission:* [Link to Screenshot](https://drive.google.com/file/d/1sHV-PN84IvOa8z869JfRhiOl_lLgR2BO/view?usp=sharing)
 
+---
+
 * *student name:* Aditya Thapa
 * *submission:* [Link to Screenshot](https://i.imgur.com/1XG5KP6.png)
 
