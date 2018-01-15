@@ -212,18 +212,15 @@
 ---
 
 # <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
+
 * *student name:* sivashankar
 * *submission:*[Link to video](https://www.youtube.com/watch?v=INjKjORo1IM&feature=youtu.be)
 ---
-# <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
+
 * *student name:* Aditi Jain
-* *submission:*[Link to video](# <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
+* *submission:*[Link to video](https://youtu.be/g72ywcisJwE)
 ---
 
-* *student name:* sivashankar
-* *submission:*[Link to video](https://youtu.be/g72ywcisJwE)
----)
----
 * *student name:* Nayana Vallamkondu 
 * *submission:* [Link to Video](https://youtu.be/eLRvKgLTxEY)
 
