@@ -204,7 +204,7 @@
 * *student name:* Pranav Bhoopala
 * *submission:* [Link to Screenshot](https://drive.google.com/file/d/1Ip-w_Mz_RBuxbhb3BgyJHsDUQasnr7Pm/view?usp=sharing)
 ---
-* *student name*Adil Salim
+* *student name* Adil Salim
 * *submission:*[Link to screenshot](https://drive.google.com/open?id=15E8njpvNeG1Fw-OL1iarw31leqhKrwx2)
 ---
 
