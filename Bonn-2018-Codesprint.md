@@ -11,6 +11,7 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + AppVeyor build for MapCache
 + Mapfile syntax review and cleanup (see http://osgeo-org.1560.x6.nabble.com/Mapfile-keywords-questions-td5325378.html)
 + msautotest review and possible compatibility with Python3 and pytest
++ mapscript Python3 support - see https://github.com/mapserver/mapserver/pull/5290 and https://github.com/mapserver/mapserver/issues/4748
 
 
 
