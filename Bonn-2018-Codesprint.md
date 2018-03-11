@@ -1,7 +1,10 @@
 This page can be used to list ideas for the upcoming Bonn code sprint (see https://wiki.osgeo.org/wiki/OSGeo_Code_Sprint_2018).
 
 + 7.2 release plans
-
++ MapCache FastCGI build for IIS / Windows
++ AppVeyor build for MapCache
++ Mapfile syntax review and cleanup (see http://osgeo-org.1560.x6.nabble.com/Mapfile-keywords-questions-td5325378.html)
++ msautotest review and possible compatibility with Python3 and pytest
 
 
 
