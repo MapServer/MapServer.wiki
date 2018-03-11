@@ -4,6 +4,7 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 
 + PSC meeting?
 + 7.2 release plans
++ MapServer sponsorship options / discussions
 
 ## Development
 
