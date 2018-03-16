@@ -14,6 +14,6 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + msautotest review and possible compatibility with Python3 and pytest
 + mapscript Python3 support - see https://github.com/mapserver/mapserver/pull/5290 and https://github.com/mapserver/mapserver/issues/4748
 + [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
-+ WCS INSPIRE Download Service support
++ [RFC120](http://mapserver.org/development/rfc/ms-rfc-120.html) WCS INSPIRE Download Service support
 
 
