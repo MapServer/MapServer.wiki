@@ -15,5 +15,9 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + mapscript Python3 support - see https://github.com/mapserver/mapserver/pull/5290 and https://github.com/mapserver/mapserver/issues/4748
 + [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
 + [RFC120](http://mapserver.org/development/rfc/ms-rfc-120.html) WCS INSPIRE Download Service support
++ Pull request review:
+  + https://github.com/mapserver/mapserver/pull/5561 - Python 3 support for MapScript
+  + https://github.com/mapserver/mapserver/pull/5547 - WMS 1.3 Client Support
+
 
 
