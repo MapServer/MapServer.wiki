@@ -19,5 +19,12 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
   + https://github.com/mapserver/mapserver/pull/5561 - Python 3 support for MapScript
   + https://github.com/mapserver/mapserver/pull/5547 - WMS 1.3 Client Support
 
+## Update
+
++ MapCache FastCGI build for IIS / Windows - completed :)
++ AppVeyor build for MapCache - see https://github.com/mapserver/mapcache/pull/178
++ Python MapScript unit tests added to Appveyor - see https://github.com/mapserver/mapserver/pull/5569
+
+
 
 
