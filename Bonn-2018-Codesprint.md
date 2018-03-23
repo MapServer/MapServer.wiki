@@ -34,6 +34,16 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + Python MapScript unit tests added to Appveyor - see https://github.com/mapserver/mapserver/pull/5569
 + Request for ownership of the Mapscript PyPi name - see https://lists.osgeo.org/pipermail/mapserver-dev/2018-March/015368.html
 
+## Attendees
+
+Attendees with MapServer links:
+
++ @geographika
++ @hobu
++ @msmitherdc
++ @rouault
++ @Schpidi
++ @tomkralidis
 
 ![Basecamp](https://pbs.twimg.com/media/DYvqkE6XkAIN2L2.jpg:large)
 
