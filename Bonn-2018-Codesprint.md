@@ -28,3 +28,5 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + [RFC120](http://mapserver.org/development/rfc/ms-rfc-120.html) WCS INSPIRE Download Service support completed! See https://github.com/mapserver/mapserver/pull/5571
 + Request for ownership of the Mapscript PyPi name - see https://lists.osgeo.org/pipermail/mapserver-dev/2018-March/015368.html
 
+![Basecamp](https://pbs.twimg.com/media/DYvqkE6XkAIN2L2.jpg:large)
+
