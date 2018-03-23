@@ -6,7 +6,7 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + 7.2 release plans
 + MapServer sponsorship options / discussions
 
-## Development
+## Development Plan
 
 + MapCache FastCGI build for IIS / Windows
 + AppVeyor build for MapCache
@@ -19,12 +19,12 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
   + https://github.com/mapserver/mapserver/pull/5561 - Python 3 support for MapScript
   + https://github.com/mapserver/mapserver/pull/5547 - WMS 1.3 Client Support
 
-## Update
+## Achievements
 
 + MapCache FastCGI build for IIS / Windows - completed :)
 + AppVeyor build for MapCache - see https://github.com/mapserver/mapcache/pull/178
 + Python MapScript unit tests added to Appveyor - see https://github.com/mapserver/mapserver/pull/5569
 + Reviewed the Python3 MapScript pull request - https://github.com/mapserver/mapserver/pull/5561 - looks good to accept!
-
++ [RFC120](http://mapserver.org/development/rfc/ms-rfc-120.html) WCS INSPIRE Download Service support completed! See https://github.com/mapserver/mapserver/pull/5568
 
 
