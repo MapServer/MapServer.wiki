@@ -24,7 +24,7 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + MapCache FastCGI build for IIS / Windows - completed :)
 + AppVeyor build for MapCache - see https://github.com/mapserver/mapcache/pull/178
 + Python MapScript unit tests added to Appveyor - see https://github.com/mapserver/mapserver/pull/5569
-
++ Reviewed the Python3 MapScript pull request - https://github.com/mapserver/mapserver/pull/5561 - looks good to accept!
 
 
 
