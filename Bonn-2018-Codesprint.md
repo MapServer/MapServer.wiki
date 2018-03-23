@@ -26,5 +26,5 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + Python MapScript unit tests added to Appveyor - see https://github.com/mapserver/mapserver/pull/5569
 + Reviewed the Python3 MapScript pull request - https://github.com/mapserver/mapserver/pull/5561 - looks good to accept!
 + [RFC120](http://mapserver.org/development/rfc/ms-rfc-120.html) WCS INSPIRE Download Service support completed! See https://github.com/mapserver/mapserver/pull/5571
-
++ Request for ownership of the Mapscript PyPi name - see https://lists.osgeo.org/pipermail/mapserver-dev/2018-March/015368.html
 
