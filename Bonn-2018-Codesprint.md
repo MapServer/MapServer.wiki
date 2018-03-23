@@ -27,6 +27,7 @@ This page can be used to list ideas for the upcoming Bonn code sprint (see https
 + Reviewed the Python3 MapScript pull request - https://github.com/mapserver/mapserver/pull/5561 - looks good to accept!
 + [RFC120](http://mapserver.org/development/rfc/ms-rfc-120.html) WCS INSPIRE Download Service support completed! See https://github.com/mapserver/mapserver/pull/5571
 + Request for ownership of the Mapscript PyPi name - see https://lists.osgeo.org/pipermail/mapserver-dev/2018-March/015368.html
++ WMS 1.3 client code reviewed and added https://github.com/mapserver/mapserver/pull/5547
 
 ![Basecamp](https://pbs.twimg.com/media/DYvqkE6XkAIN2L2.jpg:large)
 
