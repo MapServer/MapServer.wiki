@@ -23,3 +23,7 @@ http://lists.osgeo.org/pipermail/mapserver-dev/2018-April/thread.html for more d
 + [Fix Python3 syntax issues in Python tests](https://github.com/mapserver/mapserver/pull/5572)
 + [Fixing MapScript unit tests for Python2](https://github.com/mapserver/mapserver/pull/5569)
 + [Add MapScript support for Python 3.x](https://github.com/mapserver/mapserver/pull/5561)
+
+## Possible Tasks
+
+- PEP8 compliance of all Python code (similar to suggested for GDAL at https://lists.osgeo.org/pipermail/gdal-dev/2018-April/048381.html)
