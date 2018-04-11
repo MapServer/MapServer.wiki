@@ -30,6 +30,7 @@ e.g. 7.0.7a1, 7.0.7rc1, 7.0.7, 7.0.7.post1 etc.
 ## Possible Tasks
 
 - PEP8 compliance of all Python code (similar to suggested for GDAL at https://lists.osgeo.org/pipermail/gdal-dev/2018-April/048381.html)
+- Update python/CMakeLists.txt to use SWIG_ADD_MODULE. Currently warnings about SWIG_ADD_LIBRARY is deprecated.  Use SWIG_ADD_LIBRARY instead (for CMake 3.8+ - see https://cmake.org/cmake/help/v3.8/release/3.8.html). 
 
 ## Related Pull Requests
 
