@@ -13,7 +13,7 @@ http://lists.osgeo.org/pipermail/mapserver-dev/2018-April/thread.html for more d
 - [ ] Update setup.py 
 - [ ] Update README.txt
 - [ ] Create wheels for MS 7.0.7 and upload to PyPI
-- [ ] Update C# MapScript to build with SWIG 3.x. See [SWIG 3 and C# Bindings not compiling](https://github.com/mapserver/mapserver/issues/5575)
+- [ ] Update C# MapScript to build with SWIG 3.x. See [SWIG 3 and C# Bindings not compiling](https://github.com/mapserver/mapserver/issues/5575) and [WIP Pull Request](https://github.com/mapserver/mapserver/pull/5583)
 - [ ] Update Python MapScript examples
 - [ ] Update Python MapScript documentation
 - [ ] Update generic MapScript API documentation
