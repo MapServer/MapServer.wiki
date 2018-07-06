@@ -52,8 +52,8 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----
     
  * site: [Géo-Inondations](https://geoinondations.gouv.qc.ca/)
- * description: This web application adapted for mobile (responsive) brings together in a single window the main geographic information on the flood prone areas in Quebec, as well as the history of flooded areas. The data (flood plain, historical major flood, satellite imagery) presented in WMS in Geo-Inondations comes primarily from the Quebec government and its municipalities.
- * specs: MapServer 7.0.4, PostGIS, MapCache, OpenLayers 4, Angular 5, Material and NodeJS.
+ * description: This web application adapted for mobile (responsive) brings together in a single window the main geographic information on the flood prone areas in Quebec, as well as the history of flooded areas. The data (flood plain, historical major flood, satellite imagery) presented in WMS in Geo-Inondations comes primarily from the Quebec government and its municipalities. Based on FOSS4G [igo2-lib](https://github.com/infra-geo-ouverte/igo2-lib) 
+ * specs: MapServer 7.0.4, OpenLayers 4, Angular 5, Material, PostGIS, MapCache and NodeJS.
  * contact: GEOMSP geomsp@msp.gouv.qc.ca
 
 ----                                                                         
