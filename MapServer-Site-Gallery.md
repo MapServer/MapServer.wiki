@@ -50,7 +50,13 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * contact: Michael Billmire <mgbillmi@mtu.edu>
 
 ----
-                                                                           
+    
+ * site: [Géo-Inondations](https://geoinondations.gouv.qc.ca/)
+ * description: This web application adapted for mobile (responsive) brings together in a single window the main geographic information on the flood prone areas in Quebec, as well as the history of flooded areas. The data (flood plain, historical major flood, satellite imagery) presented in WMS in Geo-Inondations comes primarily from the Quebec government and its municipalities.
+ * specs: MapServer 7.0.4, PostGIS, MapCache, OpenLayers 4, Angular 5, Material and NodeJS.
+ * contact: GEOMSP geomsp@msp.gouv.qc.ca
+
+----                                                                         
  * site: [GeoMapFish](http://geomapfish.org)
  * description: Lists several example MapServer-based applications
  * specs: MapServer 7.0, OpenLayers 2.6 with CGXP or OpenLayers 3.x with nGeo (AngularJs)
@@ -71,13 +77,6 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * contact: Sven Schroeter  <schroeter@netgis.de>
 
 ----    
- 
- * site: [Géo-Inondations](https://geoinondations.gouv.qc.ca/)
- * description: This web application adapted for mobile (responsive) brings together in a single window the main geographic information on the flood prone areas in Quebec, as well as the history of flooded areas. The data (flood plain, historical major flood, satellite imagery) presented in WMS in Geo-Inondations comes primarily from the Quebec government and its municipalities.
- * specs: MapServer 7.0.4, PostGIS, MapCache, OpenLayers 4, Angular 5, Material and NodeJS.
- * contact: GEOMSP geomsp@msp.gouv.qc.ca
-
----- 
 
 * site: [Internet Map Services City of Munich](http://maps.muenchen.de)
 * description: Internet maps of the administration of the City of Munich. This is a collection of 25+ maps of various aspects of the city (city plan, cycling lanes, groundwater etc.) The interface is in German, the links "Karte >" lead to the maps
