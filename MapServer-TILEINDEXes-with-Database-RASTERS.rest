@@ -10,6 +10,10 @@ In Postgres a  TILEINDEX view is required and can be created as follows:-
 
 ::
 
+For Postgres you may want to create a `service file
+<https://www.postgresql.org/docs/current/static/libpq-pgservice.html>`_ instead of storing every parameter (including the password). i.e. :code:`SELECT 'PG:dbname=DATABASE service=SERVICE schema=...`. Note that you still need to specify :code:`dbname` ahead of :code:`service` because of this `outstanding issue
+<https://trac.osgeo.org/gdal/ticket/6910>`_ in GDAL.
+
 In Oracle, you'll want to create the TILEINDEX as a view to the GEORASTER table of interest.                                                                                                     
                                                                                                                                                                                                  
 
