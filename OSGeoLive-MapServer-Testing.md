@@ -1,6 +1,4 @@
-[OSGeoLive](https://live.osgeo.org) is a self-contained bootable DVD, USB thumb drive or Virtual Machine based on Lubuntu. MapServer is one of the preinstalled applications. 
-
-An [Overview](https://live.osgeo.org/en/overview/mapserver_overview.html) page is available as well as a [Quickstart Guide](https://live.osgeo.org/en/quickstart/mapserver_quickstart.html). 
+[OSGeoLive](https://live.osgeo.org) is a self-contained bootable DVD, USB thumb drive or Virtual Machine based on Lubuntu. MapServer is one of the preinstalled applications. An [Overview](https://live.osgeo.org/en/overview/mapserver_overview.html) page is available as well as a [Quickstart Guide](https://live.osgeo.org/en/quickstart/mapserver_quickstart.html). 
 
 This wiki page includes notes on testing that MapServer works correctly on a new release. The first step is to manually run through the quickstart guide. 
 
