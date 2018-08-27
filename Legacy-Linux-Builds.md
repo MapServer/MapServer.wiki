@@ -1,4 +1,4 @@
-This page outlines some of the difficulties in trying to compile MapServer on older versions on Linux. 
+This page outlines some of the difficulties in trying to compile MapServer 7.2 on older versions on Linux. 
 
 ## Centos6
 
@@ -52,3 +52,17 @@ Trying to compile with this and MapServer 7.2 results in the following error:
 
 ## Centos5
 
+### CMake
+
+The default version is 2.6. This is currently also listed as the minimum version required to build MapServer 7.2 at https://github.com/mapserver/mapserver/blob/branch-7-2/CMakeLists.txt
+
+Trying to configure with CMake results in:
+
+```
+CMake Error at CMakeLists.txt:1039 (export):
+  export Unknown arguments.
+```
+
+CMake 2.8 can be installed using ```yum install -y cmake28``` and overcomes this problem. 
+
+  
