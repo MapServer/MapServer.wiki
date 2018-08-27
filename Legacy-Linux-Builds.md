@@ -16,6 +16,39 @@ Trying to compile with 1.8.8 results in the following errors (and several other 
        return CAIRO_OPERATOR_MULTIPLY;
               ^~~~~~~~~~~~~~~~~~~~~~~
 ```
+From https://forum.kde.org/viewtopic.php?f=269&t=114120:
+
+> go to http://cairographics.org/releases/ and download a recent pixman and cairo.
+> Build both and try to build frei0r (rerun build-kdenlive.sh if you use this script).
+> I have used http://cairographics.org/releases/pixman-0.30.2.tar.gz and http://cairographics.org/releases/cairo-1.12.0.tar.gz and it solved the problem.
+
+### GDAL
+
+The default version installed on Centos6 is 1.7.3-15.el6
+Trying to compile with this and MapServer 7.2 results in the following error:
+
+```
+[ 76%] Building CXX object CMakeFiles/mapserver.dir/mapogr.cpp.o
+/mapserver-build/mapserver/mapogr.cpp: In function ‘msOGRFileInfo* msOGRFileOpen(layerObj*, const char*)’:
+/mapserver-build/mapserver/mapogr.cpp:1354:20: error: ‘OGR_L_GetName’ was not declared in this scope
+                    OGR_L_GetName(hLayer), OGR_L_GetGeometryColumn(hLayer));
+                    ^~~~~~~~~~~~~
+/mapserver-build/mapserver/mapogr.cpp:1354:20: note: suggested alternative: ‘OGR_Dr_GetName’
+                    OGR_L_GetName(hLayer), OGR_L_GetGeometryColumn(hLayer));
+                    ^~~~~~~~~~~~~
+                    OGR_Dr_GetName
+/mapserver-build/mapserver/mapogr.cpp: In function ‘int msOGRFileWhichShapes(layerObj*, rectObj, msOGRFileInfo*)’:
+/mapserver-build/mapserver/mapogr.cpp:2200:33: error: ‘OGR_L_GetGeomType’ was not declared in this scope
+                                 OGR_L_GetGeomType( psInfo->hLayer ) != wkbNone;
+                                 ^~~~~~~~~~~~~~~~~
+/mapserver-build/mapserver/mapogr.cpp:2200:33: note: suggested alternative: ‘OGR_FD_GetGeomType’
+                                 OGR_L_GetGeomType( psInfo->hLayer ) != wkbNone;
+                                 ^~~~~~~~~~~~~~~~~
+                                 OGR_FD_GetGeomType
+/mapserver-build/mapserver/mapogr.cpp:2560:13: error: ‘OGR_L_GetGeomType’ was not declared in this scope
+         if( OGR_L_GetGeomType( psInfo->hLayer ) != wkbNone && bIsValidRect ) {
+             ^~~~~~~~~~~~~~~~~
+```
 
 ## Centos5
 
