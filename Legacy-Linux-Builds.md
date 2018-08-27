@@ -52,6 +52,8 @@ Trying to compile with this and MapServer 7.2 results in the following error:
 
 ## Centos5
 
+Repository for packages: http://vault.centos.org/5.11/os/x86_64/CentOS/
+
 ### CMake
 
 The default version is 2.6. This is currently also listed as the minimum version required to build MapServer 7.2 at https://github.com/mapserver/mapserver/blob/branch-7-2/CMakeLists.txt
@@ -65,4 +67,35 @@ CMake Error at CMakeLists.txt:1039 (export):
 
 CMake 2.8 can be installed using ```yum install -y cmake28``` and overcomes this problem. 
 
-  
+### Cairo
+
+Version 1.2.4 (```libcairo2-dev```) is available and results in the same errors as above for Cairo 1.8.8. 
+
+```
+
+/mapserver-build/mapserver/mapcairo.c: In function ‘ms2cairo_compop’:
+/mapserver-build/mapserver/mapcairo.c:809:14: error: ‘CAIRO_OPERATOR_MULTIPLY’ undeclared (first use in this function)
+       return CAIRO_OPERATOR_MULTIPLY;
+```
+
+### GEOS
+
+```yum info geos``` - v2.2.3. This results in the following errors (and plenty more):
+
+```
+/mapserver-build/mapserver/mapgeos.c:421:3: warning: implicit declaration of function ‘GEOSGetNumGeometries_r’ [-Wimplicit-function-declaration]
+   numPoints = GEOSGetNumGeometries_r(handle,g); /* each geometry has 1 point */
+   ^
+/mapserver-build/mapserver/mapgeos.c:434:5: warning: implicit declaration of function ‘GEOSGetGeometryN_r’ [-Wimplicit-function-declaration]
+     point = (GEOSGeom) GEOSGetGeometryN_r(handle,g, i);
+     ^
+/mapserver-build/mapserver/mapgeos.c:434:13: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+     point = (GEOSGeom) GEOSGetGeometryN_r(handle,g, i);
+             ^
+/mapserver-build/mapserver/mapgeos.c:435:14: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+     coords = (GEOSCoordSeq) GEOSGeom_getCoordSeq_r(handle,point);
+              ^
+/mapserver-build/mapserver/mapgeos.c: In function ‘msGEOSGeometry2Shape_line’:
+/mapserver-build/mapserver/mapgeos.c:450:3: error: unknown type name ‘GEOSContextHandle_t’
+   GEOSContextHandle_t handle = msGetGeosContextHandle();
+```
