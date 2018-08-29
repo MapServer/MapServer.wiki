@@ -99,3 +99,8 @@ Version 1.2.4 (```libcairo2-dev```) is available and results in the same errors 
 /mapserver-build/mapserver/mapgeos.c:450:3: error: unknown type name ‘GEOSContextHandle_t’
    GEOSContextHandle_t handle = msGetGeosContextHandle();
 ```
+
+
+### Other Dependency Related Tickets
+
+https://github.com/mapserver/mapserver/issues/5644 - mapserver 7.2: libxml2 no longer optional #5644
