@@ -7,6 +7,14 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * description: Application launched in 2005 and updated regularly since then giving local citizens various transit and site information, performs routing requests through OSRM with OpenStreetMap data merged with official data, and displayed by MapServer with many thematic styles to choose from. There's also a mobile version available for Android and iOS that goes by the name "BA Cómo Llego" and has more than 1.5M downloads.
  * specs: MapServer 6.4.1, Bootstrap, Leaflet, PostGIS, OSRM, OpenStreetMap
  * contact: Pablo Cecconi [@pcecconi](https://github.com/pcecconi)
+
+---- 
+ 
+ * site: [Brazilian Army Geoportal](http://bdgex.eb.mil.br/)
+ * description: This site is the Geographic Service SDI. MapServer is used to display virtual mosaics of raster topographic charts, vector data and imagery. MapCache is used to speed up the navigation and OpenLayers with Bootstrap was used to make the mobile-friendly interface. PyCSW is used to catalog the products available for download. Custom code was written to add new data to each virtual mosaic.
+ * specs: MapServer, MapCache, PostGIS, Python-GDAL, OpenLayers, Bootstrap, JQuery
+ * contact: Support contact available on the site.
+
 ---- 
  
  * site: [Communauté d'Agglomération du Pays Chatellerauldais](http://carto.agglo-chatellerault.fr/)
@@ -159,4 +167,3 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * description: Website launched in mid-2007 for visualization and publishing of raster and vectorial geographic information of Jalisco, Mexico through OGC web services.
  * specs: MapServer, PHP MapScript, PostGIS
  * contact: Carlos Ruiz [https://www.linkedin.com/in/cruizch](https://www.linkedin.com/in/cruizch)
-
