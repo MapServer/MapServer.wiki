@@ -1,4 +1,4 @@
-### A page for the Google Code-In initiative (28 November to January 18).
+### A page for the 2017 Google Code-In initiative (28 November to January 18).
 
 **CONTENTS**
 * [Task: Design a laptop sticker](#logo)
