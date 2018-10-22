@@ -5,7 +5,7 @@
 * [Task: Make a MapServer Promotion Video](#video)
 * [Task: Install MS4W & take Screenshot](#ms4w)
 * [Task: Make a Tutorial video for MS4W](#ms4w-video)
-* [Task: Fix any bug in the issue tracker](#bug)
+* [Task: Fix any bug in the MapServer issue tracker](#bug)
 
 # <a name="logo"> Design a laptop sticker
 
