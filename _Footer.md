@@ -1,1 +1,1 @@
-![](https://2.bp.blogspot.com/-Kj8yoAaMk2M/W4W159_3kxI/AAAAAAAABsY/OqgKi70EppUyHprlkFUhjLAyMih3KCW1wCLcBGAs/s1600/GCI%2B-%2BVertical%2B-%2BGray%2BText%2B-%2BWhite%2BBG.png)
+![](https://mapserver.org/_static/banner.png)
