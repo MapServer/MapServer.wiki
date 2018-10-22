@@ -1,0 +1,217 @@
+### A page for the 2017 Google Code-In initiative (28 November to January 18).
+
+**CONTENTS**
+* [Task: Design a laptop sticker](#logo)
+* [Task: Make a MapServer Promotion Video](#video)
+* [Task: Install MS4W & take Screenshot](#ms4w)
+* [Task: Make a Tutorial video for MS4W](#ms4w-video)
+* [Task: Fix any bug in the issue tracker](#bug)
+
+# <a name="logo"> Design a laptop sticker
+
+* student name: Your name
+* submission: (point to sticker on Google Drive)
+* description/vision: your description and vision for the design
+
+# <a name="video"> Task: Make a MapServer Promotion Video
+
+* *student name: Ohm Omar
+* *submission: [Link To Video](https://www.youtube.com/watch?v=7UEI-OX0Kk8&t=6s)
+* *description/vision: MapServer,history,features,promotions
+
+---
+* student name: Sunveer Singh
+* submission: [Link To Video](https://youtu.be/EkPd2v22Vxk)
+* description/vision: As MapServer is fast so i decided to make the video fast!
+
+---
+
+* student name: Aryan Batheja
+* submission: [Link To Video](https://www.youtube.com/watch?v=Du0qIHYXmj4)
+* description/vision: history, features, steering committee, platforms
+
+---
+* Student Name: Shailesh Kadam
+* Submission: [Link To Video](https://youtu.be/iCRgcmJRUB8)
+* Description/Vision: This Video contains MapServer features and it's Project History :)
+
+---
+* *student name:* Nayana Vallamkondu
+* *submission:* [Link to Video](https://youtu.be/1icjpD-3LDc)
+* Description/Vision: This video talks about MapServer's feautures, history, and the recent events it participated in.
+
+---
+
+* student name: Prakhar Tibrewal
+* submission: [Link To Video](https://www.youtube.com/watch?v=68QR7ftkPhQ)
+* description/vision: history, features, recent event participation
+
+# <a name="ms4w"> Task: Install MS4W & take Screenshot
+
+* *student name:* Cristian Andrei
+* *submission:*[Link to Screenshot]https://drive.google.com/file/d/1XZjbGc_L9tWyQcyiHaHECXUfyBRYi0Hf/view?usp=sharing
+---
+
+
+* *student name:* Radu Popescu
+* *submission:*[Link to Screenshot](https://drive.google.com/file/d/1SkP_sfm6OXy0zZXT1K2z8khDlVhVL5Yu/view?usp=sharing)
+
+---
+
+* *student name:* Iarca Andrei Claudiu
+* *submission:*[Link to Screenshot](https://drive.google.com/open?id=1rCRIyuPmv_dCpvU-5wBt7adSrsqhD0PR)
+
+---
+
+* *student name:* Marcin Żeleźny
+* *submission:*[Link to Screenshot](https://drive.google.com/file/d/1Ibf7xpr75SxFQ8fbEexlh5qMKZV6ExG1/view?usp=sharing)
+
+---
+
+
+* *student name:* Cristian Andrei
+* *submission:*[Link to Screenshot](https://drive.google.com/file/d/1PBHiSa4HvWQ47Ok57qtaFpt9cwdjCYwD/view?usp=sharing)
+
+---
+
+* *student name:* Manpreet Singh
+* *submission:*[Link to Screenshot](https://drive.google.com/file/d/1S1Up8SEvlBrXiKvIcrnWqVMH06cZU1cd/view)
+
+---
+
+* *student name:*sivashankar
+* *submission:*[Link to Screenshot](https://drive.google.com/open?id=1ZpkbTDkDUwvWkngqy2v-EuPMbB--7oU6)
+
+---
+
+* *student name:* Gaurang Bharti
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1sHV-PN84IvOa8z869JfRhiOl_lLgR2BO/view?usp=sharing)
+
+---
+
+* *student name:* Aditya Thapa
+* *submission:* [Link to Screenshot](https://i.imgur.com/1XG5KP6.png)
+
+---
+
+* *student name:* Nayana Vallamkondu
+* *submission:* [Link to Screenshot](https://docs.google.com/document/d/1pCSu3e93oePQMVxUgW00zqbaEy4plr5e1kFFxE9Uahw/edit?usp=sharing)
+
+---
+
+* *student name:* Prakhar Tibrewal
+* *submission:* [Link to Screenshot](https://photos.app.goo.gl/zHCkTmRg7mtsJkB63)
+---
+
+* *student name:* Vatsal Chaudhary
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1-DZY6Y2pJXCaYYAQ_82BQu6bJKFNsHrA/view?usp=sharing)
+
+---
+
+* *student name:* Dhruv Gupta
+* *submission:* [Link to Screenshot](https://www.dropbox.com/s/zudk3fkpebzn329/Capture2.PNG?dl=0)
+
+---
+
+* *student name:* Sai Harsha
+* *submission:* [Link to Screenshot](https://docs.google.com/document/d/1TqB851AFzljng1wMDvjjaY5J9Xk-cuzjCb8S-lvhno0/edit?usp=drivesdk)
+
+---
+
+* *student name:* Ruchi Tilva
+* *submission:* [Link to Screenshot](https://docs.google.com/drawings/d/1wrIU70Zv0bgypxBEP2mXYxGFG3-I7HtS9YpxUyVWBqQ/edit?usp=sharing)
+---
+
+* *student name:* Vrishank Paladugu
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/12DKs5MliUfzqSDPe0E2QFg4pRvjzTw6M/view?usp=sharing)
+
+---
+
+* *student name:* Fida Aslam
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1y8y1tlVP-GWIOu_dEdxLBQwobg418ufu/view?usp=sharing)
+
+---
+
+* *student name:* Ahmed Shafeek
+* *submission:* [Link to Screenshot](https://docs.google.com/document/d/1QBiRHdyS9MUxBVNDCEHormq1xfdO1Cq2DXTn4ENEqHM/edit)
+
+---
+* *student name:* Vedang Injal
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1lfFHnI1NW0cRnOjn8s5qfvqQHMMgEgDf/view?usp=sharing) 
+
+---
+* *student name:* Sanyam Punia
+* *submission:* [Link to Screenshot](https://drive.google.com/open?id=1ZRnxSB93eWtyKoomEpf8-LNmxkpjCTS2) 
+
+---
+* *student name:* Ishan Saha
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1MfXvVGDOYYV37WOj2alcAwh2q4cr0VKI/view?usp=sharing) 
+
+---
+* *student name:* Promit Barua
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1jTJawqcpFgH8CxAiP6gy3CQujPXTFnie/view?usp=sharing)
+
+---
+* *student name:* Ali Alaoui
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/15g5YGne1-K7kvmb_5cNqW4ybU7bH69qS/view?usp=sharing)
+
+---
+* *student name:* Deeksha Marakini
+* *submission:* [Link to Screenshot](https://drive.google.com/open?id=153wROLqgAUbCEPxPnZM5C4D6kSKyfCVz)
+
+---
+* *student name:* Mateusz Walkiewicz
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1x3vVooN9v0EyqTlrP729LpzVTZDf3qNx/view)
+
+---
+* *student name:* Pranav Bhoopala
+* *submission:* [Link to Screenshot](https://drive.google.com/file/d/1Ip-w_Mz_RBuxbhb3BgyJHsDUQasnr7Pm/view?usp=sharing)
+---
+* *student name* Adil Salim
+* *submission:*[Link to screenshot](https://drive.google.com/open?id=15E8njpvNeG1Fw-OL1iarw31leqhKrwx2)
+---
+* *student name* Abdul Basith Maaz
+* *submission:*[Link to screenshot](https://drive.google.com/file/d/1PKXchAejd_2-cTLkjHtMJy9VtbHiJSBTDw/view?usp=drivesdk)
+---
+
+# <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
+
+* *student name:* sivashankar
+* *submission:* [Link to video](https://www.youtube.com/watch?v=INjKjORo1IM&feature=youtu.be)
+---
+
+* *student name:* Aditi Jain
+* *submission:* [Link to video](https://youtu.be/g72ywcisJwE)
+---
+
+* *student name:* Nayana Vallamkondu 
+* *submission:* [Link to Video](https://youtu.be/eLRvKgLTxEY)
+
+---
+* *student name:* Prakhar Tibrewal
+* *submission:* [Link To Video](https://youtu.be/A5Fi-uslS-E)
+
+---
+* *student name:* Neev Mistry 
+* *submission:* [Link to Video](https://youtu.be/Rv6KRiBjVp8)
+---
+
+* *Student Name:* Shailesh Kadam
+* *Submission:* [Link to Video](https://youtu.be/oNDo9TGEZQ8)
+---
+* *student name:* ASWIN M A
+* *submission:* [Link to Video](https://www.youtube.com/watch?v=c6OGEUrAp8s)
+---
+# <a name="bug"> Fix any bug in the issue tracker
+
+* *student name:* Jerry Huang
+* *submission:* [Link To Change](https://github.com/mapserver/mapserver/pull/5535)
+* *description:* log2vis deprecated due to not having multi-line support
+---
+* *student name:* Sunveer Singh
+* *submission:* [Link To Change](https://github.com/mapserver/docs/pull/205)
+* *description:* Logical expressions Documentation was wrong so i corrected it
+---
+* *student name:* Jerry Huang
+* *submission:* [Link To Change](https://github.com/mapserver/docs/pull/224)
+* *description:* Multiple URL/spelling fixes
