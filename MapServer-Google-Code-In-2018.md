@@ -9,15 +9,15 @@
 
 # <a name="logo"> Design a laptop sticker
 
-* student name: Your name
-* submission: link to sticker on Google Drive
-* description/vision: your description and vision for the design
+* *student name:* Your name
+* *submission:* link to sticker on Google Drive
+* *description/vision:* your description and vision for the design
 
 # <a name="video"> Task: Make a MapServer Promotion Video
 
-* *student name: Your name
-* *submission: link to your video on Youtube
-* *description/vision: your description and vision for the video
+* *student name:* Your name
+* *submission:* link to your video on Youtube
+* *description/vision:* your description and vision for the video
 
 # <a name="ms4w"> Task: Install MS4W & take Screenshot
 
