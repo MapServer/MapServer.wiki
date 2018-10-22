@@ -30,7 +30,7 @@
 * *student name:* Your name
 * *submission:* link to your video on Youtube
 ---
-# <a name="bug"> Fix any bug in the issue tracker
+# <a name="bug"> Fix any bug in the MapServer issue tracker
 
 * *student name:* Your name
 * *submission:* Link to pull request on github.com
