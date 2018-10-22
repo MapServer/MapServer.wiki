@@ -1,4 +1,4 @@
-### A page for the 2017 Google Code-In initiative (28 November to January 18).
+### A page for the 2017 Google Code-In initiative (23 October to December 12).
 
 **CONTENTS**
 * [Task: Design a laptop sticker](#logo)
@@ -10,41 +10,14 @@
 # <a name="logo"> Design a laptop sticker
 
 * student name: Your name
-* submission: (point to sticker on Google Drive)
+* submission: (linkto sticker on Google Drive)
 * description/vision: your description and vision for the design
 
 # <a name="video"> Task: Make a MapServer Promotion Video
 
-* *student name: Ohm Omar
-* *submission: [Link To Video](https://www.youtube.com/watch?v=7UEI-OX0Kk8&t=6s)
-* *description/vision: MapServer,history,features,promotions
-
----
-* student name: Sunveer Singh
-* submission: [Link To Video](https://youtu.be/EkPd2v22Vxk)
-* description/vision: As MapServer is fast so i decided to make the video fast!
-
----
-
-* student name: Aryan Batheja
-* submission: [Link To Video](https://www.youtube.com/watch?v=Du0qIHYXmj4)
-* description/vision: history, features, steering committee, platforms
-
----
-* Student Name: Shailesh Kadam
-* Submission: [Link To Video](https://youtu.be/iCRgcmJRUB8)
-* Description/Vision: This Video contains MapServer features and it's Project History :)
-
----
-* *student name:* Nayana Vallamkondu
-* *submission:* [Link to Video](https://youtu.be/1icjpD-3LDc)
-* Description/Vision: This video talks about MapServer's feautures, history, and the recent events it participated in.
-
----
-
-* student name: Prakhar Tibrewal
-* submission: [Link To Video](https://www.youtube.com/watch?v=68QR7ftkPhQ)
-* description/vision: history, features, recent event participation
+* *student name: Your name
+* *submission: (link to your video on Youtube)
+* *description/vision: your description and vision for the video
 
 # <a name="ms4w"> Task: Install MS4W & take Screenshot
 
