@@ -31,7 +31,7 @@
 * *submission:* link to your video on Youtube
 ---
 
-* *student name:*Sunveer Singh
+* *student name:* Sunveer Singh
 * *submission:* https://youtu.be/GbXJS9stlWw
 # <a name="bug"> Fix any bug in the MapServer issue tracker
 
