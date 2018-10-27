@@ -35,9 +35,6 @@
 * *submission:* https://youtu.be/GbXJS9stlWw
 # <a name="bug"> Fix any bug in the MapServer issue tracker
 
-* *student name:* Shivam Rai
-* *submission:*  https://youtu.be/qdTUBoaZrDo
-
 * *student name:* Your name
 * *submission:* Link to pull request on github.com
 * *description:* describe your change
