@@ -31,8 +31,7 @@
 * *submission:* link to your video on Youtube
 ---
 * *student name:* Shivam Rai
-* *submission:* * *student name:* Sunveer Singh
-* *submission:* https://youtu.be/GbXJS9stlWw
+* *submission:* https://youtu.be/qdTUBoaZrDo
 
 * *student name:* Sunveer Singh
 * *submission:* https://youtu.be/GbXJS9stlWw
