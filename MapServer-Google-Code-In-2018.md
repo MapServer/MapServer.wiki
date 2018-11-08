@@ -15,9 +15,9 @@
 
 # <a name="video"> Task: Make a MapServer Promotion Video
 
-* *student name:* Your name
-* *submission:* link to your video on Youtube
-* *description/vision:* your description and vision for the video
+* *student name:* Shivam Rai
+* *submission:* https://www.youtube.com/watch?v=zBembe2KjP0
+* *description/vision:* It is basically for promotion of Map Server which is the fastest mapping engine in the world.
 
 # <a name="ms4w"> Task: Install MS4W & take Screenshot
 
