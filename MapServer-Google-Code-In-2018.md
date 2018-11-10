@@ -40,3 +40,7 @@
 * *student name:* Your name
 * *submission:* Link to pull request on github.com
 * *description:* describe your change
+
+* *student name:* Sunveer Singh
+* *submission:* https://github.com/mapserver/mapserver/pull/5691
+* *description:* msWrapText function was not used anywhere, so it needed to be removed from the code
