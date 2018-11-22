@@ -29,6 +29,10 @@ I propose versioning following MapServer versioning (as the package will need to
 
 e.g. 7.0.7a1, 7.0.7rc1, 7.0.7, 7.0.7.post1 etc. 
 
+## Debian Packaging Notes
+
+See https://github.com/mapserver/mapserver/issues/5140
+
 ## Possible Tasks
 
 - PEP8 compliance of all Python code (similar to suggested for GDAL at https://lists.osgeo.org/pipermail/gdal-dev/2018-April/048381.html)
