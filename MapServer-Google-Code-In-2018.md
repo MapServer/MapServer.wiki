@@ -55,3 +55,7 @@
 * *student name:* Sunveer Singh
 * *submission:* https://github.com/mapserver/mapserver/pull/5691
 * *description:* msWrapText function was not used anywhere, so it needed to be removed from the code
+---
+* *student name:* Shubham Sharma
+* *submission:* https://github.com/mapserver/mapserver/pull/5710
+* *description:* Fixed styles' OFFSET values are saved as ints though they are doubles and also done some refactoring.
