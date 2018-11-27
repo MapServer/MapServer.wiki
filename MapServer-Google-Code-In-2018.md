@@ -40,7 +40,7 @@
 * *submission:* https://www.youtube.com/watch?v=bP1x_PpGTXQ
 ---
 * *student name:* Vatsal Chaudhary
-* *submission:* https://www.youtube.com/watch?v=v7UGi4r04z4&feature=youtu.be
+* *submission:* https://youtu.be/deRnHBbvAOI
 ---
 * *student name:* Vansh Mishra
 * *submission:*  https://www.youtube.com/watch?v=iDfzbEfe_Wk
