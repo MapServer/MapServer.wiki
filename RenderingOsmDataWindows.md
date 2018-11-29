@@ -101,7 +101,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 * The red "X" should disappear and a set of items should be listed below the "PostgresSQL" label.
 * Click on the "+" sign next to the "Databases" icon
 * There should be an icon with a red X labeled something like "template_postgis" (databases created by postgis install)
-* Single click 'template_postgis" (Note: with PostgresSQL 11 Stackbuilder this will no be there; create a db and add the extensions yourself)
+* Single click 'template_postgis" (Note: with PostgresSQL 11 Stackbuilder this will not be there; create a db and add the extensions yourself using pgAdmin)
 * Click on the "+" sign next to the "template_postgis" icon
 * There should be an icon labeled "Extensions"
 * Click on the "+" sign next to the "Extensions" icon
