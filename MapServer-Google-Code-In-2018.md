@@ -1,17 +1,9 @@
 ### A page for the 2018 Google Code-In initiative (23 October to December 12).
 
 **CONTENTS**
-* [Task: Design a laptop sticker](#logo)
 * [Task: Make a MapServer Promotion Video](#video)
-* [Task: Install MS4W & take Screenshot](#ms4w)
 * [Task: Make a Tutorial video for MS4W](#ms4w-video)
 * [Task: Fix any bug in the MapServer issue tracker](#bug)
-
-# <a name="logo"> Design a laptop sticker
-
-* *student name:* Your name
-* *submission:* link to sticker on Google Drive
-* *description/vision:* your description and vision for the design
 
 # <a name="video"> Task: Make a MapServer Promotion Video
 
@@ -19,10 +11,6 @@
 * *submission:*  https://youtu.be/K6T8wDu8BHE
 * *description/vision:* It is basically for promotion of Map Server which is the fastest mapping engine in the world.
 
-# <a name="ms4w"> Task: Install MS4W & take Screenshot
-
-* *student name:* Your name
-* *submission:* link to screenshot on Google Drive
 ---
 
 # <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
