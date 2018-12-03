@@ -8,7 +8,7 @@
 # <a name="video"> Task: Make a MapServer Promotion Video
 
 * *student name:* Shivam Rai
-* *submission:*  https://youtu.be/K6T8wDu8BHE
+* *submission:*  https://youtu.be/-GSnaYwUMDQ
 * *description/vision:* It is basically for promotion of Map Server which is the fastest mapping engine in the world.
 
 ---
