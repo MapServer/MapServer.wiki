@@ -18,6 +18,9 @@
 * *student name:* Your name
 * *submission:* link to your video on Youtube
 ---
+* *student name:* Fatoni
+* *submission:* https://youtu.be/gNtw97LeMdo
+---
 * *student name:* Saksham Bhardwaj
 * *submission:* https://youtu.be/LIfI4Q2h-h4
 ---
