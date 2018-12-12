@@ -228,7 +228,7 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 
 ## <a name="osm-import"></a>Step 7. Import OSM Data into PostgreSQL
 
-* (Note: search the file for this before modifying it - it exists already in some versions) We must add the "population" field to the osm2pgsql style file, so open this file in Notepad++ (right-click on the file and select 'Edit with Notepad++'): _"C:\Program Files\osm2pgsql\default.style"_
+* (Note: search the file for "population" before doing this; the line already exists in some versions) We must add the "population" field to the osm2pgsql style file, so open this file in Notepad++ (right-click on the file and select 'Edit with Notepad++'): _"C:\Program Files\osm2pgsql\default.style"_
   * add the following line at the bottom of that file:
 ```
          node,way   population   text         linear
@@ -242,6 +242,7 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 ```
          osm2pgsql -U postgres -W -m -d osm -p osm -E 3857 -S "C:\Program Files\osm2pgsql\default.style" rhode_island.osm.bz2
 ```
+* Large data set might cause a failure due to insuffiencnt node cache.  You can try with a smaller set such as North Korea.
 * If you get an error allocating ways(nodes), retry the above command with the parameter -s (slim mode)
 * Verify that the tables were created, by either using pgAdmin III (StartMenu/Programs/PostgreSQL 9.1/pgAdmin III/) or connect to the database through the commandline and display the table names with the command:
 ```
