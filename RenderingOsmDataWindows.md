@@ -228,7 +228,7 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 
 ## <a name="osm-import"></a>Step 7. Import OSM Data into PostgreSQL
 
-* We must add the "population" field to the osm2pgsql style file, so open this file in Notepad++ (right-click on the file and select 'Edit with Notepad++'): _"C:\Program Files\osm2pgsql\default.style"_
+* (Note: search the file for this before modifying it - it exists already in some versions) We must add the "population" field to the osm2pgsql style file, so open this file in Notepad++ (right-click on the file and select 'Edit with Notepad++'): _"C:\Program Files\osm2pgsql\default.style"_
   * add the following line at the bottom of that file:
 ```
          node,way   population   text         linear
