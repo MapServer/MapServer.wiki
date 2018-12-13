@@ -16,11 +16,6 @@
 * *submission:* https://youtu.be/ELVp_G-JEN8
 * *description/vision:* Video of promoting Worlds fastest mapping engine.
 
----
-* *student name:* Saksham Bhardwaj
-* *submission:*  https://youtu.be/QXNlJUC658o
-* *description/vision:* Promotion of fastest mapping engine in the world, its Mapserver 👍 
-
 # <a name="ms4w-video"> Task: Make a Tutorial video for MS4W
 
 * *student name:* Pratham Jaiswal
