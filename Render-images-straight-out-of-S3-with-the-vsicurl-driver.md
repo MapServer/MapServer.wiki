@@ -38,6 +38,8 @@ Layer configuration
 
 If you are using `/vsis3/`, set the `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` and optionally `AWS_SESSION_TOKEN` credentials with `CONFIG key value` in the MAP object of your [mapfile](http://mapserver.org/mapfile/map.html).  As mentioned in the doc, it is for MapServer config options, but also for any GDAL config option.
 
+Again, only if you are not using Amazon EC2 with IAM Roles with S3 policy.
+
 Single image
 ------------
 
