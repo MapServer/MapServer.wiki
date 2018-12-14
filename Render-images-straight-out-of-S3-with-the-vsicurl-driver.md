@@ -15,6 +15,9 @@ Before configuring Mapserver to render imagery stored in an S3 bucket, ensure th
 
         env AWS_ACCESS_KEY_ID=foo AWS_SECRET_ACCESS_KEY=baz AWS_SESSION_TOKEN=bam gdalinfo /vsis3/pschmitt-test/121210221200.tif
 
+If you are running on Amazon EC2 and using IAM Roles with policy that allows read permissions against Amazon S3, then you do not need to add Keys via environment variables. More recent versions of GDAL will do this for you automatically.
+
+
 Preparing imagery
 =================
 
