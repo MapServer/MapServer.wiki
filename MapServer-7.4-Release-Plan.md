@@ -1,4 +1,4 @@
-## New features in 7.2
+## New features in 7.4
 * Python MapScript Enhancements
 * PHP 7 MapScript Support - both Swig/MapScript and PHP/MapScript
 
