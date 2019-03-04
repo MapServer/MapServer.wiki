@@ -122,15 +122,19 @@ The PROJ_LIB environment variable or CONFIG directive can be used to specify the
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
 (Added in 5.4.1) Used to specify the location of the Certificate Authority (CA) bundle file to be used by Curl when using HTTPS connections in WMS/WFS client layers. Curl comes bundled with its own CA bundle by default, so this variable is not required unless you have an unusual installation.                                                                                                                                                                                                                             
 
+
 ```                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
 export CURL_CA_BUNDLE=/path/to/ca-bundle.crt                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
 }}
+```   
+### Encoding / UTF8 
 
-### UTF8
+if mapserv use oraclespatial connections, you must specified the NLS_LANG value to UTF8 in the apache configuration file, and use the same/correct encoding from Oracle database to the web client (geojson/WFS or WMS).
 
-if mapserv use oraclespatial connections, you must specified the NLS_LANG value in UTF8 in the apache configuration file, add use the correct encoding from Oracle database to the web client (geojson/WFS or WMS).
+Just add the line **SetEnv NLS_LANG _language_territory_.UTF8**
 
-Just ad the line 
-SetEnv NLS_LANG _language_territory_.UTF8
-exemple for french
+
+exemple for french :
+`
 SetEnv NLS_LANG FRENCH_FRANCE.UTF8
+`
