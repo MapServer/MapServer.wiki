@@ -125,3 +125,12 @@ The PROJ_LIB environment variable or CONFIG directive can be used to specify the
 ```                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
 export CURL_CA_BUNDLE=/path/to/ca-bundle.crt                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      
 }}
+
+### UTF8
+
+if mapserv use oraclespatial connections, you must specified the NLS_LANG value in UTF8 in the apache configuration file, add use the correct encoding from Oracle database to the web client (geojson/WFS or WMS).
+
+Just ad the line 
+SetEnv NLS_LANG _language_territory_.UTF8
+exemple for french
+SetEnv NLS_LANG FRENCH_FRANCE.UTF8
