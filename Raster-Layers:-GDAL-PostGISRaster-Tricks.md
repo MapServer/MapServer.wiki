@@ -12,9 +12,9 @@ Supposing everything is correct and the database accepts connections from this I
 
 ```
 MAP
-...
- LAYER
  ...
+ LAYER
+  ...
   DATA "PG:host=... port=5432 user='...' password='...' dbname='the_db' schema='the_schema' table='the_table' column='rast' mode=1"
  END
 END
@@ -28,9 +28,9 @@ If you are otherwise able to connect from that server, the solution is likely si
 
 ```
 MAP
-...
- LAYER
  ...
+ LAYER
+  ...
   DATA "PG:host=... port=5432 user=... password=... dbname=the_db schema=the_schema table=the_table column=rast mode=1"
  END
 END
@@ -62,9 +62,9 @@ Now MapServer should be returning a single raster, pertinent to that timestamp. 
 
 ```
 MAP
-...
- LAYER
  ...
+ LAYER
+  ...
   VALIDATION
    "timestamp" "[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[1-2][0-9]|3[0-1]) (2[0-3]|[01][0-9]):[0-5][0-9]"
   END
