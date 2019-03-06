@@ -1,3 +1,10 @@
+# Tips and Tricks
+* Test your `PG:...` connection strings using `gdalinfo` from the server running MapServer before doing anything with the mapfile, so you can first isolate access constraints or syntax errors from MapServer behavior.
+* Remove all single quotes from your connection string, even if it works with `gdalinfo`.  These can cause problems for MapServer.
+* Use postgres's dollar-quoted string constants in your where clause to avoid the pitfalls of escaped string literals.  E.g. `"PG:... where='plat_id=$$13W 25S$$'"`
+* _Never include your password in the connection string. This can easily leak if MapServer throws an error.  Use PGPASS environment variable or file instead._
+
+# Example Workflow
 Let's say you have a table of rasters -- each row has a timestamp and a corresponding `rast` column containing the raster.  How would you serve that as a WMS, and allow the user to retrieve a raster for a specific timestamp?
 
 Before worrying about the PostGISRaster connection, set up your mapfile to serve a WMS and create a new raster layer where you will add the connection string.
