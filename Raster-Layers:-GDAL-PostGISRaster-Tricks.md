@@ -22,6 +22,8 @@ END
 
 Maybe you get lucky, maybe you don't.  MapServer might tell you that it is unable to connect, and even with the maximum debugging level set and `CPL_DEBUG` turned on, you might not be able to get any useful information about the issue.
 
+**NOTE:** If you're looking at the error returned from MapServer, you might notice something spooky -- the entire connection string is returned, including the password.  Please don't include your password in the mapfile, use a PGPASS environment variable or file instead.
+
 If you are otherwise able to connect from that server, the solution is likely simple, though not obvious: try removing the single quotes from the connection string.
 
 ```
