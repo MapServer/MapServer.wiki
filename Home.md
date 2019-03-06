@@ -54,3 +54,4 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [Python MapScript via WSGI example](https://gist.github.com/tomkralidis/9adbd4864c03647aa7eb4f96a3c33297)
 * [Render images straight out of S3 with the vsicurl driver](/mapserver/mapserver/wiki/Render-images-straight-out-of-S3-with-the-vsicurl-driver)
 * [Debug WMS Services in QGIS](/mapserver/mapserver/wiki/Get-the-Raw-WMS-Request-Generated-by-QGIS)
+* [GDAL PostGISRaster Tricks](/mapserver/mapserver/wiki/GDAL-PostGISRaster-Tricks)
