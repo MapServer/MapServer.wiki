@@ -15,12 +15,13 @@ See also:
 
 We will plan for a sufficient number of betas and release candidates (RC) aiming for a final release sometime around April 1st, 2019:
 
-* branch-7-4 creation, 7.4.0-beta1 : TBD
+* feature freeze 3/22/19
+* branch-7-4 creation, 7.4.0-beta1: 3/27/19 
 * 7.4.0-beta2
 * ...
-* 7.4.0-rc1
+* 7.4.0-rc1: 4/3/19
 * ...
-* 7.4.0 (final, tentative: April 1st, 2019)
+* 7.4.0 (final): 4/10/19
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 TBD
