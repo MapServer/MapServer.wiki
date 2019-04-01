@@ -10,6 +10,8 @@ The following tools allow you to create and manage MapServer .map files (please 
 
 - MapManager: http://www.gisinternals.com/mapmanager.html
 
+- MapMint: http://mapmint.github.io/userguide-fr/en/introduction/introduction.html
+
 - mappyfile: http://mappyfile.readthedocs.io/en/latest/
 
 - ScribeUI: http://scribeui.org/
