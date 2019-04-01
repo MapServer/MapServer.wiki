@@ -10,10 +10,9 @@ The following tools allow you to create and manage MapServer .map files (please 
 
 - MapManager: http://www.gisinternals.com/mapmanager.html
 
-- ScribeUI: http://scribeui.org/
-
 - mappyfile: http://mappyfile.readthedocs.io/en/latest/
 
+- ScribeUI: http://scribeui.org/
 
 
 🔔 *As this is a wiki page, please edit it as you wish*
