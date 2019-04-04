@@ -55,3 +55,4 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [Render images straight out of S3 with the vsicurl driver](/mapserver/mapserver/wiki/Render-images-straight-out-of-S3-with-the-vsicurl-driver)
 * [Debug WMS Services in QGIS](/mapserver/mapserver/wiki/Get-the-Raw-WMS-Request-Generated-by-QGIS)
 * [Raster Layers: GDAL PostGISRaster Tricks](/mapserver/mapserver/wiki/Raster-Layers:-GDAL-PostGISRaster-Tricks)
+* [Install-mapserver-on-ubuntu-18.04-from-official-repository](/mapserver/mapserver/wiki/Install-mapserver-on-ubuntu-18.04-from-official-repository)
