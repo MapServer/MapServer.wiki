@@ -53,6 +53,7 @@ sudo cmake .. -DCMAKE_BUILD_TYPE=Release \
       -DWITH_PHPNG=ON \
       -DWITH_PHP=ON \
       -DCMAKE_INSTALL_PREFIX=/usr \
+      ../
 
 make
 make install
