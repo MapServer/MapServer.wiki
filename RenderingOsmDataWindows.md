@@ -194,6 +194,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 * Finally open your Web browser (Firefox, Chrome, or Internet Explorer) and goto http://127.0.0.1
   * the MS4W homepage should be displayed such as:
 [[http://download.osgeo.org/mapserver/docs/github-images/ms4w-home.jpg]]   
+* Join the MS4W-users mailing list, to follow updates and releases (https://ms4w.com/forum)
    
 ## <a name="dir"></a>Step 5. Prepare a Working Directory
 
