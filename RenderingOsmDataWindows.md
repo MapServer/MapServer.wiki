@@ -1,4 +1,4 @@
-**Author:** [Jeff McKenna](https://github.com/jmckenna)
+**Author:** [Jeff McKenna](https://github.com/jmckenna), from Gateway Geomatics
 
 **TABLE OF CONTENTS**
 * [Step 1. Install Required Software](#req)
