@@ -1,5 +1,9 @@
 This page details activities and discussions that are part of the [OSGeo Community Sprint 2019](https://wiki.osgeo.org/wiki/OSGeo_Community_Sprint_2019). 
 
+## Development Focus
+
++ new Proj.4 API support 
+
 ## MapServer v8 RoadMap Ideas
 
 + Mapfile syntax review and cleanup (see http://osgeo-org.1560.x6.nabble.com/Mapfile-keywords-questions-td5325378.html)
