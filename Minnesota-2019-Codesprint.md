@@ -9,6 +9,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + Mapfile syntax review and cleanup (see http://osgeo-org.1560.x6.nabble.com/Mapfile-keywords-questions-td5325378.html)
 + msautotest review and possible compatibility with Python3 and pytest
 + [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
++ tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition)
 
 ## Project Related
 
