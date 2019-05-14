@@ -21,7 +21,7 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [Coding Style](wiki/CodingStyle)
 * [Coding Guidelines - Memory Management](wiki/CodingGuidelines)
 * [Working With Git](wiki/WorkingWithGit)
-* [Minnesota 2019 Codesprint](Minnesota-2018-Codesprint)
+* [Minnesota 2019 Codesprint](Minnesota-2019-Codesprint)
 * [Bonn 2018 Codesprint](Bonn-2018-Codesprint)
 * [Boston 2013 CodeSprint Agenda](wiki/Boston-Codesprint-Agenda)
 * [GSoC UTFGrid](wiki/GSoC-UTF-Grid-implementation)
