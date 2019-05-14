@@ -4,6 +4,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 
 + new Proj.4 API support
 + new GDAL, Geos support - if necessary
++ removing unused or unmaintained features (e.g. drop mode=browse, mode=indexquery)
 
 ## MapServer v8 RoadMap Ideas
 
