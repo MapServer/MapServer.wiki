@@ -2,7 +2,8 @@ This page details activities and discussions that are part of the [OSGeo Communi
 
 ## Development Focus
 
-+ new Proj.4 API support 
++ new Proj.4 API support
++ new GDAL, Geos support - if necessary
 
 ## MapServer v8 RoadMap Ideas
 
