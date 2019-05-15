@@ -3,7 +3,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 ## Development Focus
 
 + new Proj.4 API support
-+ new GDAL, Geos support - if necessary
++ new GDAL, GEOS, PostGIS opportunities - our use of those C APIs is dated and should be reviewed
 + removing unused or unmaintained features (e.g. drop mode=browse, mode=indexquery)
 
 ## MapServer v8 RoadMap Ideas
