@@ -22,3 +22,17 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + 7.4 release plans
 + MapServer sponsorship options / discussions
 
+## PSC Meeting Agenda
+
+**10am Thursday morning on IRC - so 10am CDT/GMT-5 on IRC.**
+
+`Server: irc.freenode.net`
+`Channel: #mapserver`
+
+1. Sprint news
+2. 7.4 release status
+3. MapCache release plan
+4. v8 roadmap and release plan
+5. Budget / sponsorship options
+6. State of MapServer FOSS4G talk
+7. AOB
