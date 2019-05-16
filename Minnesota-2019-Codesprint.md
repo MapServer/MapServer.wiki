@@ -15,7 +15,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + Autogenerating MapScriptAPI documentation using the [autodoc approach outlined here](https://github.com/mapserver/mapserver/wiki/Python-MapScript-Updates-2018#autogenerating-mapscript-api-documentation)
 + [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
 + SLD updates - RFC underway (Jérôme Boué)
-+ tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition) [draft RFC](https://github.com/sdlime/docs/blob/rfc-125/en/development/rfc/ms-rfc-125.txt)
++ tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition) [draft RFC](https://raw.githubusercontent.com/sdlime/docs/rfc-125/en/development/rfc/ms-rfc-125.txt)
 
 ## Project Related
 
