@@ -19,7 +19,6 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + Paul Ramsey's suggestions for PostGIS driver performance improvements [ticket](https://github.com/mapserver/mapserver/issues/5803)
 + MapML generation (DM) [draft RFC](https://mapserver.org/development/rfc/ms-rfc-123.html)
 + rename shp2img utility to map2img
-+ go beyond the "fear of the mapfile" somehow
 
 ## Project Related
 
