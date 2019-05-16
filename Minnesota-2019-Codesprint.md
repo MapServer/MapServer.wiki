@@ -32,6 +32,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 
 1. Sprint news
 2. 7.4 release status
+   * Steve to send link to [announcement](https://mapserver.org/development/announce/7-4.html) to mapserver-users 
 3. MapCache release plan
 4. v8 roadmap and release plan
 5. Budget / sponsorship options
