@@ -14,11 +14,12 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + Implementing [#5754 POINT_Z_M by default](https://github.com/mapserver/mapserver/pull/5754)
 + Autogenerating MapScriptAPI documentation using the [autodoc approach outlined here](https://github.com/mapserver/mapserver/wiki/Python-MapScript-Updates-2018#autogenerating-mapscript-api-documentation)
 + [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
-+ SLD updates - RFC underway (Jérôme Boué)
++ SLD updates - RFC 124 underway (Jérôme Boué)
 + tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition) [draft RFC](https://raw.githubusercontent.com/sdlime/docs/rfc-125/en/development/rfc/ms-rfc-125.txt)
 + Paul Ramsey's suggestions for PostGIS driver performance [ticket](https://github.com/mapserver/mapserver/issues/5803)
 + MapML generation (DM) [draft RFC](https://mapserver.org/development/rfc/ms-rfc-123.html)
 + rename shp2img utility to map2img
++ 
 
 ## Project Related
 
