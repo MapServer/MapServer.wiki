@@ -14,7 +14,8 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + Implementing [#5754 POINT_Z_M by default](https://github.com/mapserver/mapserver/pull/5754)
 + Autogenerating MapScriptAPI documentation using the [autodoc approach outlined here](https://github.com/mapserver/mapserver/wiki/Python-MapScript-Updates-2018#autogenerating-mapscript-api-documentation)
 + [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
-+ tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition)
++ SLD updates - RFC underway (Jérôme Boué)
++ tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition) [draft RFC](https://github.com/sdlime/docs/blob/rfc-125/en/development/rfc/ms-rfc-125.txt)
 
 ## Project Related
 
