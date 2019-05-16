@@ -4,7 +4,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 
 + new Proj.4 API support - focus on Proj.4 version 6 and up only...
 + new GDAL, GEOS, PostGIS opportunities - our use of those C APIs is dated and should be reviewed
-+ removing unused or unmaintained features (e.g. drop mode=browse, mode=indexquery, OGC MapContext)
++ removing unused or unmaintained features (e.g. drop mode=browse, mode=indexquery)
 
 ## MapServer v8 RoadMap Ideas
 
