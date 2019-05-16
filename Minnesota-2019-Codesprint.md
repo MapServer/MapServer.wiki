@@ -6,7 +6,9 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + new GDAL, GEOS, PostGIS opportunities - our use of those C APIs is dated and should be reviewed
 + removing unused or unmaintained features (e.g. drop mode=browse, mode=indexquery)
 
-## MapServer v8 RoadMap Ideas
+## MapServer RoadMap Ideas
+
+### 8.0 Release Ideas
 
 + Mapfile syntax review and cleanup (see http://osgeo-org.1560.x6.nabble.com/Mapfile-keywords-questions-td5325378.html)
 + Formalising the Mapfile syntax in a JSONSchema used by [mappyfile](https://mappyfile.readthedocs.io/en/latest/schemas.html) and in the [draft RFC](https://mappyfile.readthedocs.io/en/latest/rfc.html#rfc123)
@@ -19,6 +21,8 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + Paul Ramsey's suggestions for PostGIS driver performance improvements [ticket](https://github.com/mapserver/mapserver/issues/5803)
 + MapML generation (DM) [draft RFC](https://mapserver.org/development/rfc/ms-rfc-123.html)
 + rename shp2img utility to map2img
+
+### 7.6 Release Ideas
 
 ## Project Related
 
