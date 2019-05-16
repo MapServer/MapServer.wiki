@@ -17,7 +17,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 + SLD updates - RFC underway (Jérôme Boué)
 + tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition) [draft RFC](https://raw.githubusercontent.com/sdlime/docs/rfc-125/en/development/rfc/ms-rfc-125.txt)
 + Paul Ramsey's suggestions for PostGIS driver performance [ticket](https://github.com/mapserver/mapserver/issues/5803)
-+ MapML generation (DM)
++ MapML generation (DM) [draft RFC](https://mapserver.org/development/rfc/ms-rfc-123.html)
 + rename shp2img utility to map2img
 
 ## Project Related
