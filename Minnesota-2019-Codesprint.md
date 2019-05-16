@@ -35,6 +35,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
    * release done, website updated
    * Steve to send link to [announcement](https://mapserver.org/development/announce/7-4.html) to mapserver-users 
 3. MapCache release plan
+   * more than [2 years of commits](https://github.com/mapserver/mapcache/compare/rel-1-6-1...master) since last release
 4. v8 roadmap and release plan
 5. Budget / sponsorship options
 6. State of MapServer FOSS4G talk
