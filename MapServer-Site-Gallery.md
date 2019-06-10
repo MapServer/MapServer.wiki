@@ -176,3 +176,10 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * description: Website launched in mid-2007 for visualization and publishing of raster and vectorial geographic information of Jalisco, Mexico through OGC web services.
  * specs: MapServer, PHP MapScript, PostGIS
  * contact: Carlos Ruiz [https://www.linkedin.com/in/cruizch](https://www.linkedin.com/in/cruizch)
+
+----
+
+ * site: [USGS Mineral Resources Online Spatial Data](http://mrdata.usgs.gov/)
+ * description: Web site describing and providing access to many data sets produced by the USGS Mineral Resources Program, including mineral resource occurrences, geologic maps, geochemical analyses of earth materials, geophysical surveys, and geochronological data.  Data sets are connected to one another by means of a controlled vocabulary focused on geoscientific information, linked throughout and used to direct users to relevant data sets.  Map interfaces use WMS and WMTS provided by MapServer and MapCache; data query by custom jQuery calling PHP services to draw data from PostgreSQL.
+ * specs: MapServer 7.2.2, OpenLayers 5, jQuery, Bootstrap, PHP, PostGIS, USGS and OpenStreetMap data
+ * contact:  [@pschweitzerusgsgov](https://github.com/pschweitzerusgsgov)
