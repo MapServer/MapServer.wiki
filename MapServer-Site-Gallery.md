@@ -131,7 +131,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----    
  
  * site: [OBIS Canada WMS](http://coinatlantic.tools/cgi-bin/iptobiscanada?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0)
- * description: Researchers upload metadata (with point locations) in DarwinCore format, across Canada, and daily this WMS service converts the uploaded datasets, uploads them to a PostgreSQL/PostGIS database, checks for version changes, and updates the mapfile through PHP MapScript (and reorders mapfile layers by wms_title).
+ * description: Researchers upload metadata (with point locations) in DarwinCore format, across Canada, and daily this WMS service converts the uploaded datasets, uploads them to a PostgreSQL/PostGIS database, checks for version changes, and updates the mapfile through PHP MapScript (including creating dynamic styling, and reordering mapfile layers by wms_title) each night around 01:00h.
  * specs: MapServer 7.4.0, PHP MapScript, GDAL, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
