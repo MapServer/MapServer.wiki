@@ -17,9 +17,9 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ---- 
  
- * site: [Communauté d'Agglomération du Pays Chatellerauldais](http://carto.agglo-chatellerault.fr/)
+ * site: [Communauté d'Agglomération du Pays Chatellerauldais](http://carto.grand-chatellerault.fr/)
  * description: Geoportal application launched in 2015 to view, edit, request layers grouped in several thematics. Four differents modules are avialable: desktop application, mobile application, edit application and routing application. Routing requests is based on OSRM with OpenStreetMap data. OpenStreetMap background layers are displayed by MapServer (basemaps project). Edit application is based on specific application for edition but can be done with also WFS-T service via TinyOWS. MapCache is used to managed on-the-fly seed of tiles cache.
- * specs: GeoMapfish, MapServer 7.0.x, OpenLayers, GeoExt, PostGIS, OSRM, OpenStreetMap data
+ * specs: GeoMapfish, MapServer 7.2, OpenLayers, Angular, PostGIS, OSRM, OpenStreetMap data
  * contact:  [@yjacolin](https://github.com/yjacolin)
 
 ----    
