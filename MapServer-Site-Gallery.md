@@ -74,7 +74,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----                                                                         
  * site: [GeoMapFish](http://geomapfish.org)
  * description: Lists several example MapServer-based applications
- * specs: MapServer 7.0, OpenLayers 2.6 with CGXP or OpenLayers 3.x with nGeo (AngularJs)
+ * specs: MapServer 7.x, OpenLayers 4.x with nGeo (AngularJs)
  * contact: Yves Jacolin [@yjacolin](https://github.com/yjacolin)
 
 ----    
