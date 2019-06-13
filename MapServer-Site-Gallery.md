@@ -157,6 +157,15 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ----    
  
+ * site: [RIO](https://rio.obk.de/)
+ * description: Geoportal Oberbergischer Kreis. In different applications you can
+ * view background and various thematic maps. For some themes feature infos are available.
+ * A gazetteer is implemented so you can search adresses or parcels to navigate through the
+ * map.
+ * specs: MapServer, Mapbender, WMS, PostGIS, PostNAS 
+ * contact: rioadmin@obk.de
+
+---- 
  * site: [Rogers County Online](http://mapview-rogers.com/)
  * description: Application that queries land parcel information (either through text or the map), connecting to a proprietary database, and returns an updated parcel map and associated property images and information.  Hosted at various counties throughout Oklahoma, US.  Developed by [Gateway Geomatics](https://gatewaygeomatics.com).
  * specs: MapServer 6.4.1, PHP MapScript, OpenLayers, GeoExt
