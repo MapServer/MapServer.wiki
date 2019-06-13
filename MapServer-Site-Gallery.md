@@ -160,7 +160,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * site: [RIO - RaumInformation Oberberg](https://rio.obk.de/)
  * description: Geoportal Oberbergischer Kreis. In different applications you can
    view background and various thematic maps. For some themes feature info is available.
-   A gazetteer is implemented so you can search adresses or parcels to navigate through the
+   A gazetteer is implemented so you can search for adresses or parcels to navigate through the
    map.
  * specs: MapServer, Mapbender, WMS, PostGIS, PostNAS 
  * contact: rioadmin@obk.de
