@@ -8,21 +8,24 @@ This page details activities and discussions that are part of the [OSGeo Communi
 
 ## MapServer RoadMap Ideas
 
+### 7.6 Release Ideas
+
++ SLD updates - RFC 124 underway (Jérôme Boué)
++ Paul Ramsey's suggestions for PostGIS driver performance improvements [ticket](https://github.com/mapserver/mapserver/issues/5803)
++ Implementing [#5754 POINT_Z_M by default](https://github.com/mapserver/mapserver/pull/5754)
++ [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
++ Autogenerating MapScript API documentation using the [autodoc approach outlined here](https://github.com/mapserver/mapserver/wiki/Python-MapScript-Updates-2018#autogenerating-mapscript-api-documentation)
+
 ### 8.0 Release Ideas
+
+_Note: these could involve breaking changes of one sort another (e.g. mapfile syntax)._
 
 + Mapfile syntax review and cleanup (see http://osgeo-org.1560.x6.nabble.com/Mapfile-keywords-questions-td5325378.html)
 + Formalising the Mapfile syntax in a JSONSchema used by [mappyfile](https://mappyfile.readthedocs.io/en/latest/schemas.html) and in the [draft RFC](https://mappyfile.readthedocs.io/en/latest/rfc.html#rfc123)
 + msautotest review and possible compatibility with Python3 and pytest - see [draft wiki page](/mapserver/mapserver/wiki/Updating-msautotest)
-+ Implementing [#5754 POINT_Z_M by default](https://github.com/mapserver/mapserver/pull/5754)
-+ Autogenerating MapScriptAPI documentation using the [autodoc approach outlined here](https://github.com/mapserver/mapserver/wiki/Python-MapScript-Updates-2018#autogenerating-mapscript-api-documentation)
-+ [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
-+ SLD updates - RFC 124 underway (Jérôme Boué)
 + tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition) [draft RFC](https://raw.githubusercontent.com/sdlime/docs/rfc-125/en/development/rfc/ms-rfc-125.txt)
-+ Paul Ramsey's suggestions for PostGIS driver performance improvements [ticket](https://github.com/mapserver/mapserver/issues/5803)
 + MapML generation (DM) [draft RFC](https://mapserver.org/development/rfc/ms-rfc-123.html)
 + rename shp2img utility to map2img
-
-### 7.6 Release Ideas
 
 ## Project Related
 
