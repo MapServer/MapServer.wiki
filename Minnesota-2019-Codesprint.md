@@ -25,7 +25,6 @@ _Note: these could involve breaking changes of one sort another (e.g. mapfile sy
 
 + Mapfile syntax review and cleanup (see http://osgeo-org.1560.x6.nabble.com/Mapfile-keywords-questions-td5325378.html)
 + Formalising the Mapfile syntax in a JSONSchema used by [mappyfile](https://mappyfile.readthedocs.io/en/latest/schemas.html) and in the [draft RFC](https://mappyfile.readthedocs.io/en/latest/rfc.html#rfc123)
-+ msautotest review and possible compatibility with Python3 and pytest - see [draft wiki page](/mapserver/mapserver/wiki/Updating-msautotest)
 + tile generation friendly layer controls (minzoom, maxzoom, zoom-level definition) [draft RFC](https://raw.githubusercontent.com/sdlime/docs/rfc-125/en/development/rfc/ms-rfc-125.txt)
 + MapML generation (DM) [draft RFC](https://mapserver.org/development/rfc/ms-rfc-123.html)
 + rename shp2img utility to map2img
