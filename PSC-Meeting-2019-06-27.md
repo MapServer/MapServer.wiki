@@ -1,4 +1,6 @@
-# Meeting Location (need to pick one)
+# Meeting Location
+
+_Note: starting on IRC and will move to Jitsi if necessary..._
 
 * IRC: https://webchat.freenode.net/ (#mapserver)
 * Jitsi: https://meet.jit.si/MapServerPSC
