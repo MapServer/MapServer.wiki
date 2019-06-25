@@ -11,7 +11,7 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 * MapCache release
 * Jerome's SLD enhancement RFC 
 * Github applications:
-  * backporting (https://github.com/tibdex/backport)
+  * backporting (https://github.com/tibdex/backport) - already in use
   * stale (https://probot.github.io/apps/stale/)
 * WFS 3.0 - did anyone attend the OGC hack-a-thon?
 * MapServer demo(s) re-do... (@rgreenwood/@sdlime)
