@@ -10,7 +10,9 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 * MapServer 7.6 and 8.0 scheduling
 * MapCache release
 * Jerome's SLD enhancement RFC 
-* Github applications for backporting and dealing with aging tickets
+* Github applications:
+  * backporting (https://github.com/tibdex/backport)
+  * stale (https://probot.github.io/apps/stale/)
 * WFS 3.0 - did anyone attend the OGC hack-a-thon?
 * MapServer demo(s) re-do... (@rgreenwood/@sdlime)
 * PSC meeting schedule
