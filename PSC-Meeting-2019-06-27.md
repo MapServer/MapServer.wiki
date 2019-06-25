@@ -1,6 +1,6 @@
 # Meeting Location (need to pick one)
 
-* IRC: https://webchat.freenode.net/ #mapserver channel
+* IRC: https://webchat.freenode.net/ (#mapserver)
 * Jitsi: https://meet.jit.si/MapServerPSC
 
 # Meeting Agenda
