@@ -13,6 +13,7 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 * Github applications:
   * backporting (https://github.com/tibdex/backport) - already in use
   * stale (https://probot.github.io/apps/stale/)
+* MapServer OSGeo Live: who is interested in participating?
 * WFS 3.0 - did anyone attend the OGC hack-a-thon?
 * MapServer demo(s) re-do... (@rgreenwood/@sdlime)
 * Host organization for a MapServer budget?
