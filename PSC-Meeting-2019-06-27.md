@@ -1,0 +1,14 @@
+# Meeting Location (need to pick one)
+
+* IRC: https://webchat.freenode.net/ #mapserver channel
+* Jitsi: https://meet.jit.si/MapServerPSC
+
+# Meeting Agenda
+
+* MapServer 7.6 and 8.0 scheduling
+* MapCache release
+* Jerome's SLD enhancement RFC 
+* Github applications for backporting and dealing with aging tickets
+* WFS 3.0 - did anyone attend the OGC hack-a-thon?
+* MapServer demo(s) re-do... (@rgreenwood/@sdlime)
+
