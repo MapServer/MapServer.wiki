@@ -15,5 +15,6 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
   * stale (https://probot.github.io/apps/stale/)
 * WFS 3.0 - did anyone attend the OGC hack-a-thon?
 * MapServer demo(s) re-do... (@rgreenwood/@sdlime)
+* Host organization for a MapServer budget?
 * PSC meeting schedule
 
