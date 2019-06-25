@@ -11,4 +11,5 @@
 * Github applications for backporting and dealing with aging tickets
 * WFS 3.0 - did anyone attend the OGC hack-a-thon?
 * MapServer demo(s) re-do... (@rgreenwood/@sdlime)
+* PSC meeting schedule
 
