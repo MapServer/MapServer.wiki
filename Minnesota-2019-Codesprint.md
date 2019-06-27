@@ -2,7 +2,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 
 ## Development Focus
 
-+ new Proj.4 API support - focus on Proj.4 version 6 and up only...
++ new PROJ API support - focus on PROJ version 6 and up only...
 + new GDAL, GEOS, PostGIS opportunities - our use of those C APIs is dated and should be reviewed
 + removing unused or unmaintained features (e.g. drop mode=browse, mode=indexquery)
 
