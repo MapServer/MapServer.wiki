@@ -1,6 +1,6 @@
 ## Changes since last release
-https://github.com/mapserver/mapcache/compare/rel-1-6-1...master
-1.6.1 was release Sept 2017
+* https://github.com/mapserver/mapcache/compare/rel-1-6-1...master
+* 1.6.1 was released Sept 2017
 
 ## Planned Dates
 
