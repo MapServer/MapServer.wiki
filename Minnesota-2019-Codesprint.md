@@ -12,7 +12,7 @@ This page details activities and discussions that are part of the [OSGeo Communi
 
 _Note: any of these could be delayed until an 8.0 release but are generally non-breaking changes or enhancements from an end-user perspective._
 
-+ SLD updates - RFC 124 underway (Jérôme Boué)
++ SLD updates - [RFC 124](https://mapserver.org/development/rfc/ms-rfc-124.html) underway (Jérôme Boué)
 + Paul Ramsey's suggestions for PostGIS driver performance improvements [ticket](https://github.com/mapserver/mapserver/issues/5803)
 + Implementing [#5754 POINT_Z_M by default](https://github.com/mapserver/mapserver/pull/5754)
 + [OGC WFS 3](https://github.com/opengeospatial/WFS_FES) implications
