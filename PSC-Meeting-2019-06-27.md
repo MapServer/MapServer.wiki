@@ -7,7 +7,10 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 
 # Meeting Agenda
 
-* MapServer 7.6 and 8.0 scheduling
+* MapServer release scheduling
+  * 7.4.1 
+  * 7.6
+  * 8.0
 * MapCache release
 * Jerome's SLD enhancement RFC 
 * Github applications:
