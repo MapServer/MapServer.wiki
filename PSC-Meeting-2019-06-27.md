@@ -6,7 +6,7 @@
 
 _Note: starting on IRC and will move to Jitsi if necessary..._
 
-* IRC: channel: #mapserver [connect in browser](https://webchat.freenode.net/#mapserver)
+* IRC: channel: #mapserver ([connect in browser](https://webchat.freenode.net/#mapserver))
 * Jitsi: https://meet.jit.si/MapServerPSC
 
 # Meeting Agenda
