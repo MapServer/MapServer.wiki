@@ -12,7 +12,7 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
   * 7.6
   * 8.0
 * MapCache release
-* Jerome's SLD enhancement RFC 
+* Jerome's SLD enhancement RFC - https://mapserver.org/development/rfc/ms-rfc-124.html
 * Github applications:
   * backporting (https://github.com/tibdex/backport) - already in use
   * stale (https://probot.github.io/apps/stale/)
@@ -21,4 +21,3 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 * MapServer demo(s) re-do... (@rgreenwood/@sdlime)
 * Host organization for a MapServer budget?
 * PSC meeting schedule
-
