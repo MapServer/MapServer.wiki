@@ -11,7 +11,7 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
   * 7.4.1 
   * 7.6
   * 8.0
-* MapCache release
+* MapCache release [release plan draft](https://github.com/mapserver/mapserver/wiki/MapCache-1.6.2-Release-Plan)
 * Jerome's SLD enhancement RFC - https://mapserver.org/development/rfc/ms-rfc-124.html
 * Github applications:
   * backporting (https://github.com/tibdex/backport) - already in use
