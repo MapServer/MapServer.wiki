@@ -1,4 +1,8 @@
 ## New feature ideas for 8.0:
+* refresh the website (jeff)
+  * possibly new Sphinx theme
+  *  change from .txt to .rst as browsers now display rst
+  *  possibly add an "Edit in Github" link to every page
 * ...
 
 ## Other notable enhancements include:
