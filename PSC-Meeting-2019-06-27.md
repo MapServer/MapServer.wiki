@@ -39,4 +39,23 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
   * Jukka
   * Seth
 * release scheduling
-  * 
+  * 7.4.1
+    * Steve: thinking of 7.4.1 in a couple weeks
+    * Even: not that many changes since release https://github.com/mapserver/mapserver/commits/branch-7-4
+    * Jeff: a few important changes came right after 7.4.0, so +1 for a 7.4.1
+    * Jukka: better to release
+    * Steve: proposes 10 July for 7.4.1
+    * Jeff: better on a Friday- 12 July
+  * 7.6
+    * Steve: list of ideas https://github.com/mapserver/mapserver/wiki/Minnesota-2019-Codesprint
+    * Seth: possibly automate mapscript documentation
+    * Jerome: parts of SLD work ready for a PR (https://mapserver.org/development/rfc/ms-rfc-124.html))
+    * Steve: potentially a 7.6.0 by end of summer
+    * Daniel: pushing to have MapML support ready by end of August (https://mapserver.org/development/rfc/ms-rfc-123.html)
+    * discussion on FOSS4G presentations
+    * Daniel: we need a 7.6 release page
+  * 8.0
+    * Steve: mentions WFS3 / OGC API will likely be for 8.0 release
+    * Jeff: wants to do a website refresh
+  
+    
