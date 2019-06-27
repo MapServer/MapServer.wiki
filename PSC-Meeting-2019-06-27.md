@@ -1,3 +1,7 @@
+# Meeting time
+* [local time](https://www.timeanddate.com/worldclock/fixedtime.html?year=2019&month=6&day=27&hour=13&min=0&sec=0)
+* 1 hour in length
+
 # Meeting Location
 
 _Note: starting on IRC and will move to Jitsi if necessary..._
