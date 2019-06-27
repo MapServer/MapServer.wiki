@@ -9,5 +9,5 @@
 * 1.6.2 (final): 2019-07-19
 
 ## Release Manager 
-* (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
+* (see release manager role: http://mapserver.org/development/rfc/ms-rfc-34.html) 
 * Jeff (or other willing volunteer)
