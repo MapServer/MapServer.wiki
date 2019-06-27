@@ -25,3 +25,18 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 * MapServer demo(s) re-do... (@rgreenwood/@sdlime)
 * Host organization for a MapServer budget?
 * PSC meeting schedule
+
+# Minutes
+
+* log: http://irclogs.geoapt.com/mapserver/%23mapserver.2019-06-27.log
+* attending:
+  * Steve
+  * Jeff
+  * Jerome
+  * Even
+  * Daniel
+  * Rich
+  * Jukka
+  * Seth
+* release scheduling
+  * 
