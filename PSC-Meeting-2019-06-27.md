@@ -57,5 +57,15 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
   * 8.0
     * Steve: mentions WFS3 / OGC API will likely be for 8.0 release
     * Jeff: wants to do a website refresh
-  
+* MapCache release
+  * Jeff: drafted release plan https://github.com/mapserver/mapserver/wiki/MapCache-1.6.2-Release-Plan
+  * Daniel: recommends that Jeff mentor Jerome for release
+  * Jerome and Jeff accept that plan
+  * Task: Jerome & Jeff to work on release plan
+* "Stale" github app
+  * Seth: proposed this on mailing list https://lists.osgeo.org/pipermail/mapserver-dev/2019-May/015765.html
+  * Even: QGIS team uses it https://github.com/qgis/QGIS/blob/master/.github/stale.yml
+  * Discussion on possible settings for closing inactive tickets (year versus sooner)
+* Next meeting
+  * 25 July
     
