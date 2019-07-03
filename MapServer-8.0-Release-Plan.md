@@ -5,12 +5,11 @@
   *  possibly add an "Edit in Github" link to every page
 * rename shp2img utility to map2img (jeff)
 * MapML support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) (daniel)
-* handle "experimental" pixman support, which when enabled kills opacity ([#5343](https://github.com/mapserver/mapserver/issues/5343)) (jeff)
-  * either enhance pixman support, or, remove it as an option (as too many people hit this problem)
 * ...
 
 ## Other notable enhancements include:
-* TBD
+* handle "experimental" pixman support, which when enabled kills opacity ([#5343](https://github.com/mapserver/mapserver/issues/5343)) (jeff)
+  * either enhance pixman support, or, remove it as an option (as too many people hit this problem)
 
 ## Deprecated Features
 * 
