@@ -5,6 +5,8 @@
   *  possibly add an "Edit in Github" link to every page
 * rename shp2img utility to map2img (jeff)
 * MapML support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) (daniel)
+* handle "experimental" pixman support, which when enabled kills opacity (https://www.php.net/archive/2019.php#id2019-05-30-2)
+  * either enhance pixman support, or, remove it as an option (as too many people hit this problem)
 * ...
 
 ## Other notable enhancements include:
