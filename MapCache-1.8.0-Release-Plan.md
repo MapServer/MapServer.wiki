@@ -10,4 +10,4 @@
 
 ## Release Manager 
 * (see release manager role: http://mapserver.org/development/rfc/ms-rfc-34.html) 
-* Jeff (or other willing volunteer)
+* Jeff & Jerome
