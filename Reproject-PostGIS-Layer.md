@@ -6,6 +6,7 @@ Follow the "Important Notes" section on the PROJECTION page in the MapServer doc
 
 ```
 psql -U postgres -p 5432 gmap
+gmap=# \d province
 ```
 
 returns:
