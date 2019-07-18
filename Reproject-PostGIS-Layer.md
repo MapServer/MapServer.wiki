@@ -1,4 +1,3 @@
-{{{
 #
 # Start of map file
 #
@@ -139,4 +138,3 @@ END # Layer
 
 
 END # Map File
-}}}
