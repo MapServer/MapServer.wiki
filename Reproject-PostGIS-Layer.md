@@ -16,6 +16,7 @@ ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap"
 ### Get summary of 'province' layer
 ```
 ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap" province -summary
+
 INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
       using driver `PostgreSQL' successful.
 
