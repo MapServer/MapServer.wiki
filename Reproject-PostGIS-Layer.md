@@ -7,10 +7,10 @@ Follow the "Important Notes" section on the PROJECTION page in the MapServer doc
 ```
 ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap"
 
-INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
-      using driver `PostgreSQL' successful.
-1: province (Multi Polygon)
-2: popplace (Point)
+  INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
+        using driver `PostgreSQL' successful.
+  1: province (Multi Polygon)
+  2: popplace (Point)
 ```
 
 ```
