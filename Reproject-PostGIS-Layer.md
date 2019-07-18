@@ -35,7 +35,7 @@ Indexes:
     "province_geom_idx" gist (geom)
 ```
 
-### Working Mapfile Example
+### Working Mapfile Example Reprojecting PG Layer from 3978 to 4326
 
 ```
 MAP
