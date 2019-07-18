@@ -1,3 +1,9 @@
+### Important Notes
+
+Follow the "Important Notes" on the PROJECTION page in the MapServer docs: https://mapserver.org/mapfile/projection.html
+
+### Working Mapfile Example
+
 ```
 MAP
 NAME "postgis"
