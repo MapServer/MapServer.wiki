@@ -2,6 +2,38 @@
 
 Follow the "Important Notes" section on the PROJECTION page in the MapServer docs: https://mapserver.org/mapfile/projection.html
 
+### Describe table through psql
+
+```
+psql -U postgres -p 5432 gmap
+```
+
+returns:
+
+```
+                                         Table "public.province"
+   Column   |            Type             | Collation | Nullable |                Default           
+------------+-----------------------------+-----------+----------+---------------------------------------
+ gid        | integer                     |           | not null | nextval('province_gid_seq'::regclass)
+ area       | double precision            |           |          |
+ perimeter  | double precision            |           |          |
+ province_  | double precision            |           |          |
+ province_i | double precision            |           |          |
+ status     | character varying(30)       |           |          |
+ name       | character varying(30)       |           |          |
+ name_e     | character varying(30)       |           |          |
+ name_f     | character varying(30)       |           |          |
+ reg_code   | integer                     |           |          |
+ poly_featu | integer                     |           |          |
+ island     | character varying(30)       |           |          |
+ island_e   | character varying(30)       |           |          |
+ island_f   | character varying(30)       |           |          |
+ geom       | geometry(MultiPolygon,3978) |           |          |
+Indexes:
+    "province_pkey" PRIMARY KEY, btree (gid)
+    "province_geom_idx" gist (geom)
+```
+
 ### Working Mapfile Example
 
 ```
