@@ -7,7 +7,9 @@ Follow the "Important Notes" section on the PROJECTION page in the MapServer doc
 ### Get list of layers
 ```
 ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap"
-
+```
+returns:
+```
   INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
         using driver `PostgreSQL' successful.
   1: province (Multi Polygon)
@@ -16,7 +18,9 @@ ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap"
 ### Get summary of 'province' layer
 ```
 ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap" province -summary
-
+```
+returns:
+```
 INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
       using driver `PostgreSQL' successful.
 
