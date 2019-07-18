@@ -2,6 +2,68 @@
 
 Follow the "Important Notes" section on the PROJECTION page in the MapServer docs: https://mapserver.org/mapfile/projection.html
 
+### Connect through ogrinfo (to see extent values, projection, etc.)
+
+```
+ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap"
+
+INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
+      using driver `PostgreSQL' successful.
+1: province (Multi Polygon)
+2: popplace (Point)
+```
+
+```
+ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap" province -summary
+INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
+      using driver `PostgreSQL' successful.
+
+Layer name: province
+Geometry: Multi Polygon
+Feature Count: 1068
+Extent: (-2340603.750000, -719746.062500) - (3009430.500000, 3836605.250000)
+Layer SRS WKT:
+PROJCS["NAD83 / Canada Atlas Lambert",
+    GEOGCS["NAD83",
+        DATUM["North_American_Datum_1983",
+            SPHEROID["GRS 1980",6378137,298.257222101,
+                AUTHORITY["EPSG","7019"]],
+            TOWGS84[0,0,0,0,0,0,0],
+            AUTHORITY["EPSG","6269"]],
+        PRIMEM["Greenwich",0,
+            AUTHORITY["EPSG","8901"]],
+        UNIT["degree",0.0174532925199433,
+            AUTHORITY["EPSG","9122"]],
+        AUTHORITY["EPSG","4269"]],
+    PROJECTION["Lambert_Conformal_Conic_2SP"],
+    PARAMETER["standard_parallel_1",49],
+    PARAMETER["standard_parallel_2",77],
+    PARAMETER["latitude_of_origin",49],
+    PARAMETER["central_meridian",-95],
+    PARAMETER["false_easting",0],
+    PARAMETER["false_northing",0],
+    UNIT["metre",1,
+        AUTHORITY["EPSG","9001"]],
+    AXIS["Easting",EAST],
+    AXIS["Northing",NORTH],
+    AUTHORITY["EPSG","3978"]]
+FID Column = gid
+Geometry Column = geom
+area: Real (0.0)
+perimeter: Real (0.0)
+province_: Real (0.0)
+province_i: Real (0.0)
+status: String (30.0)
+name: String (30.0)
+name_e: String (30.0)
+name_f: String (30.0)
+reg_code: Integer (0.0)
+poly_featu: Integer (0.0)
+island: String (30.0)
+island_e: String (30.0)
+island_f: String (30.0)
+```
+
 ### Describe table through psql
 
 ```
