@@ -6,22 +6,22 @@ Follow the "Important Notes" section on the PROJECTION page in the MapServer doc
 
 ### Get list of layers
 ```
-ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap"
+ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres port=5432 dbname=gmap"
 ```
 returns:
 ```
-  INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
+  INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres port=5432 dbname=gmap'
         using driver `PostgreSQL' successful.
   1: province (Multi Polygon)
   2: popplace (Point)
 ```
 ### Get summary of 'province' layer
 ```
-ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres dbname=gmap" province -summary
+ogrinfo -ro PG:"host=127.0.0.1 user=postgres password=postgres port=5432 dbname=gmap" province -summary
 ```
 returns:
 ```
-INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres dbname=gmap'
+INFO: Open of `PG:host=127.0.0.1 user=postgres password=postgres port=5432 dbname=gmap'
       using driver `PostgreSQL' successful.
 
 Layer name: province
