@@ -14,9 +14,9 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [Google Code-In](/mapserver/mapserver/wiki/MapServer-Google-Code-In)
 
 ## Developer Notes
-* [Release Plans](wiki/ReleasePlans)
+* [Release Plans](wiki/Release-Plans)
 * [Release Instructions](wiki/MapServerReleasePackagingHowTo)
-* [PSC Meetings](wiki/PSCMeetings)
+* [PSC Meetings](wiki/PSC-Meetings)
 * [Test Suite](wiki/Test-Suite)
 * [Coding Style](wiki/CodingStyle)
 * [Coding Guidelines - Memory Management](wiki/CodingGuidelines)
