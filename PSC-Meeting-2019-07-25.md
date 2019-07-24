@@ -13,8 +13,8 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 
 * MapServer release scheduling
   * next 7.4 point release, or 
-  * 7.6
-  * 8.0
+  * discuss [7.6 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-7.6-Release-Plan)
+  * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
 * MapCache 1.8.0 released ([release plan draft](https://github.com/mapserver/mapserver/wiki/MapCache-1.8.0-Release-Plan))  Thanks Jerome & Jeff !
 * update on Jerome's SLD enhancement RFC - https://mapserver.org/development/rfc/ms-rfc-124.html
 *
