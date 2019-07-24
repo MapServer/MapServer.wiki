@@ -4,7 +4,6 @@
   *  change from .txt to .rst as browsers now display rst
   *  possibly add an "Edit in Github" link to every page
 * rename shp2img utility to map2img (jeff)
-* MapML support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) (daniel)
 * ...
 
 ## Other notable enhancements include:
