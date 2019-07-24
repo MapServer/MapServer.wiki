@@ -5,8 +5,8 @@
 ## Proposed Dates
 
 * feature freeze 2019-07-05
-* 1.6.2-rc1: 2019-07-12
-* 1.6.2 (final): 2019-07-19
+* 1.8.0-rc1: 2019-07-12
+* 1.8.0 (final): 2019-07-19
 
 ## Release Manager 
 * (see release manager role: http://mapserver.org/development/rfc/ms-rfc-34.html) 
