@@ -17,6 +17,7 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
   * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
 * MapCache 1.8.0 released ([release plan draft](https://github.com/mapserver/mapserver/wiki/MapCache-1.8.0-Release-Plan))  Thanks Jerome & Jeff !
 * update on Jerome's SLD enhancement RFC - https://mapserver.org/development/rfc/ms-rfc-124.html
+* as discussed as recently as at the FOSS4G-2018 MapServer BoF session: should we plan a "MapServer Users" conference?  
 * _your items here_
 * next meeting date
 
