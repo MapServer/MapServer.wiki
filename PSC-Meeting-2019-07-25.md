@@ -18,6 +18,13 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 * MapCache 1.8.0 released ([changelog](https://mapserver.org/development/changelog/mapcache/changelog-1-8.html))  Thanks Jérome & Jeff !
 * update on Jérome's SLD enhancement RFC - https://mapserver.org/development/rfc/ms-rfc-124.html
 * as discussed as recently as at the FOSS4G-2018 MapServer BoF session: should we plan a "MapServer Users" conference?  
+* State of MapServer presentation - (very) draft version / outline at:
+  * https://github.com/geographika/mapserver-state-2019 and http://geographika.net/mapserver2019/index.html
+  * Help required on following:
+    * MapServer philosophy
+    * OGC compliancy - current state
+    * Mailing list numbers
+    * Images - need some maps!
 * _your items here_
 * next meeting date
 
