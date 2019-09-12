@@ -28,3 +28,10 @@ The following are mapped to `STYLE 1`:
 - OVERLAYSIZE
 - OVERLAYSYMBOL
 
+# Other Possible Changes
+
+Decide upon when to use new keywords and when to use processing directives e.g. 
+
+- See #5839 for discussions on rendering options for a `LAYER`
+- SVG styling syntax discussions - see https://lists.osgeo.org/pipermail/mapserver-dev/2019-September/015823.html
+
