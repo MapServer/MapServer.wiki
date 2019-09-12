@@ -1,6 +1,6 @@
 # CLASS
 
-The move from applying styling in `STYLE` blocks rather than directly in a `CLASS` was started in [2002](https://github.com/mapserver/mapserver/commit/cb263c07c2462762baced4f9d6c0a69b5a428922). 
+The move from applying styling in `STYLE` blocks rather than directly in a `CLASS` was started in [2002](https://github.com/mapserver/mapserver/commit/cb263c07c2462762baced4f9d6c0a69b5a428922), and marked as deprecated in version 6. 
 
 For new users being able to set styles at both `CLASS` and `STYLE` is probably confusing, and would be better to follow the Zen of Python:
 
