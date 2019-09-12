@@ -13,7 +13,7 @@
   * either enhance pixman support, or, remove it as an option (as too many people hit this problem)
 
 ## Deprecated Features
-* 
+* Remove various Mapfile keywords which have been deprecated for several versions. A working document (to become a finalised RFC) is currently at [[Mapfile-Syntax-Changes-for-8.0]]. 
 
                                                                    
 ## Planned Dates
