@@ -4,7 +4,11 @@ The MapServer program itself consists of only one file, the `mapserv` binary exe
 
 
 1) Install the packages
-```sudo apt-get install apache2 apache2-bin apache2-utils cgi-mapserver mapserver-bin mapserver-doc libmapscript-perl python-mapscript ruby-mapscript```
+```
+sudo apt-get install apache2 apache2-bin apache2-utils cgi-mapserver \
+                     mapserver-bin mapserver-doc libmapscript-perl\
+                     python-mapscript ruby-mapscript
+```
 
 
 2) enable cgi and fastcgi
