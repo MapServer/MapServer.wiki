@@ -194,6 +194,14 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ----
 
+ * site: [St. Paul Minnesota, City of](http://pwgeo.org)
+ * description: Website for accessing Geo-related data with an interactive map interface. 
+ * Services: [WMS](https://www.pwgeo.org/datasets/wms.map?VERSION=1.3.0&SERVICE=WMS&REQUEST=GetCapabilities)
+ * specs: MapServer, GeoMoose, PostGIS
+ * contact: bob.basques@ci.stpaul.mn.us
+
+----
+
  * site: [USGS Mineral Resources Online Spatial Data](http://mrdata.usgs.gov/)
  * description: Web site describing and providing access to many data sets produced by the USGS Mineral Resources Program, including mineral resource occurrences, geologic maps, geochemical analyses of earth materials, geophysical surveys, and geochronological data.  Data sets are connected to one another by means of a controlled vocabulary focused on geoscientific information, linked throughout and used to direct users to relevant data sets.  Map interfaces use WMS and WMTS provided by MapServer and MapCache; data query by custom jQuery calling PHP services to draw data from PostgreSQL.
  * specs: MapServer 7.2.2, OpenLayers 5, jQuery, Bootstrap, PHP, PostGIS, USGS and OpenStreetMap data
