@@ -18,7 +18,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ---- 
  
  * site: [Communauté d'Agglomération du Pays Chatellerauldais](http://carto.grand-chatellerault.fr/)
- * description: Geoportal application launched in 2015 to view, edit, request layers grouped in several thematics. Four differents modules are avialable: desktop application, mobile application, edit application and routing application. Routing requests is based on OSRM with OpenStreetMap data. OpenStreetMap background layers are displayed by MapServer (basemaps project). Edit application is based on specific application for edition but can be done with also WFS-T service via TinyOWS. MapCache is used to managed on-the-fly seed of tiles cache.
+ * description: Geoportal application launched in 2015 to view, edit, request layers grouped in several themes. Four different modules are available: desktop application, mobile application, edit application and routing application. Routing requests are based on OSRM with OpenStreetMap data. OpenStreetMap background layers are displayed by MapServer (basemaps project). Edit application is based on specific application for edition but can be done with also WFS-T service via TinyOWS. MapCache is used to managed on-the-fly seed of tiles cache.
  * specs: GeoMapfish, MapServer 7.2, OpenLayers, Angular, PostGIS, OSRM, OpenStreetMap data
  * contact:  [@yjacolin](https://github.com/yjacolin)
 
@@ -53,8 +53,8 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----
 
 * site: [Fondazione Edmund Mach WMS](http://www.geodati.fmach.it/wms_catalogue/), [Fondazione Edmund Mach WFS](http://www.geodati.fmach.it/wfs_catalogue/)
-* description: Web services used by Fondazione Edmund Mach. The web interfaces to show the layers and services is done by ourself and released as free software
-* specs: Mapserver 6.4.1, [urlCapabilities](https://github.com/lucadelu/urlCapabilities)
+* description: Web services used by Fondazione Edmund Mach. The web interfaces to show the layers and services is done by our team and released as free software
+* specs: MapServer 6.4.1, [urlCapabilities](https://github.com/lucadelu/urlCapabilities)
 * contact: Luca Delucchi [@lucadelu](https://wiki.osgeo.org/wiki/User:Lucadelu)
 
 ----
@@ -103,13 +103,13 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 * site: [Internet Map Services City of Munich](http://maps.muenchen.de)
 * description: Internet maps of the administration of the City of Munich. This is a collection of 25+ maps of various aspects of the city (city plan, cycling lanes, groundwater etc.) The interface is in German, the links "Karte >" lead to the maps
-* specs: Mapserver 7.0.1, mapcache
+* specs: MapServer 7.0.1, mapcache
 * contact: Markus Spring <markus.spring@muenchen.de>
 
 ---- 
    
  * site: [LANIS WebGIS](http://map1.naturschutz.rlp.de/)
- * description: Environmental Information System of the Nature Conservation Administration Rhineland-Palatinate  Germany with a WebGIS Client and a PHP Mapserver Wrapper for OGC Services (WMS and WFS)
+ * description: Environmental Information System of the Nature Conservation Administration Rhineland-Palatinate  Germany with a WebGIS Client and a PHP MapServer Wrapper for OGC Services (WMS and WFS)
  * specs: MapServer, PHP MapScript, OpenLayers, Mapcache, PostGIS
  * contact: Sven Schroeter  <schroeter@netgis.de>
 
@@ -144,7 +144,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----      
  
  * site: [Quebec Forest Data WMS](https://geoegl.msp.gouv.qc.ca/ws/mffpecofor.fcgi?request=getcapabilities&service=wms&VERSION=1.3.0)
- * description: Interactive map featuring several layers of forest, ecological classification and LiDAR data from Quebec government. Its allows visualization, but also the free dowload of some products (ex.: LiDAR DTM, 1m resolution). The [interactive map](https://geoegl.msp.gouv.qc.ca/igo/mffpecofor/) also offers users the possibility to create custom maps. This application was launched in 2016 and is updated regularly..
+ * description: Interactive map featuring several layers of forest, ecological classification and LiDAR data from Quebec government. Its allows visualization, but also the free download of some products (ex.: LiDAR DTM, 1m resolution). The [interactive map](https://geoegl.msp.gouv.qc.ca/igo/mffpecofor/) also offers users the possibility to create custom maps. This application was launched in 2016 and is updated regularly..
  * specs: MapServer 7.0.4, PostGIS
  * contact: inventaires.forestiers@mffp.gouv.qc.ca
 
@@ -160,7 +160,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * site: [RIO - RaumInformation Oberberg](https://rio.obk.de/)
  * description: Geoportal Oberbergischer Kreis. In different applications you can
    view background and various thematic maps. For some themes feature info is available.
-   A gazetteer is implemented so you can search for adresses or parcels to navigate through the
+   A gazetteer is implemented so you can search for addresses or parcels to navigate through the
    map.
  * specs: MapServer, Mapbender, WMS, PostGIS, PostNAS 
  * contact: rioadmin@obk.de
