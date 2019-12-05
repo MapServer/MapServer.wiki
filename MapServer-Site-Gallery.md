@@ -81,7 +81,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----    
  * site: [Greenwood MapServer](https://greenwoodmap.com/tetonwy/mapserver/map)
  * description: Example of local government multi-departmental integration  
- * specs: MapServer, OpenLayers, PostGis
+ * specs: MapServer, OpenLayers, PostGIS
  * contact: [Greenwood Mapping, Inc. ](https://greenwoodmap.com)
 
 ----    
