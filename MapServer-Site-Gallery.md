@@ -141,6 +141,14 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * specs: MapServer 7.4.0, PHP MapScript, GDAL, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
+----
+
+ * site: [OpenBioMaps](http://openbiomaps.org)
+ * description: Open database framework (server and client apps) for biological databases. Custom servers can be created or public servers can be used for creating custom databases. The datasets can be supported with map visualization. 
+ * specs: MapServer 7.x, OpenLayers 3.11, jQuery, PHP, PostGIS
+ * Services: [WMS,WFS]
+ * contact: banm@vocs.unideb.hu
+
 ----      
  
  * site: [Quebec Forest Data WMS](https://geoegl.msp.gouv.qc.ca/ws/mffpecofor.fcgi?request=getcapabilities&service=wms&VERSION=1.3.0)
@@ -206,11 +214,3 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * description: Web site describing and providing access to many data sets produced by the USGS Mineral Resources Program, including mineral resource occurrences, geologic maps, geochemical analyses of earth materials, geophysical surveys, and geochronological data.  Data sets are connected to one another by means of a controlled vocabulary focused on geoscientific information, linked throughout and used to direct users to relevant data sets.  Map interfaces use WMS and WMTS provided by MapServer and MapCache; data query by custom jQuery calling PHP services to draw data from PostgreSQL.
  * specs: MapServer 7.2.2, OpenLayers 5, jQuery, Bootstrap, PHP, PostGIS, USGS and OpenStreetMap data
  * contact:  [@pschweitzerusgsgov](https://github.com/pschweitzerusgsgov)
-
-----
-
- * site: [OpenBioMaps](http://openbiomaps.org)
- * description: Open database framework (server and client apps) for biological databases. Custom servers can be created or public servers can be used for creating custom databases. The datasets can be supported with map visualization. 
- * specs: MapServer 7.x, OpenLayers 3.11, jQuery, PHP, PostGIS
- * Services: [WMS,WFS]
- * contact: banm@vocs.unideb.hu
