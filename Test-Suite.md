@@ -1,6 +1,6 @@
 # Location
 
-The MapServer test suite is called msautotest and is hosted in a separate repository at https://github.com/mapserver/msautotest
+The MapServer test suite is called msautotest and exists inside the /mapserver repository at https://github.com/mapserver/mapserver/tree/master/msautotest
 
 ## branching convention
 
