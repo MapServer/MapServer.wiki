@@ -2,6 +2,8 @@
 
 The MapServer test suite is called msautotest and exists inside the /mapserver repository at https://github.com/mapserver/mapserver/tree/master/msautotest
 
+> **_NOTE:_**  The official msautotest document now lives at https://www.mapserver.org/development/tests/autotest.html
+
 ## branching convention
 
 Test suites are versioned, under branch names that match the mapserver branch they correspond to. I.e, the testsuite for the 6.2 mapserver version is located in the branch-6-2 msautotest branch
