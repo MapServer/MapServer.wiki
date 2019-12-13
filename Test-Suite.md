@@ -4,7 +4,7 @@ The MapServer test suite is called msautotest and exists inside the /mapserver r
 
 ## branching convention
 
-Test suites are versionned, under branch names that match the mapserver branch they correspond to. I.e, the testsuite for the 6.2 mapserver version is located in the branch-6-2 msautotest branch
+Test suites are versioned, under branch names that match the mapserver branch they correspond to. I.e, the testsuite for the 6.2 mapserver version is located in the branch-6-2 msautotest branch
 
 ## submodule inside the mapserver repository
 
