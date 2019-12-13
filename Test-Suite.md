@@ -2,7 +2,7 @@
 
 The MapServer test suite is called msautotest and exists inside the /mapserver repository at https://github.com/mapserver/mapserver/tree/master/msautotest
 
-> **_NOTE:_**  The official msautotest document now lives at https://www.mapserver.org/development/tests/autotest.html
+> **_NOTE:_**  The official msautotest instructions now live at https://www.mapserver.org/development/tests/autotest.html
 
 ## branching convention
 
