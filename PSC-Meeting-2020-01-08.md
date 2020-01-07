@@ -8,6 +8,7 @@
 
 # Meeting Agenda
 
+* Add Jérôme Boué to the MapServer [PSC](https://mapserver.org/psc.html#psc)
 * MapServer release scheduling
   * next 7.4 point release, or 
   * discuss [7.6 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-7.6-Release-Plan)
