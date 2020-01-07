@@ -13,12 +13,12 @@
   * next 7.4 point release, or 
   * discuss [7.6 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-7.6-Release-Plan)
   * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
-* CITE/OGC Certification
+* CITE/OGC certification
 * Calendar year 2020 budget - ideas include:
   * Code sprint stipends
   * Release manager stipends
   * High-priority/value development stipends (e.g. c -> cpp)
-  * CITE/OGC Certification
+  * CITE/OGC certification
 * next meeting date
 
 # Minutes
