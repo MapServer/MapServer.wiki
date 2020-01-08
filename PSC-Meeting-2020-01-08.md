@@ -19,6 +19,7 @@
   * Release manager stipends
   * High-priority/value development support (e.g. c -> cpp)
   * CITE/OGC certification support
+* 2020 Sprint Plans
 * next meeting date
 
 # Minutes
