@@ -15,10 +15,10 @@
   * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
 * CITE/OGC certification
 * Calendar year 2020 budget - ideas include:
-  * Code sprint stipends
+  * Code sprint grant(s)
   * Release manager stipends
-  * High-priority/value development stipends (e.g. c -> cpp)
-  * CITE/OGC certification
+  * High-priority/value development support (e.g. c -> cpp)
+  * CITE/OGC certification support
 * next meeting date
 
 # Minutes
