@@ -20,6 +20,8 @@
   * High-priority/value development support (e.g. c -> cpp)
   * CITE/OGC certification support
 * 2020 Sprint Plans
+  * Attendees
+  * Focus
 * next meeting date
 
 # Minutes
