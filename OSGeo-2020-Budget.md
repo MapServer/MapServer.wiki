@@ -10,4 +10,4 @@ The MapServer PSC requests a 2020 budget of $x,xxx to fund operational activitie
   - OSGeo Code Sprint - Athens, May 2020 ($xxx)
   - OGC API Hackathons - TBD ($xxx)
 - OCG CITE RFC development ($xxx)
-- Emergency operations support (e.g. vulnerability response)
+- Emergency operations support (e.g. vulnerability management)
