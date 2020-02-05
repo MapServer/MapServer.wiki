@@ -9,4 +9,4 @@ The MapServer PSC requests a 2020 budget of up to $5,300 to fund operational act
 | Travel stipends<br>   - OSGeo Code Sprint - Athens, May 2020<br>   - OGC API Hackathons - TBD                                                                         | Medium     | $2,000 |
 | OCG CITE RFC development                                                                                                                                      | Medium     |   $800 |
 | Emergency operations support (e.g. vulnerability management)                                                                                                  | Low        | $1,000 |
-| **Total**                                                                                                                                                        |            | **5,300** |
+| **Total**                                                                                                                                                        |            | **$5,300** |
