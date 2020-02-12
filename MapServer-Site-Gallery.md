@@ -40,7 +40,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  
  * site: [CTD (Controlled Tile Drainage Tool)](https://demo.gatewaygeomatics.com/ctd/)
  * description: Application that accesses Canada's climate data API and allows users to select their farm location, and then calculates (from the nearest weather station) how much crop yield would increase in fields with controlled tile drainage.  Also generates dynamic charts.
- * specs: MapServer 7.4.0, PHP MapScript, OpenLayers, GeoExt, PostGIS
+ * specs: MapServer 7.6.0-dev, PHP MapScript, OpenLayers, GeoExt, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
 ----
