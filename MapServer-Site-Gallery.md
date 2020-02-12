@@ -32,7 +32,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----    
  
  * site: [COINAtlantic Search Utility](http://coinatlantic.tools/csu/)
- * description: Application that performs a live search for public WMS/KML on the web, and loads them on-the-fly, as well as saves search results in a PG database and parses the extents daily; also exports map in various formats.
+ * description: Application that performs a live search for public WMS/KML/ArcREST API services on the web, and loads them on-the-fly, as well as saves search results in a PG database and parses the extents daily; also exports map in various formats.
  * specs: MapServer 7.4.0, PHP MapScript, OpenLayers, GeoExt, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
