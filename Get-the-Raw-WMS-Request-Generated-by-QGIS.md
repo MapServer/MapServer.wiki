@@ -1,3 +1,7 @@
+Since QGIS 3.6 you can use the "QGIS Network Logger" plugin: https://plugins.qgis.org/plugins/qgisnetworklogger/
+
+Here is an alternative method:
+
   - download and install the software "Fiddler" (Google will help you find its current 
 download location)
   - start Fiddler and leave it running
