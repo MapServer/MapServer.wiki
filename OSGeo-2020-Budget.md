@@ -1,5 +1,3 @@
-** DRAFT **
-
 The MapServer PSC requests a 2020 budget of up to $5,300 to fund operational activities that includes:
 
 
