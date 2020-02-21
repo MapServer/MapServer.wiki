@@ -8,3 +8,6 @@ The MapServer PSC requests a 2020 budget of up to $5,300 to fund operational act
 | OCG CITE RFC development                                                                                                                                      | Medium     |   $800 |
 | Emergency operations support (e.g. vulnerability management)                                                                                                  | Low        | $1,000 |
 | **Total**                                                                                                                                                        |            | **$5,300** |
+
++1's from Steve, Jukka, Seth, Jérome, Even, Tom, Jeff, Stephan, Daniel 
+[Budget Motion Thread](https://lists.osgeo.org/pipermail/mapserver-dev/2020-February/016068.html)
