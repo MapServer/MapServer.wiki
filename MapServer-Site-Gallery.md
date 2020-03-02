@@ -52,6 +52,13 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ----
 
+ * site: [DRRKS Maps](http://drr.ikcest.org/map/)
+ * description: Disaster Risk Reduction Knowledge Service is subordinate to the International Knowledge Center for Engineering Sciences and Technology (IKCEST). It is founded under the United Nations Educational, Scientific and Cultural Organization (shortened as “UNESCO”) Framework Agreement. We have got lots of maps published via MapServer and MapProxy, and we have developed the application for using based on Leaflet.
+ * specs: MapServer 7.2.2, MapProxy 1.12.0, Leaflet 1.3.1.
+ * contact:  [@bukun](https://github.com/bukun)
+
+----
+
 * site: [Fondazione Edmund Mach WMS](http://www.geodati.fmach.it/wms_catalogue/), [Fondazione Edmund Mach WFS](http://www.geodati.fmach.it/wfs_catalogue/)
 * description: Web services used by Fondazione Edmund Mach. The web interfaces to show the layers and services is done by our team and released as free software
 * specs: MapServer 6.4.1, [urlCapabilities](https://github.com/lucadelu/urlCapabilities)
@@ -224,10 +231,3 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * description: Web site describing and providing access to many data sets produced by the USGS Mineral Resources Program, including mineral resource occurrences, geologic maps, geochemical analyses of earth materials, geophysical surveys, and geochronological data.  Data sets are connected to one another by means of a controlled vocabulary focused on geoscientific information, linked throughout and used to direct users to relevant data sets.  Map interfaces use WMS and WMTS provided by MapServer and MapCache; data query by custom jQuery calling PHP services to draw data from PostgreSQL.
  * specs: MapServer 7.2.2, OpenLayers 5, jQuery, Bootstrap, PHP, PostGIS, USGS and OpenStreetMap data
  * contact:  [@pschweitzerusgsgov](https://github.com/pschweitzerusgsgov)
-
-----
-
- * site: [Maps for DRRKS](http://drr.ikcest.org/map/)
- * description: Disaster Risk Reduction Knowledge Service is subordinate to the International Knowledge Center for Engineering Sciences and Technology (IKCEST). It is founded under the United Nations Educational, Scientific and Cultural Organization (shortened as “UNESCO”) Framework Agreement. We have got lots of maps published via MapServer and MapProxy, and we have developed the application for using based on Leaflet.
- * specs: MapServer 7.2.2, MapProxy 1.12.0, Leaflet 1.3.1.
- * contact:  [@bukun](https://github.com/bukun)
