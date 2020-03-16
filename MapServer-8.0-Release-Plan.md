@@ -18,8 +18,7 @@
 
                                                                    
 ## Planned Dates
-
-TBD
+* aiming for August 2020
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
