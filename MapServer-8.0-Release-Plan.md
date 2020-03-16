@@ -7,7 +7,7 @@
 * fully support PROJ 6+ (need lead)
 * fully support upcoming "OGC API", also called "WFS 3", standard (need lead)
 * MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) (Daniel)
-* change WMS GetMap STYLES parameter to mandatory ([issue #6012](https://github.com/mapserver/mapserver/issues/6012))
+* change WMS GetMap STYLES parameter to mandatory ([#6012](https://github.com/mapserver/mapserver/issues/6012))
 * ...
 
 ## Other notable enhancements include:
