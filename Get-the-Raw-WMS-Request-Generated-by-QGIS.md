@@ -1,4 +1,6 @@
- - **Since QGIS 3.6 you can use the "QGIS Network Logger" plugin:** https://plugins.qgis.org/plugins/qgisnetworklogger/
+ - **Since QGIS 3.6 you can use the "QGIS Network Logger" plugin:** https://plugins.qgis.org/plugins/qgisnetworklogger/ 
+
+    ![QGIS Network Logger (thanks RichardD !)](https://gatewaygeomatics.com/dl/qgis-network-logger.png)
 
  - **Or, here is an alternative method:**
 
