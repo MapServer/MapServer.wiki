@@ -30,7 +30,7 @@ _Note: starting on IRC and will move to Jitsi if necessary..._
 
 # Minutes
 
-* log: 
+* log: http://irclogs.geoapt.com/mapserver/%23mapserver.2019-07-25.log
 * attending:
   * 
     
