@@ -12,11 +12,11 @@
 
 We will plan for a sufficient number of betas and release candidates (RC) aiming for a final release end of February 2020:
 
-* feature freeze 2020-02-14
-* branch-7-6 creation, 7.6.0-beta1: 2020-02-17 
-* 7.6.0-beta2 (if necessary): 2020-02-21
-* 7.6.0-rc1: 2020-02-28
-* 7.6.0 (final): 2020-03-06
+* feature freeze 2020-03-21
+* branch-7-6 creation, 7.6.0-beta1: 2020-03-22 
+* 7.6.0-beta2 (if necessary): 2020-03-27
+* 7.6.0-rc1: 2020-04-03
+* 7.6.0 (final): 2020-04-10
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
