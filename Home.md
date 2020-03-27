@@ -59,3 +59,4 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [Install-mapserver-on-ubuntu-18.04-from-official-repository](/mapserver/mapserver/wiki/Install-mapserver-on-ubuntu-18.04-from-official-repository)
 * [PHPMapScript](http://trac.osgeo.org/mapserver/wiki/PHPMapScript) notes on old Trac wiki (and examples)
 * [Reproject PostGIS layer](/mapserver/mapserver/wiki/Reproject-PostGIS-Layer) (and working mapfile example)
+* [Mapserver cutting off symbol close to tile edges](/mapserver/mapserver/wiki/Mapserver-cutting-off-symbol-close-to-tile-edges)
