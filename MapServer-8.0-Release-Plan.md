@@ -6,7 +6,7 @@
 * rename shp2img utility to map2img (jeff)
 * fully support PROJ 6+ (need lead)
 * fully support upcoming "OGC API", also called "WFS 3", standard (need lead)
-* MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) (Daniel)
+* MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) ([ticket#6024](https://github.com/mapserver/mapserver/issues/6024))(Daniel)
 * change WMS GetMap STYLES parameter to mandatory ([#6012](https://github.com/mapserver/mapserver/issues/6012))
 * ...
 
