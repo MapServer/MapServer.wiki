@@ -14,6 +14,8 @@ The following tools allow you to create and manage MapServer .map files (please 
 
 - mappyfile: http://mappyfile.readthedocs.io/en/latest/
 
+- Notepad++ syntax coloring: https://ms4w.com/trac/wiki/Notepad++MapServerStyle
+
 - ScribeUI: http://scribeui.org/
 
 
