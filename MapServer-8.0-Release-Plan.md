@@ -9,6 +9,7 @@
 * MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) ([ticket#6024](https://github.com/mapserver/mapserver/issues/6024))(Daniel)
 * change WMS GetMap STYLES parameter to mandatory ([#6012](https://github.com/mapserver/mapserver/issues/6012))
 * add metadataurl_list metadata parameter for WMS/WFS/WCS ([#6031](https://github.com/mapserver/mapserver/issues/6031)) (Even)
+* improve SLD <label> conformance for SLD ([#6017](https://github.com/mapserver/mapserver/pull/6017)) (Jérome)
 * ...
 
 ## Other notable enhancements include:
