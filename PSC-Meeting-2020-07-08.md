@@ -18,6 +18,5 @@
 # Minutes
 
 * log: http://irclogs.geoapt.com/mapserver/%23mapserver.2020-07-08.log
-* attending:
-  * 
+
     
