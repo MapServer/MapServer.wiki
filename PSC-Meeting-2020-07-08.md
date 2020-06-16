@@ -4,7 +4,7 @@
 
 # Meeting Location
 
-* IRC channel: #mapserver ([connect in browser](https://webchat.freenode.net/#mapserver))
+* IRC channel: #mapserver on Freenode ([connect in browser](https://webchat.freenode.net/#mapserver))
 
 # Meeting Agenda
 
