@@ -1,5 +1,5 @@
 # Meeting time
-* 2020-07-07 @ [15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=07&day=07&hour=17&min=0&sec=0)
+* 2020-07-07 @ [17:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=07&day=07&hour=17&min=0&sec=0)
 * 1 hour in length
 
 # Meeting Location
