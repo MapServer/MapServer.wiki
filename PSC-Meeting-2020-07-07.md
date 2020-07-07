@@ -16,6 +16,7 @@
     * breaking changes for 8.0:
       * proposed [syntax changes](https://github.com/mapserver/mapserver/wiki/Mapfile-Syntax-Changes-for-8.0)
       * CGI parameter changes (i.e. default mode=map)
+      * rename shp2img utility to 'map2img'
       * drop legacy template tags (mostly associated with mode=browse)
       * drop support for old versions of library dependencies?
       * drop unmaintained code (i.e. OpenGL, native PHP MapScript, 'experimental' pixman support, ...)?
