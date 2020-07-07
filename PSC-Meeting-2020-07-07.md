@@ -18,7 +18,7 @@
     * CGI parameter changes (i.e. default mode=map)
     * drop legacy template tags (mostly associated with mode=browse)
     * drop support for old versions of library dependencies?
-    * drop unmaintained code (i.e. OpenGL, native PHP MapScript)?
+    * drop unmaintained code (i.e. OpenGL, native PHP MapScript, 'experimental' pixman support, ...)?
 * Geostyler [Mapfile Parser](https://github.com/geostyler/geostyler-mapfile-parser)
 * *your items here*
 * next meeting date
