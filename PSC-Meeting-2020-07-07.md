@@ -12,6 +12,8 @@
 * MapServer release scheduling
   * 7.6.1 release 31 July 
   * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
+* TinyOWS
+* Geostyler [Mapfile Parser](https://github.com/geostyler/geostyler-mapfile-parser)
 * *your items here*
 * next meeting date
 
