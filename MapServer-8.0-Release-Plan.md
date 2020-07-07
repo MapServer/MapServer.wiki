@@ -10,6 +10,7 @@
 * change WMS GetMap STYLES parameter to mandatory ([#6012](https://github.com/mapserver/mapserver/issues/6012))
 * add metadataurl_list metadata parameter for WMS/WFS/WCS ([#6031](https://github.com/mapserver/mapserver/issues/6031)) (Even)
 * improve label conformance for SLD ([#6017](https://github.com/mapserver/mapserver/pull/6017)) (Jérome)
+* add option for point queries to find the closest feature in a layer. Currently finds first feature but may not be the closest when using tolerance values for points and lines. (Steve)
 * ...
 
 ## Other notable enhancements include:
