@@ -14,9 +14,9 @@
   * 7.6.1 release 31 July 
   * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
   * breaking changes for 8.0:
-    * [syntax changes](https://github.com/mapserver/mapserver/wiki/Mapfile-Syntax-Changes-for-8.0)
+    * proposed [syntax changes](https://github.com/mapserver/mapserver/wiki/Mapfile-Syntax-Changes-for-8.0)
     * CGI parameter changes (i.e. default mode=map)
-    * remove legacy template tags (mostly associated with mode=browse)
+    * drop legacy template tags (mostly associated with mode=browse)
     * drop support for old versions of library dependencies?
     * drop unmaintained code (i.e. OpenGL)?
 * Geostyler [Mapfile Parser](https://github.com/geostyler/geostyler-mapfile-parser)
