@@ -55,7 +55,7 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [Python MapScript via WSGI example](https://gist.github.com/tomkralidis/9adbd4864c03647aa7eb4f96a3c33297)
 * [Render images straight out of S3 with the vsicurl driver](/mapserver/mapserver/wiki/Render-images-straight-out-of-S3-with-the-vsicurl-driver)
 * [Debug WMS Services in QGIS](/mapserver/mapserver/wiki/Get-the-Raw-WMS-Request-Generated-by-QGIS)
-* [Raster Layers: GDAL PostGISRaster Tricks](/mapserver/mapserver/wiki/Raster-Layers:-GDAL-PostGISRaster-Tricks)
+* [Raster Layers: GDAL PostGISRaster Tricks](/mapserver/mapserver/wiki/GDAL-PostGISRaster-Tricks-for-Raster-Layers)
 * [Install-mapserver-on-ubuntu-18.04-from-official-repository](/mapserver/mapserver/wiki/Install-mapserver-on-ubuntu-18.04-from-official-repository)
 * [PHPMapScript](http://trac.osgeo.org/mapserver/wiki/PHPMapScript) notes on old Trac wiki (and examples)
 * [Reproject PostGIS layer](/mapserver/mapserver/wiki/Reproject-PostGIS-Layer) (and working mapfile example)
