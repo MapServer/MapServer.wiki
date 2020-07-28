@@ -155,7 +155,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
          psql -U postgres -d osm
 ```
 * then type: \d
-* a list of tables should be displayed, such as (for PostgreSQL version 12) :
+* a list of tables should be displayed, such as (for PostgreSQL version 12 / PostGIS 3) :
 ```
                    List of relations
       Schema  |       Name        |   Type   |  Owner
