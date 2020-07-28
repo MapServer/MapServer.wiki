@@ -55,7 +55,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
     * download the [Windows binaries](https://ci.appveyor.com/api/projects/openstreetmap/osm2pgsql/artifacts/osm2pgsql_Release.zip?tag=0.92.0) (2MB) (Note: link no longer valid; see repository for valid link https://github.com/openstreetmap/osm2pgsql)
     * extract inside your "Program Files" directory
     * add that directory to your PATH environment variable (so you can open a command prompt window and type 'osm2pgsql --help')
-* [Notepad++](http://notepad-plus-plus.org/)
+* [Notepad++](https://notepad-plus-plus.org/)
   * an excellent free text editor
   * download/install the latest version
 
