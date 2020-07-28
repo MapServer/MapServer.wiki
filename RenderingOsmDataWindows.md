@@ -226,9 +226,9 @@ You have several choices/options for how to obtain the OSM data.  Save the file 
    * goto https://www.openstreetmap.org/
    * zoom the map to the small area that you want
    * click on the 'Export' tab
-   * select the format: 'OpenStreetMap XML Data' and press 'Export'
+   * press 'Export'
    * save the generated .osm file on your local machine
-[[http://download.osgeo.org/mapserver/docs/github-images/osm-export.jpg]]                                    
+[[http://download.osgeo.org/mapserver/docs/github-images/osm-export.png]]                                    
 _Note:_ During the creation of this document the file used was the .osm.bz2 file of Rhode Island downloaded from CloudMade, which is no longer available, instead you can use extracts from [Geofabrik](https://download.geofabrik.de/)
 
 ## <a name="osm-import"></a>Step 7. Import OSM Data into PostgreSQL
