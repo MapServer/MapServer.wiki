@@ -45,7 +45,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
   * select "Run Git from the Windows Command Prompt" (leave the rest as default)
   * after install, open a new command window and type: git
 * [PostgreSQL](https://www.postgresql.org/)
-  * make sure to install PostGIS 2.0
+  * make sure to install PostGIS 2.0 (or the most recent version)
   * see Step 2 below for full installation instructions
 * [MS4W](https://ms4w.com/)
   * follow the instructions in Step 4 below.
