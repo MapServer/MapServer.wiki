@@ -127,11 +127,18 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
       * Click "OK" again
       * Now open a new command window and try the psql command
 * These instructions assume that you already have a PostgreSQL 'postgres' user
-* Open a command prompt and enter the following commands ( the password will always be: postgres )
+* Open a command prompt and enter the following commands ( the password will always be: postgres ),
+  assuming that you have a recent PostgreSQL version such as 12:
 ```
-         --createdb -E utf8 -U postgres osm
-
-         CREATE DATABASE osm OWNER postgres ENCODING 'UTF8';
+         createdb.exe -E utf8 -U postgres osm
+         
+               which is similar to the SQL statement: CREATE DATABASE osm OWNER postgres ENCODING 'UTF8';
+               
+         psql -U postgres -d osm -c "CREATE EXTENSION postgis;"
+         psql -U postgres -d osm -c "CREATE EXTENSION postgis_topology;"
+```
+* for older PostgreSQL versions, you might have to execute:
+```        
 
          psql -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\postgis.sql"
 
@@ -139,7 +146,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 
          psql -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\legacy.sql"
 ```
-* We must also apply a patch.  Download the patch file to your local machine: [legacy-postgis-gist.sql](https://github.com/downloads/mapserver/docs/legacy-postgis-gist.sql) (you might have to "File/Save Page As" in your browser).  Then execute in the directory that you downloaded the file to:
+* also for older PostgreSQL versions, you must also apply a patch.  Download the patch file to your local machine: [legacy-postgis-gist.sql](https://github.com/downloads/mapserver/docs/legacy-postgis-gist.sql) (you might have to "File/Save Page As" in your browser).  Then execute in the directory that you downloaded the file to:
 ```
          psql -U postgres -d osm -f "legacy-postgis-gist.sql"
 ```
@@ -148,14 +155,17 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
          psql -U postgres -d osm
 ```
 * then type: \d
-* a list of tables should be displayed, such as:
+* a list of tables should be displayed, such as (for PostgreSQL version 12) :
 ```
                    List of relations
-     Schema |       Name        | Type  |  Owner
-    --------+-------------------+-------+----------
-     public | geography_columns | view  | postgres
-     public | geometry_columns  | view  | postgres
-     public | spatial_ref_sys   | table | postgres
+      Schema  |       Name        |   Type   |  Owner
+    ----------+-------------------+----------+----------
+     public   | geography_columns | view     | postgres
+     public   | geometry_columns  | view     | postgres
+     public   | spatial_ref_sys   | table    | postgres
+     topology | layer             | table    | postgres
+     topology | topology          | table    | postgres
+     topology | topology_id_seq   | sequence | postgres
 ```
      
 * note: to exit that database connection, type: \q
