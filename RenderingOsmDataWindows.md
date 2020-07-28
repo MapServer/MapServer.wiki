@@ -134,25 +134,25 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
          
                which is similar to the SQL statement: CREATE DATABASE osm OWNER postgres ENCODING 'UTF8';
                
-         psql -U postgres -d osm -c "CREATE EXTENSION postgis;"
-         psql -U postgres -d osm -c "CREATE EXTENSION postgis_topology;"
+         psql.exe -U postgres -d osm -c "CREATE EXTENSION postgis;"
+         psql.exe -U postgres -d osm -c "CREATE EXTENSION postgis_topology;"
 ```
 * for older PostgreSQL versions, you might have to execute:
 ```        
 
-         psql -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\postgis.sql"
+         psql.exe -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\postgis.sql"
 
-         psql -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\spatial_ref_sys.sql"
+         psql.exe -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\spatial_ref_sys.sql"
 
-         psql -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\legacy.sql"
+         psql.exe -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\legacy.sql"
 ```
 * also for older PostgreSQL versions, you must also apply a patch.  Download the patch file to your local machine: [legacy-postgis-gist.sql](https://github.com/downloads/mapserver/docs/legacy-postgis-gist.sql) (you might have to "File/Save Page As" in your browser).  Then execute in the directory that you downloaded the file to:
 ```
-         psql -U postgres -d osm -f "legacy-postgis-gist.sql"
+         psql.exe -U postgres -d osm -f "legacy-postgis-gist.sql"
 ```
 * try connecting to the 'osm' database:
 ```
-         psql -U postgres -d osm
+         psql.exe -U postgres -d osm
 ```
 * then type: \d
 * a list of tables should be displayed, such as (for PostgreSQL version 12 / PostGIS 3) :
@@ -261,7 +261,7 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 * If you get an error allocating ways(nodes), retry the above command with the parameter -s (slim mode)
 * Verify that the tables were created, by either using pgAdmin III (StartMenu/Programs/PostgreSQL 9.1/pgAdmin III/) or connect to the database through the commandline and display the table names with the command:
 ```
-         psql -U postgres -d osm -c \d
+         psql.exe -U postgres -d osm -c \d
 ```
 * which returns a list of the new tables, such as:
 ```
@@ -286,11 +286,11 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 * Now we will use a script to modify our table schema in the osm database
   * cd to the /basemaps/contrib/ folder, and then execute:
 ```
-            psql -U postgres -d osm -f "osm2pgsql-to-imposm-schema.sql"
+            psql.exe -U postgres -d osm -f "osm2pgsql-to-imposm-schema.sql"
 ```
 * Verify that the tables were created, by either using pgAdmin III (StartMenu/Programs/PostgreSQL 9.1/pgAdmin III/) or connect to the database through the commandline and display the table names with the command:
 ```
-         psql -U postgres -d osm -c \d
+         psql.exe -U postgres -d osm -c \d
 ```
   which returns a full list of the new tables, such as:
 ```
@@ -370,7 +370,7 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 * First we need to get the extent of our data, so we will use PostGIS
   * in the command window, execute the following:
 ```
-              psql -U postgres -d osm -c "SELECT ST_extent(way) FROM osm_line"
+              psql.exe -U postgres -d osm -c "SELECT ST_extent(way) FROM osm_line"
 ```
     which will return the extents such as:
 ```
@@ -580,5 +580,5 @@ This document showed how to download and process one single file (for the state 
 ```
 * Then re-modify the tables:
 ```
-         psql -U postgres -d osm -f "osm2pgsql-to-imposm-schema.sql"
+         psql.exe -U postgres -d osm -f "osm2pgsql-to-imposm-schema.sql"
 ```
