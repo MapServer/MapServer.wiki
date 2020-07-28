@@ -64,8 +64,8 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 
 ### Download PostgreSQL
 
-* Goto http://www.postgresql.org/download/windows
-* Click on the link to "Download the one click installer," which will take you to: http://www.enterprisedb.com/products-services-training/pgdownload#windows.
+* Goto https://www.postgresql.org/download/windows
+* Click on the link to "Download the installer," which will take you to: http://www.enterprisedb.com/products-services-training/pgdownload#windows.
 * Click on the Version 9.1.4 (or whatever is latest) download button for your version of Windows. ('Win x86-32')
 * Click "Save" (or whatever you browser supports)
 * Navigate to where the installation file (named something like postgresql-9.1.4-1-windows.exe) is located and double-click on it to launch the installer.
