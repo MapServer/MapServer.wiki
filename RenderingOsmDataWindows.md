@@ -58,6 +58,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 * [Notepad++](https://notepad-plus-plus.org/)
   * an excellent free text editor
   * download/install the latest version
+  * be sure to configure to display your .map files with colors: https://ms4w.com/trac/wiki/Notepad++MapServerStyle
 
 ## <a name="pg"></a>Step 2. Install PostgreSQL
 
