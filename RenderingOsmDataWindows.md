@@ -15,7 +15,7 @@
 
 # Background
 
-This wiki page will be used to create a Cookbook Recipe for sharing freely available [OpenStreetMap](http://openstreetmap.org)(OSM) data using [MapServer](http://www.mapserver.org), on the Windows platform.  Assumptions are that you are able to use a Windows Command Prompt.  This document is designed for installations on Windows 7 and Vista 32bit.
+This wiki page will be used to create a Cookbook Recipe for sharing freely available [OpenStreetMap](https://openstreetmap.org)(OSM) data using [MapServer](https://www.mapserver.org), on the Windows platform.  Assumptions are that you are able to use a Windows Command Prompt.  This document is designed for installations on Windows 7 and Vista 32bit.
 
 ## <a name="req"></a>Step 1. Install Required Software
 
@@ -49,7 +49,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
   * see Step 2 below for full installation instructions
 * [MS4W](https://ms4w.com/)
   * follow the instructions in Step 4 below.
-* [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql)
+* [osm2pgsql](https://wiki.openstreetmap.org/wiki/Osm2pgsql)
   * note that osm2pgsql is included in MS4W version 4.0 👍 and will be now included in all MS4W releases (simply execute 'setenv.bat' first)
   * for MS4W < 4 
     * download the [Windows binaries](https://ci.appveyor.com/api/projects/openstreetmap/osm2pgsql/artifacts/osm2pgsql_Release.zip?tag=0.92.0) (2MB) (Note: link no longer valid; see repository for valid link https://github.com/openstreetmap/osm2pgsql)
@@ -109,7 +109,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 * There should be an icon labeled "Extensions"
 * Click on the "+" sign next to the "Extensions" icon
 * If you see the items "postgis" and "postgis_topology" listed under the extensions, congrats! PostGIS 2.0 is installed.
-[[http://download.osgeo.org/mapserver/docs/github-images/pgadmin-postgis.jpg]]
+[[https://download.osgeo.org/mapserver/docs/github-images/pgadmin-postgis.jpg]]
 ## <a name="osm-db"></a>Step 3. Create the OSM Database Instance
 
 * Make sure the 'C:/Program Files/PostgreSQL/xx/bin/' directory is added to your PATH environment variable
@@ -197,7 +197,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 ```
 * Finally open your Web browser (Firefox, Chrome, or Edge/Internet Explorer) and goto http://127.0.0.1
   * the MS4W homepage should be displayed such as:
-[[http://download.osgeo.org/mapserver/docs/github-images/ms4w-home.png]]   
+[[https://download.osgeo.org/mapserver/docs/github-images/ms4w-home.png]]   
 * Join the MS4W-users mailing list, to follow updates and releases (https://ms4w.com/forum)
    
 ## <a name="dir"></a>Step 5. Prepare a Working Directory
@@ -228,7 +228,7 @@ You have several choices/options for how to obtain the OSM data.  Save the file 
    * click on the 'Export' tab
    * press 'Export'
    * save the generated .osm file on your local machine
-[[http://download.osgeo.org/mapserver/docs/github-images/osm-export.png]]                                    
+[[https://download.osgeo.org/mapserver/docs/github-images/osm-export.png]]                                    
 _Note:_ During the creation of this document the file used was the .osm.bz2 file of Rhode Island downloaded from CloudMade, which is no longer available, instead you can use extracts from [Geofabrik](https://download.geofabrik.de/)
 
 ## <a name="osm-import"></a>Step 7. Import OSM Data into PostgreSQL
@@ -509,7 +509,7 @@ We should make some minor adjustments to the generated mapfile.  Open /basemaps/
         #CONFIG "MS_ERRORFILE" "stderr"
         #CONFIG "PROJ_LIB" "/cygdrive/c/ms4w/apps/osm/basemaps"
 ```
-  * This mapfile uses "List expressions", new with mapserver 6.4. For older mapserver version you need to modify the mapfile by replacing the expressions as explained [here](http://mapserver.org/fr/mapfile/expressions.html#list-expressions)
+  * This mapfile uses "List expressions", new with mapserver 6.4. For older mapserver version you need to modify the mapfile by replacing the expressions as explained [here](https://mapserver.org/mapfile/expressions.html#list-expressions)
 
   * If you are using mapserver version below 6.2, you need to modify the TYPE of "placesX" layers. The TYPE of theses layers should be ANNOTATION instead of POINT. [See this issue](https://github.com/mapserver/basemaps/issues/9)
 
@@ -517,7 +517,7 @@ We should make some minor adjustments to the generated mapfile.  Open /basemaps/
 
 ## Testing with shp2img
 
-shp2img is a simple commandline tool, that requires a mapfile and can output a map image, or display an error.  After reviewing its [documentation page](http://www.mapserver.org/utilities/shp2img.html), try the following:
+shp2img is a simple commandline tool, that requires a mapfile and can output a map image, or display an error.  After reviewing its [documentation page](https://mapserver.org/utilities/shp2img.html), try the following:
 * in a command prompt window, cd to C:/ms4w and execute the following command:
 ```
           setenv.bat
@@ -544,7 +544,7 @@ shp2img is a simple commandline tool, that requires a mapfile and can output a m
               msDrawMap() total time: 0.961s
               msSaveImage(output.png) total time: 0.192s
 ```
-[[http://download.osgeo.org/mapserver/docs/github-images/shp2img-output.jpg]]
+[[https://download.osgeo.org/mapserver/docs/github-images/shp2img-output.jpg]]
 
 ### Testing with OpenLayers Template
 
@@ -559,7 +559,7 @@ Since MapServer 6.0, you can now display your mapfile in an OpenLayers template,
 ```
 * or: [[http://localhost/cgi-bin/mapserv.exe?mode=browse&template=openlayers&layers=all&map=C:/ms4w/apps/osm/basemaps/osm-google.map]]
 
-[[http://download.osgeo.org/mapserver/docs/github-images/ol-template.jpg]]
+[[https://download.osgeo.org/mapserver/docs/github-images/ol-template.jpg]]
 
 ## <a name="osm-add"></a>Step 11. Adding More OSM Data
 
