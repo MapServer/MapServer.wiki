@@ -216,20 +216,20 @@ Using either Windows Explorer or through the command window:
 
 You have several choices/options for how to obtain the OSM data.  Save the file inside the data directory: C:/ms4w/apps/osm/data
 
-1. Download the entire [planet OSM file](http://planet.openstreetmap.org/) (~20 GB)
+1. Download the entire [planet OSM file](https://planet.openstreetmap.org/) (~20 GB)
    * released every Thursday, using this planet file will be the latest OSM data available
    * extracts to ~250GB
    * you may want to use another option if you need a specific region only
 2. Or, download a .osm file of a specific region (country, state, or province)
    * there are various sites for [country extracts](http://wiki.openstreetmap.org/wiki/Planet.osm#Country_and_area_extracts)
 3. Or, use the HTTP API to download your specific region (this can only be used for **small regions**)
-   * goto http://www.openstreetmap.org/
+   * goto https://www.openstreetmap.org/
    * zoom the map to the small area that you want
    * click on the 'Export' tab
    * select the format: 'OpenStreetMap XML Data' and press 'Export'
    * save the generated .osm file on your local machine
 [[http://download.osgeo.org/mapserver/docs/github-images/osm-export.jpg]]                                    
-_Note:_ During the creation of this document the file used was the .osm.bz2 file of Rhode Island downloaded from [CloudMade](http://downloads.cloudmade.com/americas/northern_america/united_states/rhode_island#downloads_breadcrumbs)
+_Note:_ During the creation of this document the file used was the .osm.bz2 file of Rhode Island downloaded from CloudMade, which is no longer available, instead you can use [Geofabrik](https://download.geofabrik.de/)
 
 ## <a name="osm-import"></a>Step 7. Import OSM Data into PostgreSQL
 
