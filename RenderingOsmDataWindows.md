@@ -137,7 +137,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
          psql -U postgres -d osm -c "CREATE EXTENSION postgis;"
          psql -U postgres -d osm -c "CREATE EXTENSION postgis_topology;"
 ```
-* for older PostgreSQL versions, you might have to execute:
+  * for older PostgreSQL versions, you might have to execute:
 ```        
 
          psql -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\postgis.sql"
@@ -146,7 +146,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 
          psql -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\legacy.sql"
 ```
-* also for older PostgreSQL versions, you must also apply a patch.  Download the patch file to your local machine: [legacy-postgis-gist.sql](https://github.com/downloads/mapserver/docs/legacy-postgis-gist.sql) (you might have to "File/Save Page As" in your browser).  Then execute in the directory that you downloaded the file to:
+  * also for older PostgreSQL versions, you must also apply a patch.  Download the patch file to your local machine: [legacy-postgis-gist.sql](https://github.com/downloads/mapserver/docs/legacy-postgis-gist.sql) (you might have to "File/Save Page As" in your browser).  Then execute in the directory that you downloaded the file to:
 ```
          psql -U postgres -d osm -f "legacy-postgis-gist.sql"
 ```
