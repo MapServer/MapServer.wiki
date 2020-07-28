@@ -19,7 +19,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 
 ## <a name="req"></a>Step 1. Install Required Software
 
-* [7-zip](http://www.7-zip.org/)
+* [7-zip](https://www.7-zip.org/)
   * used to extract the compressed .osm files (although it is not necessary to extract them) 
   * supports .bz2 compression
   * you should enable all formats through Tools/Options
@@ -27,7 +27,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
       * Within the 7-Zip File Manager choose Tools > Options
       * Under the system tab choose 'Select all'
       * Press OK: now any bz2 files should automatically open in 7-Zip
-* [Cygwin](http://www.cygwin.com/)
+* [Cygwin](https://www.cygwin.com/)
   * download and save the [installer](http://cygwin.com/setup-x86.exe) (hint: don't delete this file after, as it can be used to modify your install)
   * run the installer
     * keep defaults
@@ -40,14 +40,14 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
       * **python** (in the "Python" category)
     * click "Next"
     * click "Finish"
-* [Git](http://git-scm.com/downloads)
+* [Git](https://git-scm.com/downloads)
   * install Windows binaries
   * select "Run Git from the Windows Command Prompt" (leave the rest as default)
   * after install, open a new command window and type: git
-* [PostgreSQL](http://www.postgresql.org/)
+* [PostgreSQL](https://www.postgresql.org/)
   * make sure to install PostGIS 2.0
   * see Step 2 below for full installation instructions
-* [MS4W](http://ms4w.com/)
+* [MS4W](https://ms4w.com/)
   * follow the instructions in Step 4 below.
 * [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql)
   * note that osm2pgsql is included in MS4W version 4.0 👍 and will be now included in all MS4W releases (simply execute 'setenv.bat' first)
