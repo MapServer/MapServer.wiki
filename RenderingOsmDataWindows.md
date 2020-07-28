@@ -162,7 +162,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 
 ## <a name="ms4w"></a>Step 4. Install MapServer for Windows (MS4W)
 
-* download the latest [MS4W zip archive](http://www.ms4w.com/download.html#download) developed by Gateway Geomatics (such as 'ms4w_3.0.6.zip')
+* download the latest [MS4W zip archive](http://www.ms4w.com/download.html#download) developed by Gateway Geomatics (such as 'ms4w_4.0.4.zip')
 * extract the contents to the root of a drive (so you have something like C:/ms4w)
 * open a command prompt window and cd to the ms4w directory
 * execute the following command:
@@ -175,10 +175,11 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 ```
 * which should return something like:
 ```
-         MapServer version 6.2.0-beta1 OUTPUT=GIF OUTPUT=PNG OUTPUT=JPEG OUTPUT=KML SUPPORTS=PROJ 
-         SUPPORTS=GD SUPPORTS=AGG SUPPORTS=FREETYPE SUPPORTS=CAIRO SUPPORTS=ICONV SUPPORTS=FRIBIDI 
-         SUPPORTS=WMS_SERVER SUPPORTS=WMS_CLIENT SUPPORTS=WFS_SERVER SUPPORTS=WFS_CLIENT 
-         SUPPORTS=WCS_SERVER SUPPORTS=SOS_SERVER SUPPORTS=FASTCGI SUPPORTS=THREADS SUPPORTS=GEOS 
+         MapServer version 7.7.0-dev (MS4W 4.0.4) OUTPUT=PNG OUTPUT=JPEG OUTPUT=KML 
+         SUPPORTS=PROJ SUPPORTS=AGG SUPPORTS=FREETYPE SUPPORTS=CAIRO SUPPORTS=SVG_SYMBOLS 
+         SUPPORTS=SVGCAIRO SUPPORTS=ICONV SUPPORTS=FRIBIDI SUPPORTS=WMS_SERVER SUPPORTS=WMS_CLIENT 
+         SUPPORTS=WFS_SERVER SUPPORTS=WFS_CLIENT SUPPORTS=WCS_SERVER SUPPORTS=SOS_SERVER 
+         SUPPORTS=FASTCGI SUPPORTS=THREADS SUPPORTS=GEOS SUPPORTS=POINT_Z_M SUPPORTS=PBF 
          INPUT=JPEG INPUT=POSTGIS INPUT=OGR INPUT=GDAL INPUT=SHAPEFILE
 ```
 * now we need to install Apache.  Execute the following command in that same window:
@@ -194,7 +195,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
          The Apache MS4W Web Server service is starting.
          The Apache MS4W Web Server service was started successfully.
 ```
-* Finally open your Web browser (Firefox, Chrome, or Internet Explorer) and goto http://127.0.0.1
+* Finally open your Web browser (Firefox, Chrome, or Edge/Internet Explorer) and goto http://127.0.0.1
   * the MS4W homepage should be displayed such as:
 [[http://download.osgeo.org/mapserver/docs/github-images/ms4w-home.jpg]]   
 * Join the MS4W-users mailing list, to follow updates and releases (https://ms4w.com/forum)
