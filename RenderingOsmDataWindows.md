@@ -259,8 +259,8 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 ```
          osm2pgsql -U postgres -W -m -d osm -p osm -E 3857 -S "C:\Program Files\osm2pgsql\default.style" rhode_island.osm.bz2
 ```
-    * Large datasets might cause a failure due to insufficient node cache.  You can try with a smaller set such as Rhode Island.
-    * If you get an error allocating ways(nodes), retry the above command with the parameter -s (slim mode)
+  * Large datasets might cause a failure due to insufficient node cache.  You can try with a smaller set such as Rhode Island.
+  * If you get an error allocating ways(nodes), retry the above command with the parameter -s (slim mode)
 * Verify that the tables were created, by either using pgAdmin III (StartMenu/Programs/PostgreSQL 9.1/pgAdmin III/) or connect to the database through the commandline and display the table names with the command:
 ```
          psql.exe -U postgres -d osm -c \d
