@@ -251,16 +251,16 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
          node,way   population   text         linear
 ```
 * Now we must import the OSM data into our 'osm' table, by using the osm2pgsql commandline utility.  
-  * First we must make sure to use the correct EPSG file, so open a command window and type:
+  * First we must make sure to use the correct EPSG file, so open a command window and type the following (which sets PROJ_LIB and the path to osm2pgsql in MS4W) : 
 ```
-         SET PROJ_LIB=C:\ms4w\proj\nad
+         C:\ms4w\setenv.bat
 ```
   * Execute the following in that same command window, but substitute the bz2 filename with either your .osm file or your own .bz2 file ( use the password: postgres ):
 ```
          osm2pgsql -U postgres -W -m -d osm -p osm -E 3857 -S "C:\Program Files\osm2pgsql\default.style" rhode_island.osm.bz2
 ```
-* Large data set might cause a failure due to insufficient node cache.  You can try with a smaller set such as Rhode Island.
-* If you get an error allocating ways(nodes), retry the above command with the parameter -s (slim mode)
+    * Large datasets might cause a failure due to insufficient node cache.  You can try with a smaller set such as Rhode Island.
+    * If you get an error allocating ways(nodes), retry the above command with the parameter -s (slim mode)
 * Verify that the tables were created, by either using pgAdmin III (StartMenu/Programs/PostgreSQL 9.1/pgAdmin III/) or connect to the database through the commandline and display the table names with the command:
 ```
          psql.exe -U postgres -d osm -c \d
