@@ -267,14 +267,18 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 ```
 * which returns a list of the new tables, such as:
 ```
- Schema |             Name              | Type  |
---------+-------------------------------+-------+
- public | geography_columns             | view  |
- public | geometry_columns              | view  |
- public | osm_line                      | table |
- public | osm_point                     | table |
- public | osm_polygon                   | table |
- public | spatial_ref_sys               | table |
+  Schema  |       Name        |   Type   |  Owner
+----------+-------------------+----------+----------
+ public   | geography_columns | view     | postgres
+ public   | geometry_columns  | view     | postgres
+ public   | osm_line          | table    | postgres
+ public   | osm_point         | table    | postgres
+ public   | osm_polygon       | table    | postgres
+ public   | osm_roads         | table    | postgres
+ public   | spatial_ref_sys   | table    | postgres
+ topology | layer             | table    | postgres
+ topology | topology          | table    | postgres
+ topology | topology_id_seq   | sequence | postgres
 ```
 
 ## <a name="osm-prep"></a>Step 8. Prepare OSM Tables in PostgreSQL
