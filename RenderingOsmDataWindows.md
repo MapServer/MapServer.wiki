@@ -415,7 +415,7 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 ### Generate the Mapfile
 
 Now we are ready to generate the mapfile.
-* Through Windows Explorer or a command window, create a new folder 'generated' inside the C:/ms4w/apps/osm/basemaps directory
+* Through Windows Explorer or a command window, verify that a 'generated' folder exists inside the C:/ms4w/apps/osm/basemaps directory
 * Open the Cygwin Terminal window
   * goto: StartMenu/Programs/Cygwin/Cygwin Terminal
   * cd to our working directory: C:/ms4w/apps/osm/basemaps
