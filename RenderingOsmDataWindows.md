@@ -300,73 +300,76 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 ```
   which returns a full list of the new tables, such as:
 ```
- Schema |             Name              | Type  |
---------+-------------------------------+-------+
- public | geography_columns             | view  |
- public | geometry_columns              | view  |
- public | osm_line                      | table |
- public | osm_new_admin                 | table |
- public | osm_new_admin_view            | view  |
- public | osm_new_aeroways              | table |
- public | osm_new_aeroways_view         | view  |
- public | osm_new_amenities             | table |
- public | osm_new_amenities_view        | view  |
- public | osm_new_buildings             | table |
- public | osm_new_buildings_view        | view  |
- public | osm_new_landusages            | table |
- public | osm_new_landusages_gen0       | table |
- public | osm_new_landusages_gen0_view  | view  |
- public | osm_new_landusages_gen1       | table |
- public | osm_new_landusages_gen1_view  | view  |
- public | osm_new_landusages_view       | view  |
- public | osm_new_mainroads             | table |
- public | osm_new_mainroads_gen0        | table |
- public | osm_new_mainroads_gen0_view   | view  |
- public | osm_new_mainroads_gen1        | table |
- public | osm_new_mainroads_gen1_view   | view  |
- public | osm_new_mainroads_view        | view  |
- public | osm_new_minorroads            | table |
- public | osm_new_minorroads_view       | view  |
- public | osm_new_motorways             | table |
- public | osm_new_motorways_gen0        | table |
- public | osm_new_motorways_gen0_view   | view  |
- public | osm_new_motorways_gen1        | table |
- public | osm_new_motorways_gen1_view   | view  |
- public | osm_new_motorways_view        | view  |
- public | osm_new_places                | table |
- public | osm_new_places_view           | view  |
- public | osm_new_railways              | table |
- public | osm_new_railways_gen0         | table |
- public | osm_new_railways_gen0_view    | view  |
- public | osm_new_railways_gen1         | table |
- public | osm_new_railways_gen1_view    | view  |
- public | osm_new_railways_view         | view  |
- public | osm_new_roads                 | table |
- public | osm_new_roads_gen0            | table |
- public | osm_new_roads_gen0_view       | view  |
- public | osm_new_roads_gen1            | table |
- public | osm_new_roads_gen1_view       | view  |
- public | osm_new_roads_view            | view  |
- public | osm_new_transport_areas       | table |
- public | osm_new_transport_areas_view  | view  |
- public | osm_new_transport_points      | table |
- public | osm_new_transport_points_view | view  |
- public | osm_new_waterareas            | table |
- public | osm_new_waterareas_gen0       | table |
- public | osm_new_waterareas_gen0_view  | view  |
- public | osm_new_waterareas_gen1       | table |
- public | osm_new_waterareas_gen1_view  | view  |
- public | osm_new_waterareas_view       | view  |
- public | osm_new_waterways             | table |
- public | osm_new_waterways_view        | view  |
- public | osm_new_waterways_gen0        | table |
- public | osm_new_waterways_gen0_view   | view  |
- public | osm_new_waterways_gen1        | table |
- public | osm_new_waterways_gen1_view   | view  |
- public | osm_point                     | table |
- public | osm_polygon                   | table |
- public | osm_roads                     | table |
- public | spatial_ref_sys               | table |
+  Schema  |             Name              |   Type   |  Owner
+----------+-------------------------------+----------+----------
+ public   | geography_columns             | view     | postgres
+ public   | geometry_columns              | view     | postgres
+ public   | osm_line                      | table    | postgres
+ public   | osm_new_admin                 | table    | postgres
+ public   | osm_new_admin_view            | view     | postgres
+ public   | osm_new_aeroways              | table    | postgres
+ public   | osm_new_aeroways_view         | view     | postgres
+ public   | osm_new_amenities             | table    | postgres
+ public   | osm_new_amenities_view        | view     | postgres
+ public   | osm_new_buildings             | table    | postgres
+ public   | osm_new_buildings_view        | view     | postgres
+ public   | osm_new_landusages            | table    | postgres
+ public   | osm_new_landusages_gen0       | table    | postgres
+ public   | osm_new_landusages_gen0_view  | view     | postgres
+ public   | osm_new_landusages_gen1       | table    | postgres
+ public   | osm_new_landusages_gen1_view  | view     | postgres
+ public   | osm_new_landusages_view       | view     | postgres
+ public   | osm_new_mainroads             | table    | postgres
+ public   | osm_new_mainroads_gen0        | table    | postgres
+ public   | osm_new_mainroads_gen0_view   | view     | postgres
+ public   | osm_new_mainroads_gen1        | table    | postgres
+ public   | osm_new_mainroads_gen1_view   | view     | postgres
+ public   | osm_new_mainroads_view        | view     | postgres
+ public   | osm_new_minorroads            | table    | postgres
+ public   | osm_new_minorroads_view       | view     | postgres
+ public   | osm_new_motorways             | table    | postgres
+ public   | osm_new_motorways_gen0        | table    | postgres
+ public   | osm_new_motorways_gen0_view   | view     | postgres
+ public   | osm_new_motorways_gen1        | table    | postgres
+ public   | osm_new_motorways_gen1_view   | view     | postgres
+ public   | osm_new_motorways_view        | view     | postgres
+ public   | osm_new_places                | table    | postgres
+ public   | osm_new_places_view           | view     | postgres
+ public   | osm_new_railways              | table    | postgres
+ public   | osm_new_railways_gen0         | table    | postgres
+ public   | osm_new_railways_gen0_view    | view     | postgres
+ public   | osm_new_railways_gen1         | table    | postgres
+ public   | osm_new_railways_gen1_view    | view     | postgres
+ public   | osm_new_railways_view         | view     | postgres
+ public   | osm_new_roads                 | table    | postgres
+ public   | osm_new_roads_gen0            | table    | postgres
+ public   | osm_new_roads_gen0_view       | view     | postgres
+ public   | osm_new_roads_gen1            | table    | postgres
+ public   | osm_new_roads_gen1_view       | view     | postgres
+ public   | osm_new_roads_view            | view     | postgres
+ public   | osm_new_transport_areas       | table    | postgres
+ public   | osm_new_transport_areas_view  | view     | postgres
+ public   | osm_new_transport_points      | table    | postgres
+ public   | osm_new_transport_points_view | view     | postgres
+ public   | osm_new_waterareas            | table    | postgres
+ public   | osm_new_waterareas_gen0       | table    | postgres
+ public   | osm_new_waterareas_gen0_view  | view     | postgres
+ public   | osm_new_waterareas_gen1       | table    | postgres
+ public   | osm_new_waterareas_gen1_view  | view     | postgres
+ public   | osm_new_waterareas_view       | view     | postgres
+ public   | osm_new_waterways             | table    | postgres
+ public   | osm_new_waterways_gen0        | table    | postgres
+ public   | osm_new_waterways_gen0_view   | view     | postgres
+ public   | osm_new_waterways_gen1        | table    | postgres
+ public   | osm_new_waterways_gen1_view   | view     | postgres
+ public   | osm_new_waterways_view        | view     | postgres
+ public   | osm_point                     | table    | postgres
+ public   | osm_polygon                   | table    | postgres
+ public   | osm_roads                     | table    | postgres
+ public   | spatial_ref_sys               | table    | postgres
+ topology | layer                         | table    | postgres
+ topology | topology                      | table    | postgres
+ topology | topology_id_seq               | sequence | postgres
 ```
 
 ## <a name="map-gen"></a>Step 9. Generate the OSM Mapfile
