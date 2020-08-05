@@ -471,11 +471,11 @@ The generated mapfile (osm-google-map) does rely on some non-OSM data for refere
           #%.qix: %.shp
           #	$(SHPTREE) $< 8
 ```
-  * comment line#10,e, such as:
+  * comment line#10, such as:
 ```
           #	$(SHPTREE) $< 8
 ```
-  * comment line#131, such as:
+  * comment line#13, such as:
 ```
           #	$(SHPTREE) $< 8
 ```
