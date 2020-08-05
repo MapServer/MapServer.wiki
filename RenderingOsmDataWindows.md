@@ -389,6 +389,10 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
                  (1 row)
 ```
 * Next open the file /basemaps/Makefile in Notepad++
+  * change line#13 to:
+```
+          OSM_PREFIX?=osm_new_
+```
   * add comments to lines 14-16, such as:
 ```
           #OSM_SRID=4326
