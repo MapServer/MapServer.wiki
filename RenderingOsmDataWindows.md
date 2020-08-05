@@ -466,18 +466,18 @@ Now we are ready to generate the mapfile.
 
 The generated mapfile (osm-google-map) does rely on some non-OSM data for reference layers (such as world boundaries), so we must execute a few more steps to gather/prepare this data:
 * In Notepad++ open the file: /basemaps/data/Makefile
-  * change line#6 to remove the qix reference, such as:
-```
-          %: %.shp ;
-```
-  * change line#8 to remove the qix reference, such as:
-```
-          .PRECIOUS: %.shp ;
-```
-  * comment lines10-11, such as:
+  * comment line#5-6 to remove the qix reference, such as:
 ```
           #%.qix: %.shp
-          #    $(SHPTREE) $< 8
+          #	$(SHPTREE) $< 8
+```
+  * comment line#10,e, such as:
+```
+          #	$(SHPTREE) $< 8
+```
+  * comment line#131, such as:
+```
+          #	$(SHPTREE) $< 8
 ```
 * Through the Cygwin Terminal window, cd to the /basemaps/data/ directory, and execute the following command (**warning: it may take about 10 minutes to download all data, as it is ~400 MB bzipped**):
 ```
