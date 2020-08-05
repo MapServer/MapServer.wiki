@@ -423,7 +423,7 @@ Now we are ready to generate the mapfile.
            cd c:/ms4w/apps/osm/basemaps
 ```
   * execute: make
-    * you may need to edit generate_style.py and replace 'python' with 'python3', depending on your environment
+    * you may need to edit /basemaps/Makefile and replace 'python' with 'python3', depending on your environment
   * Messages should be displayed, similar to:
 ```
             python generate_style.py  -s google -l 0 > generated/googlelevel0.msinc
