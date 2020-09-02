@@ -1,0 +1,21 @@
+# Meeting time
+* 2020-09-08 @ [17:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=09&day=08&hour=16&min=0&sec=0)
+* 1 hour in length
+
+# Meeting Location
+
+* IRC channel: #mapserver on Freenode ([connect in browser](https://webchat.freenode.net/#mapserver))
+
+# Meeting Agenda
+
+* OGC API plans (tom) (related [OGC page](https://ogcapi.ogc.org/))
+* MapServer release scheduling
+  * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
+* *your items here*
+* next meeting date
+
+# Minutes
+
+* log: http://irclogs.geoapt.com/mapserver/%23mapserver.2020-09-08.log
+
+    
