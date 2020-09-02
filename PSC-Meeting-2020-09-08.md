@@ -9,7 +9,7 @@
 # Meeting Agenda
 
 * OGC API plans, led by TomK
-  * [OGC-API](https://github.com/mapserver/mapserver/wiki/OGC-API)
+  * [OGC-API notes](https://github.com/mapserver/mapserver/wiki/OGC-API)
 * MapServer release scheduling
   * discuss [8.0 release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
 * *your items here*
