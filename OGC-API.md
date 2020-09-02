@@ -1,0 +1,61 @@
+# OGC API and MapServer
+
+## Overview
+
+This page provides a high level overview of the emerging [OGC API](https://ogcapi.ogc.org) specifications and how they impact
+future development in MapServer of OGC standards.
+
+## Context
+
+OGC is undergoing a revolutionary effort around modernizing their API specifications to align with
+current technology and design patterns:
+
+- REST
+- JSON
+- OpenAPI (and Swagger)
+
+These updates also represent a clean break from the WxS specifications.
+
+The new OGC API standards are actively being developed on the [OGC](https://github.com/opengeospatial) GitHub
+along with chat capabilities on [Gitter](https://gitter.im/opengeospatial).  In addition, OGC API sprints are
+being put forth to help develop the standards for early adopters.
+
+The following presentation slides from pygeoapi also provide an overview of the efforts overall:
+
+- https://pygeoapi.io/presentations/default/#/2 (arrow down)
+- https://pygeoapi.io/presentations/default/#/3 (arrow down)
+- https://pygeoapi.io/presentations/default/#/4 (arrow down)
+
+The WxS specifications will continue to be supported for the forseeable future.
+
+## Current FOSS4G implementations
+
+- [pygeoapi](https://pygeoapi.io): OGC API - Features/Coverages (soon Records and Tiles) server
+- [OWSLib](https://geopython.github.io/OWSLib/#ogc-api): OGC API Features/Coverges/Records client
+- [GDAL](https://gdal.org/drivers/vector/oapif.html): OGC API - Features client
+- [QGIS](http://blog.qgis.org/2019/11/26/qgis-server-is-ready-for-the-new-ogc-api-for-features-protocol/): OGC API - Features client (via GDAL)
+- [GeoServer](https://docs.geoserver.org/latest/en/user/community/ogc-api/index.html): OGC API - Features/Tiles/Styles server
+
+## MapServer implications
+
+So what does this mean for MapServer?
+
+### Relevant functionality
+
+- OGC OWS Common: OGC API - Common
+- WMS server: OGC API - Maps
+- WMS client: OGC API - Maps
+- WFS server: OGC API - Features
+- WFS client: OGC API - Features
+- WCS server: OGC API - Coverages
+- SOS server: TBD
+
+### Implementation considerations
+
+1. OGC API design patterns are more RESTful and less XML-RPC-ish
+  - ~`/ows?request=GetFeature&typename=roads&featureid=5`~
+  -  `/api/collections/roads/items/5`
+  - we would need to detect `PATH_INFO`, determine the endpoint/path and dispatch accordingly
+2. JSON and HTML as response formats
+3. conformance classes (can pick and choose which functionality to support/advertise beyond 'core')
+4. OpenAPI capabilities
