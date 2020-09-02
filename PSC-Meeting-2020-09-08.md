@@ -1,5 +1,5 @@
 # Meeting time
-* 2020-09-08 @ [17:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=09&day=08&hour=16&min=0&sec=0)
+* 2020-09-08 @ [13:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=09&day=08&hour=13&min=0&sec=0)
 * 1 hour in length
 
 # Meeting Location
