@@ -6,7 +6,7 @@ The Mapserver PSC will aim to meet once a month, to discuss upcoming release pla
 
 ### Members
 
-See the current list PSC members at: http://mapserver.org/psc.html
+See the current list PSC members at: https://mapserver.org/psc.html
 
 ### Communication
 
