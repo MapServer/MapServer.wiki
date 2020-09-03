@@ -28,14 +28,15 @@ The following presentation slides from pygeoapi also provide an overview of the 
 
 The WxS specifications will continue to be supported for the forseeable future.
 
-## Current FOSS4G implementations
+## Current known FOSS4G OGC API implementations
 
 - [pygeoapi](https://pygeoapi.io): OGC API - Features/Coverages (soon Records and Tiles) server
   - pygeoapi is planning to support OGC API - Maps with a Python mapscript backend
-- [OWSLib](https://geopython.github.io/OWSLib/#ogc-api): OGC API Features/Coverges/Records client
+- [OWSLib](https://geopython.github.io/OWSLib/#ogc-api): OGC API Features/Coverages/Records client
 - [GDAL](https://gdal.org/drivers/vector/oapif.html): OGC API - Features client
 - [QGIS](http://blog.qgis.org/2019/11/26/qgis-server-is-ready-for-the-new-ogc-api-for-features-protocol/): OGC API - Features client (via GDAL)
 - [GeoServer](https://docs.geoserver.org/latest/en/user/community/ogc-api/index.html): OGC API - Features/Tiles/Styles server
+- others...
 
 ## MapServer implications
 
