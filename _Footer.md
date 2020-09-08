@@ -1,1 +1,1 @@
-![](https://mapserver.org/_static/banner.png)
+ 
