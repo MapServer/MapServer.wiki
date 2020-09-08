@@ -1,5 +1,5 @@
 ![](https://mapserver.org/_static/banner.png)
 * [Site Gallery](/mapserver/mapserver/wiki/MapServer-Site-Gallery)
-* [Release Plans](wiki/Release-Plans)
-* [PSC Meetings](wiki/PSC-Meetings)
-* [Tips, Tricks, Howtos](wiki/#tricks-tips-and-howtos)
+* [Release Plans](/mapserver/mapserver/wiki/Release-Plans)
+* [PSC Meetings](/mapserver/mapserver/wiki/PSC-Meetings)
+* [Tips, Tricks, Howtos](/mapserver/mapserver/wiki/#tricks-tips-and-howtos)
