@@ -24,3 +24,4 @@ _Note: this is a working document that will be transferred into a standard RFC d
 * [OGC API implementation notes (2020-09-11 PSC Jitsi meeting)](https://github.com/mapserver/mapserver/wiki/OGC-API-implementation)
 
 ## 10. Voting history
+TBD
