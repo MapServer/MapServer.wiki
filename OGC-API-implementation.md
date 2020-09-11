@@ -13,7 +13,7 @@ Seems to me that we need to support potentially multiple API end points - so OGC
 * Base path needs to encapsulate a reference to a mapfile, most likely via an environment variable.
 * Base path needs to encapsulate a reference to the broader API type, e.g. ogcapi.
 
-So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{mapfile env}/{api type}/{api}
+So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{mapfile env}/{api type}/{api/pathing/machinery}
 
 ## Functional Implementation Needs
 
