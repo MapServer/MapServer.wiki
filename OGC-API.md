@@ -51,6 +51,7 @@ So what does this mean for MapServer?
 - WFS client: OGC API - Features
 - WCS server: OGC API - Coverages
 - SOS server: TBD
+- What about OGC API - Tiles ? MapServer or MapCache ?
 
 ### Implementation considerations
 
