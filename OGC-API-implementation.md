@@ -1,6 +1,6 @@
 # Some ramblings about OGC API Implementation for MapServer
 
-[Tom's OGC API Document](https://github.com/mapserver/mapserver/wiki/OGC-API)
+[OGC API Background Documentation](https://github.com/mapserver/mapserver/wiki/OGC-API)
 
 ## WebServer Issues
 
