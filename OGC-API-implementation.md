@@ -1,5 +1,7 @@
 # Some ramblings about OGC API Implementation for MapServer
 
+[Tom's OGC API Document](https://github.com/mapserver/mapserver/wiki/OGC-API)
+
 ## WebServer Issues
 
 At least for new versions of Apache you can specify a path beyond the CGI script and the script itself is executed so it should be possible to pick up that additional path information (via PATH_INFO) and parse it. For example, https://maps1.dnr.state.mn.us/cgi-bin/mapserv74/mymapfile/api/route executes MapServer.
