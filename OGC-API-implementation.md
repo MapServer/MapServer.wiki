@@ -12,6 +12,7 @@ Seems to me that we need to support potentially multiple API end points - so OGC
 
 * Base path needs to encapsulate a reference to a mapfile, most likely via an environment variable or some other type of mapfile registry (/etc/mapfile.conf).
 * Base path needs to encapsulate a reference to the broader API type, e.g. ogcapi.
+* Exact order of these elements TBD...
 
 So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{mapfile env}/{api type}/{api/pathing/machinery}
 
@@ -29,4 +30,12 @@ So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{ma
   * parsing routes
   * constructing JSON - see https://github.com/nlohmann/json
 * Role of ows_* metadata, might need additional namespace specific to OGC API
+* Scope - just basic Features support or something broader?
+* Timing - there seems to be interest in some level of support being introduced as part of 8.0, even if just experimental in nature.
+
+## Next Steps
+
+* Draft RFC development
+* Proof-of-concept development (informs RFC)
+* Level of effort estimate (code, documentation, demo)
  
