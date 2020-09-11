@@ -1,0 +1,30 @@
+# Some ramblings about OGC API Implementation for MapServer
+
+## WebServer Issues
+
+At least for new versions of Apache you can specify a path beyond the CGI script and the script itself is executed so it should be possible to pick up that additional path information (via PATH_INFO) and parse it. For example, https://maps1.dnr.state.mn.us/cgi-bin/mapserv74/mymapfile/api/route executes MapServer.
+
+## API Form
+
+Seems to me that we need to support potentially multiple API end points - so OGC API and perhaps others, even a simple wrapper around the native MapServer CGI interface.
+
+* Base path needs to encapsulate a reference to a mapfile, most likely via an environment variable.
+* Base path needs to encapsulate a reference to the broader API type, e.g. ogcapi.
+
+So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{mapfile env}/{api type}/{api}
+
+## Functional Implementation Needs
+
+* A function in the core CGI to detect and grab the PATH_INFO content. The function needs enough capability to access the mapfile and API type information and then call the appropriate API router.
+* A collection of functions/methods to handle a particular API type - so Tom's mapogcapi.c consisting of:
+  * A router that handles path parsing and delegation.
+  * Functions/methods that handle actual processing and wrap core MapServer functionality.
+
+## Questions...
+
+* Should this be done in C++ from the start?
+* Any good libraries for:
+  * parsing routes
+  * constructing JSON
+* role of ows_* metadata
+ 
