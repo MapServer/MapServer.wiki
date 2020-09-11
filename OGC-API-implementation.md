@@ -24,9 +24,9 @@ So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{ma
 
 ## Questions...
 
-* Should this be done in C++ from the start? **YES**
+* Should this be done in C++ from the start? **YES!**
 * Any good libraries for:
   * parsing routes
-  * constructing JSON - https://github.com/nlohmann/json
-* role of ows_* metadata
+  * constructing JSON - see https://github.com/nlohmann/json
+* role of ows_* metadata, might need additional namespace specific to OGC API
  
