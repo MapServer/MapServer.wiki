@@ -24,7 +24,7 @@ So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{ma
   * Functions/methods that handle actual processing and wrap core MapServer functionality.
 * Primary output format is JSON (required) and would use a JSON library internally. 
 * Additional formats could use the OUTPUTFORMATs already supported. 
-* There are some special cases associated with metadata and HTML that could be handled using HTML templates that we provide. The templates would require only a reference to the mapfile being used and would themselves consume the JSON equivalents of the data. Something like underscore.js and Bootstrap could be used to present the data in a MapServer-branded template. These templates would be distributed with MapServer and referenced by metadata but would be completely external to the source code and could be easily updated by a user.
+* There are some special cases associated with metadata and HTML that could be handled using HTML templates that we provide. The templates would require only a reference to the mapfile being used and would themselves consume the JSON equivalents of the data. Something like underscore.js and Bootstrap could be used to present the data in a MapServer-branded template. These templates would be distributed with MapServer and referenced by metadata but would be completely external to the source code and could be easily updated by a user. HTML templates also support includes (similar to SSI) so we can have common headers, footers, CSS, etc...
 
 ## Questions...
 
