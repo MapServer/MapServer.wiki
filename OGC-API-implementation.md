@@ -22,6 +22,9 @@ So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{ma
 * A collection of functions/methods to handle a particular API type - so Tom's mapogcapi.c consisting of:
   * A router that handles path parsing and delegation.
   * Functions/methods that handle actual processing and wrap core MapServer functionality.
+* Primary output format is JSON and would use a JSON library internally. 
+* Other formats could use the output formats already supported. 
+* There are some special cases associated with metadata and HTML that could be handled by templates that we write. The templates would require only a reference to the mapfile being referenced and would themselves consume the JSON equivalents of the data. Something like underscore.js and Bootstrap could be used to present the data in a MapServer-branded template. These templates would be distributed with MapServer and referenced by metadata but would be completely external to the source code and could be easily updated by a user.
 
 ## Questions...
 
