@@ -35,6 +35,7 @@ So, you'd end up with a basic form of http(s)://myserver.org/cgi-bin/mapserv/{ma
 * Role of ows_* metadata, might need additional namespace specific to OGC API
 * Scope - just basic Features support or something broader?
 * Timing - there seems to be interest in some level of support being introduced as part of 8.0, even if just experimental in nature.
+* HTML support is [recommended](http://docs.opengeospatial.org/is/17-069r3/17-069r3.html#_requirements_class_html), along with schema.org annotations
 
 ## Next Steps
 
