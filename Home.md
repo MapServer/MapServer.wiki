@@ -27,6 +27,7 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [GSoC UTFGrid](wiki/GSoC-UTF-Grid-implementation)
 * [GSoC MapServer Ideas Page](wiki/GSOC-MapServer-Ideas)
 * [Python MapScript Updates 2018](wiki/Python-MapScript-Updates-2018)
+* [OGC API plans for MapServer](wiki/OGC-API)
 
 ## Tricks, Tips, and HowTos
 * [FAQ](/mapserver/mapserver/wiki/FAQ)
