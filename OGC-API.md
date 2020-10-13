@@ -62,3 +62,4 @@ So what does this mean for MapServer?
 2. JSON and HTML as response formats
 3. conformance classes (can pick and choose which functionality to support/advertise beyond 'core')
 4. OpenAPI capabilities
+5. How to properly handle the former deeply hidden "WARNING" messages in GetCapabilities response, that always cause errors downstream as almost all service admins do not remove the warning messages before publishing their services (https://github.com/MapServer/MapServer/issues/6170)
