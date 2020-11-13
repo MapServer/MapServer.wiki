@@ -11,9 +11,7 @@
 * Travis CI new pricing plan
   * Open Source/free plan now limited to 1000 build minutes (~16 hours)
   * switch from travis-ci.org to .com by Dec 31st
-  * more info:
-    * announcement [blog](https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing)
-    * [FAQ](https://docs.travis-ci.com/user/migrate/open-source-repository-migration#frequently-asked-questions)
+  * more info: [blog](https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing) / [FAQ](https://docs.travis-ci.com/user/migrate/open-source-repository-migration#frequently-asked-questions)
 * 7.6.2 release plan
   * Dec 4th?
   * release manager: jmckenna
