@@ -1,5 +1,5 @@
 # Meeting time
-* 2020-11-19 @ [13:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=19&hour=13&min=0&sec=0&msg=MapServer+PSC+Meeting)
+* 2020-11-19 @ [14:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2020&month=11&day=19&hour=14&min=0&sec=0&msg=MapServer+PSC+Meeting)
 * 1 hour in length
 
 # Meeting Location
