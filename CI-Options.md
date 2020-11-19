@@ -1,4 +1,6 @@
-# Move to travis-ci.com
+**Background** Travis-ci.org is changing their cost model...
+
+## Move to travis-ci.com
 
 ### Pros
 * low effort but probably not "no" effort
@@ -7,7 +9,7 @@
 * at least ~$800 annual cost
 * questionable viability (money grab)
 
-# Move to Github Actions (GHA)
+## Move to Github Actions (GHA)
 
 ### Pros
 * no cost (yet)
@@ -18,7 +20,7 @@
 * scripts need to be re-worked
 * could run into the same trap as Travis down the road
 
-# Move to Circle CI
+## Move to Circle CI
 
 ### Pros
 * it's not Travis
@@ -26,5 +28,5 @@
 ### Cons
 * little experience with it
 
-# Option 4
+## Option 4
 
