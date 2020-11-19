@@ -1,7 +1,7 @@
 # Move to travis-ci.com
 
 ### Pros
-* low effort
+* low effort but probably not "no" effort
 
 ### Cons
 * ~$800 annual cost
@@ -9,8 +9,13 @@
 # Move to GHA
 
 ### Pros
+* no cost (yet)
+* other OSGeo projects are transitioning
+* multi operating system support (Linux, Windows OSX)
 
 ### Cons
+* scripts need to be re-worked
+* could run into the same trap as Travis down the road
 
 # Option 3
 
