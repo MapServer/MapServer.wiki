@@ -7,7 +7,7 @@
 * at least ~$800 annual cost
 * questionable viability (money grab)
 
-# Move to GHA
+# Move to Github Actions (GHA)
 
 ### Pros
 * no cost (yet)
