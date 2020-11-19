@@ -23,11 +23,11 @@
 * Remove various Mapfile keywords which have been deprecated for several versions. A working document (to become a finalised RFC) is currently at [[Mapfile-Syntax-Changes-for-8.0]]. 
                                                               
 ## Planned Dates
-* Feature freeze: Fri. October 2, 2020
-* 8.0-beta1: Fri. October 9, 2020
-* 8.0-beta2: Fri. October 16, 2020
-* 8.0-rc1: Fri. October 23, 2020
-* 8.0 (final): Fri. October 30, 2020
+* Feature freeze: Fri. March 5, 2021
+* 8.0-beta1: Fri. March 12, 2021
+* 8.0-beta2: Fri. March 19, 2021
+* 8.0-rc1: Fri. March 26, 2021
+* 8.0 (final): Fri. April 2, 2021
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
