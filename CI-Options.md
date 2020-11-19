@@ -18,7 +18,13 @@
 * scripts need to be re-worked
 * could run into the same trap as Travis down the road
 
-# Option 3
+# Move to Circle CI
+
+### Pros
+* it's not Travis
+
+### Cons
+* little experience with it
 
 # Option 4
 
