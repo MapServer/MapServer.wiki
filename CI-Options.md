@@ -4,7 +4,8 @@
 * low effort but probably not "no" effort
 
 ### Cons
-* ~$800 annual cost
+* at least ~$800 annual cost
+* questionable viability (money grab)
 
 # Move to GHA
 
