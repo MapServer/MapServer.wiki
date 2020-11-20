@@ -63,3 +63,15 @@ So what does this mean for MapServer?
 3. conformance classes (can pick and choose which functionality to support/advertise beyond 'core')
 4. OpenAPI capabilities
 5. How to properly handle the former deeply hidden "WARNING" messages in GetCapabilities response, that always cause errors downstream as almost all service admins do not remove the warning messages before publishing their services (https://github.com/MapServer/MapServer/issues/6170)
+
+### Crosswalk between WFS 1/2 and OAFeat
+
+| functionality        | WFS1/2              | OAFeat                                     | Notes |
+|----------------------|---------------------|--------------------------------------------|-------|
+| landing page         | na                  | /                                          |       |
+| conformance          | GetCapabilities     | /conformance                               |       |
+| layer listings       | GetCapabilities     | /collections                               |       |
+| single layer listing |                     | /collections/{collectionId}                |       |
+| layer description    | DescribeFeatureType | /collections/{collectionId}/queryables     |       |
+| layer query          | GetFeature          | /collections/{collectionId}/items          |       |
+| layer query by id    | GetFeature          | /collections/{collectionId}/items/{itemId} |       |
