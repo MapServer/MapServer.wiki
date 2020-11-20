@@ -4,7 +4,7 @@
   *  change from .txt to .rst as browsers now display rst
   *  possibly add an "Edit in Github" link to every page
 * rename shp2img utility to map2img (Jeff)
-* fully support PROJ 6+ (Even)
+* fully support PROJ 6+ ([#5888])(https://github.com/MapServer/MapServer/pull/5888) (Even)
 * fully support upcoming "OGC API", also called "WFS 3", standard ([#6180](https://github.com/MapServer/MapServer/pull/6180)) (Steve)
 * MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) ([#6024](https://github.com/mapserver/mapserver/issues/6024))(Daniel)
 * change WMS GetMap STYLES parameter to mandatory ([#6012](https://github.com/mapserver/mapserver/issues/6012))
