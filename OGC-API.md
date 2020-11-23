@@ -78,13 +78,13 @@ So what does this mean for MapServer?
 
 ### Crosswalk between WFS 1/2 configuration elements and OAFeat properties
 
-| Keyword/Metadata     | Level               | OAFeat                                     | OAFeat Attribute                  | Notes |
-|----------------------|---------------------|--------------------------------------------|-----------------------------------|-------|
-| wfs_title            | web                 | /                                          | title                             |       |
-| wfs_description      | web                 | /                                          | description                       |       |
-| NAME                 | layer               | /collections                               | collection->id                    |       |
-| wfs_title            | layer               | /collections                               | collection->title                 |       |
-| wfs_description      | layer               | /collections                               | collection->description           |       |
-| wfs_extent           | layer               | /collections                               | collection->extent->spatial->bbox | Derived otherwise... |
-
+| Keyword/Metadata     | Level               | OAFeat                                     | OAFeat Attribute                       | Notes |
+|----------------------|---------------------|--------------------------------------------|----------------------------------------|-|
+| wfs_title            | web                 | /                                          | title                                  | |
+| wfs_description      | web                 | /                                          | description                            | |
+| NAME                 | layer               | /collections                               | collection->id                         | |
+| wfs_title            | layer               | /collections                               | collection->title                      | |
+| wfs_description      | layer               | /collections                               | collection->description                | |
+| wfs_extent           | layer               | /collections                               | collection->extent->spatial->bbox      | Extent is derived otherwise. |  
+|                      | layer               | /collections                               | collection->extent->temporal->interval | |
 
