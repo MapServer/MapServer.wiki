@@ -66,7 +66,7 @@ So what does this mean for MapServer?
 
 ### Crosswalk between WFS 1/2 and OAFeat
 
-| functionality        | WFS1/2              | OAFeat                                     | Notes |
+| Functionality        | WFS1/2              | OAFeat                                     | Notes |
 |----------------------|---------------------|--------------------------------------------|-------|
 | landing page         | na                  | /                                          |       |
 | conformance          | GetCapabilities     | /conformance                               |       |
@@ -75,3 +75,10 @@ So what does this mean for MapServer?
 | layer description    | DescribeFeatureType | /collections/{collectionId}/queryables     |       |
 | layer query          | GetFeature          | /collections/{collectionId}/items          |       |
 | layer query by id    | GetFeature          | /collections/{collectionId}/items/{itemId} |       |
+
+### Crosswalk between WFS 1/2 metadata elements and OAFeat properties
+
+| Keyword              | Level (web|layer)   | OAFeat                                     | OAFeat Attribute | Notes |
+|----------------------|---------------------|--------------------------------------------|------------------|-------|
+| wfs_title            | web                 | /                                          | title            |       |
+
