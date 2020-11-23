@@ -78,7 +78,10 @@ So what does this mean for MapServer?
 
 ### Crosswalk between WFS 1/2 metadata elements and OAFeat properties
 
-| Keyword              | Level (web|layer)   | OAFeat                                     | OAFeat Attribute | Notes |
+| Keyword              | Level               | OAFeat                                     | OAFeat Attribute | Notes |
 |----------------------|---------------------|--------------------------------------------|------------------|-------|
 | wfs_title            | web                 | /                                          | title            |       |
+| wfs_description      | web                 | /                                          | description      |       |
+
+
 
