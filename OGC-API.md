@@ -76,12 +76,14 @@ So what does this mean for MapServer?
 | layer query          | GetFeature          | /collections/{collectionId}/items          |       |
 | layer query by id    | GetFeature          | /collections/{collectionId}/items/{itemId} |       |
 
-### Crosswalk between WFS 1/2 metadata elements and OAFeat properties
+### Crosswalk between WFS 1/2 configuration elements and OAFeat properties
 
-| Keyword              | Level               | OAFeat                                     | OAFeat Attribute | Notes |
-|----------------------|---------------------|--------------------------------------------|------------------|-------|
-| wfs_title            | web                 | /                                          | title            |       |
-| wfs_description      | web                 | /                                          | description      |       |
-
+| Keyword/Metadata     | Level               | OAFeat                                     | OAFeat Attribute        | Notes |
+|----------------------|---------------------|--------------------------------------------|-------------------------|-------|
+| wfs_title            | web                 | /                                          | title                   |       |
+| wfs_description      | web                 | /                                          | description             |       |
+| NAME                 | layer               | /collections                               | collection->id          |       |
+| wfs_title            | layer               | /collections                               | collection->title       |       |
+| wfs_description      | layer               | /collections                               | collection->description |       |
 
 
