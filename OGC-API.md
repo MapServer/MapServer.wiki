@@ -71,7 +71,7 @@ So what does this mean for MapServer?
 | landing page         | na                  | /                                          |       |
 | conformance          | GetCapabilities     | /conformance                               |       |
 | layer listings       | GetCapabilities     | /collections                               |       |
-| single layer listing |                     | /collections/{collectionId}                |       |
+| single layer listing | na                  | /collections/{collectionId}                |       |
 | layer description    | DescribeFeatureType | /collections/{collectionId}/queryables     |       |
 | layer query          | GetFeature          | /collections/{collectionId}/items          |       |
 | layer query by id    | GetFeature          | /collections/{collectionId}/items/{itemId} |       |
