@@ -32,6 +32,10 @@ Where:
 
 The PATH_INFO variable is part of the CGI standard and (at least with Apache) is already available to MapServer. In addition, MapServer already supports environment variable-based mapfile definition. It turns out to be relatively simple to check for the presence of PATH_INFO and redirect processing to a API dispatcher if necessary. The standard workflow is largely unaffected by this change so there should be no backwards compatibility issues.
 
+This setup also allows for the query string to be utilized by APIs so you can combine things like so:
+
+  http(s)://maps.dnr.state.mn.us/cgi-bin/mapserv/mapfile/ogcapi/conformance?f=html
+
 ### JSON Support
 OGC API specifications rely heavily on JSON. The excellent nlohmann/json C++ library will be used to construct response objects for each request type. The library is best-of-breed and widely used - by other OSGeo projects such as Proj. More importantly, integration is simple - just include a single .hpp file. I propose actually distributing nlohmann/json.hpp file with MapServer and then upgrading it as necessary. No complicated cmake configuration is necessary in that case.
 
@@ -40,7 +44,7 @@ nlohmann/json has a MIT license.
 ### HTML Support
 While not required, HTML support is strongly encouraged. Instead of somehow trying to store and output HTML from inside MapServer, I propose using a series of templates to support HTML responses. This gives us (and users) a great deal of flexibility to control the look and feel of API documentation. Base OGC API templates would be shipped with MapServer and are constructed using Bootstrap 4 by default. The templates live in the MapServer distribution in a new _share_ directory and are organized by api signature (so share/ogcapi/templates). All a user needs to do to configure HTML responses is to note the base path of the templates as a metadata value.
 
-The C++ Inja templating library is used to process HTML responses. Inja depends on nlohman/json so API responses will always be composed in JSON and then rendered as HTML using Inja. Inja is full-featured and supports expressions, conditionals, loops and includes - amongst other things. Like nlohmann/json, Inja is easy to integrate using a single .hpp file. I again propose distributing Inja with MapServer/
+The C++ Inja templating library is used to process HTML responses. Inja depends on nlohman/json so API responses will always be composed first in JSON and then rendered as HTML using Inja. Inja is full-featured and supports expressions, conditionals, loops and includes - amongst other things. Like nlohmann/json, Inja is easy to integrate using a single .hpp file. Again I propose distributing Inja with MapServer.
 
 Inja also has a MIT license.
 
@@ -67,7 +71,7 @@ TBD
 None anticipated - new functionality.
 
 ## Security Implementations
-TBD
+As with any new user-facing functionality the implementation will need to reviewed for security issues. The API specifications are very terse and components must match exactly for processing to happen. In that sense this represents less risk then the WxS services. The mapfile definition is obfuscated via an environment variables which follows a known best practice. Otherwise relatively little unstructured user-based data is being processed with each request. This should limit the attack surface to a large degree.
 
 ## Performance Implications
 There should be very little performance impact. A single function is added to the mapserv.c workflow to detect an API request. The function inspects the PATH_INFO environment variable to see if the value (if any) matches the minimum pattern for an API call as described earlier. If so, two elements  in the mapservObj are set and the request is quickly pushed into the OGC API processing workflow once a mapfile is loaded.
@@ -79,4 +83,3 @@ There should be very little performance impact. A single function is added to th
 * [OGC API Implementation Notes](https://github.com/mapserver/mapserver/wiki/OGC-API-implementation)
 * [nlohmann/json](https://github.com/nlohmann/json)
 * [Inja C++ Templating Library](https://github.com/pantor/inja)
-
