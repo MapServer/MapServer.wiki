@@ -6,8 +6,16 @@
 **Version:** MapServer 8.0<br>
 
 ## Overview
+OGC is undergoing a revolutionary effort around modernizing their API specifications to align with current technology and design patterns:
+
+* REST
+* JSON
+* OpenAPI (and Swagger)
+
+These updates also represent a clean break from the WxS specifications. This RFC is an attempt describe MapServer support for (initially) the OGC API Core and Feature server specifications.
 
 ## Proposed Approach
+
 
 ### New Source Files
 * _mapogcapi.cpp/mapogcapi.h:_ core implementation.
