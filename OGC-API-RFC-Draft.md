@@ -15,7 +15,34 @@ OGC is undergoing a revolutionary effort around modernizing their API specificat
 These updates also represent a clean break from the WxS specifications. This RFC is an attempt describe MapServer support for (initially) the OGC API Core and Feature server specifications.
 
 ## Proposed Approach
+Much of the underlying functionality needed to support the OGC API specifications already exists in MapServer and is exposed via WxS support. WxS support is complex owing mostly to the various versions of the service specifications that are supported. The code is full of conditionals so things behave differently or expose new functionality depending on version. The WxS specifications rely heavily on query strings (GET/POST) to configure requests and XML for responses.
 
+While there will most certainly be opportunities to leverage portions of the existing OWS/WxS code, it doesn't make sense to further complicate the main WxS functions. We can also develop the new functionality using C++ and can take advantage of modern C++ libraries such as nlohmann/json and Inja.
+
+### CGI/FastCGI Integration
+The support a restful, path-based approach to requests we need to rely on additional CGI components beyond the query string or post-body - specifically information stored in the PATH_INFO environment variable. We also need a mapfile and some indication of what API specification is being used. We propose the following approach:
+
+http(s)://maps.dnr.state.mn.us/cgi-bin/mapserv/mapfile/api/route
+
+Where:
+1. /mapfile/api/route = PATH_INFO
+2. mapfile = the environment variable referencing the full-path mapfile name
+3. api = the API signature (e.g. ogcapi), allowing for support of multiple APIs
+4. route = the API route (e.g. /collections/layer/id) 
+
+The PATH_INFO variable is part of the CGI standard and (at least with Apache) is already available to MapServer. In addition, MapServer already supports environment variable-based mapfile definition. It turns out to be relatively simple to check for the presence of PATH_INFO and redirect processing to a API dispatcher if necessary. The standard workflow is largely unaffected by this change so there should be no backwards compatibility issues.
+
+### JSON Support
+OGC API specifications rely heavily on JSON. The excellent nlohmann/json C++ library will be used to construct response objects for each request type. The library is best-of-breed and widely used - by other OSGeo projects such as Proj. More importantly, integration is simple - just include a single .hpp file. I propose actually distributing nlohmann/json.hpp file with MapServer and then upgrading it as necessary. No complicated cmake configuration is necessary in that case.
+
+nlohmann/json has a MIT license.
+
+### HTML Support
+While not required, HTML support is strongly encouraged. Instead of somehow trying to store and output HTML from inside MapServer, I propose using a series of templates to support HTML responses. This gives us (and users) a great deal of flexibility to control the look and feel of API documentation. Base OGC API templates would be shipped with MapServer and are constructed using Bootstrap 4 by default. The templates live in the MapServer distribution in a new _share_ directory and are organized by api signature (so share/ogcapi/templates). All a user needs to do to configure HTML responses is to note the base path of the templates as a metadata value.
+
+The C++ Inja templating library is used to process HTML responses. Inja depends on nlohman/json so API responses will always be composed in JSON and then rendered as HTML using Inja. Inja is full-featured and supports expressions, conditionals, loops and includes - amongst other things. Like nlohmann/json, Inja is easy to integrate using a single .hpp file. I again propose distributing Inja with MapServer/
+
+Inja also has a MIT license.
 
 ### New Source Files
 * _mapogcapi.cpp/mapogcapi.h:_ core implementation.
