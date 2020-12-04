@@ -22,14 +22,17 @@
 * _maptemplate.c/maptemplate.c:_ add api_path and api_path_length attributes to mapservObj - and alloc/free sections as appropriate.
 
 ### Build Files Changed
-* CMakeLists.txt: typical integration of new functionality.
-* mapserver-config.h.in: added USE_OGCAPI_SVR.
+* _CMakeLists.txt:_ typical integration of new functionality.
+* _mapserver-config.h.in:_ added USE_OGCAPI_SVR.
 
 ## Limitations/Caveats
+TBD
 
 ## Backwards Compatibility Issues
+None anticipated - new functionality.
 
 ## Security Implementations
+TBD
 
 ## Performance Implications
 There should be very little performance impact. A single function is added to the mapserv.c workflow to detect an API request. The function inspects the PATH_INFO environment variable to see if the value (if any) matches the minimum pattern for an API call as described earlier. If so, two elements  in the mapservObj are set and the request is quickly pushed into the OGC API processing workflow once a mapfile is loaded.
