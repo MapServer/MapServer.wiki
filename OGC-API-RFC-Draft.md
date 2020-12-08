@@ -2,7 +2,7 @@
 **Author:** Steve Lime<br>
 **Contact:** steve.lime@state.mn.us<br>
 **Status:** In progress<br>
-**Last update:** 2020-12-04<br>
+**Last update:** 2020-12-07<br>
 **Version:** MapServer 8.0<br>
 
 ## Overview
