@@ -18,6 +18,17 @@ The [https://ogcapi.ogc.org](OGC API) efforts represent a clean break from the f
 
 OGC API request/response design patterns consist of HTTP operations with GET (KVP) or POST (JSON) methods to specific query parameters.  HTTP methods beyond GET/POST (PUT, DELETE, etc.) are envisioned as optional extensions for transactional capability.
 
+Below are mappings between WxS specifications implemented in the MapServer suite and the relevant emerging OGC API standards.
+
+| WxS        | OGC API             |
+|------------|---------------------|
+| OWS Common | OGC API - Common    |
+| WMS        | OGC API - Maps      |
+| WMTS       | OGC API - Tiles     |
+| WFS        | OGC API - Features  |
+| WCS        | OGC API - Coverages |
+| SLD        | OGC API - Styles    |
+
 ## Proposed Approach
 Much of the underlying functionality needed to support the OGC API specifications already exists in MapServer and is exposed via WxS support. WxS support is complex owing mostly to the various versions of the service specifications that are supported. The code is full of conditionals so things behave differently or expose new functionality depending on version. The WxS specifications rely heavily on query strings (GET/POST) to configure requests and XML for responses.
 
