@@ -52,7 +52,7 @@ This setup also allows for the query string to be utilized by APIs so you can co
   http(s)://maps.dnr.state.mn.us/cgi-bin/mapserv/mapfile/ogcapi/conformance?f=html
 
 ### Configuration
-Like the other OGC WxS services, OGC API support will be configured via WEB and LAYER object metadata. A new namespace - oapi (OGC Geospatial API) will be recognized and wherever possible OGC API support will leverage existing ows|wfs|wms|gml metadata. The oapi namespace will take precedence in metadata lookups.
+Like the other OGC WxS services, OGC API support will be configured via WEB and LAYER object metadata. A new namespace - oga (OGC Geospatial API) will be recognized and wherever possible OGC API support will leverage existing ows|wfs|wms|gml metadata. The oga namespace will take precedence in metadata lookups.
 
 ### JSON Support
 OGC API specifications rely heavily on JSON. The excellent nlohmann/json C++ library will be used to construct response objects for each request type. The library is best-of-breed and widely used - by other OSGeo projects such as Proj. More importantly, integration is simple - just include a single .hpp file. I propose actually distributing nlohmann/json.hpp file with MapServer and then upgrading it as necessary. No complicated cmake configuration is necessary in that case.
@@ -60,7 +60,7 @@ OGC API specifications rely heavily on JSON. The excellent nlohmann/json C++ lib
 nlohmann/json has a MIT license.
 
 ### HTML Support
-While not required, HTML support is strongly encouraged. Instead of somehow trying to store and output HTML from inside MapServer, I propose using a series of templates to support HTML responses. This gives us (and users) a great deal of flexibility to control the look and feel of API documentation. Base OGC API templates would be shipped with MapServer and are constructed using Bootstrap 4 by default. The templates live in the MapServer distribution in a new _share_ directory and are organized by API signature (so share/ogcapi/templates). All a user needs to do to configure HTML responses is to note the base path of the templates as a metadata value (oapi_template_directory) or environment variable (OGCAPI_TEMPLATE_DIRECTORY).
+While not required, HTML support is strongly encouraged. Instead of somehow trying to store and output HTML from inside MapServer, I propose using a series of templates to support HTML responses. This gives us (and users) a great deal of flexibility to control the look and feel of API documentation. Base OGC API templates would be shipped with MapServer and are constructed using Bootstrap 4 by default. The templates live in the MapServer distribution in a new _share_ directory and are organized by API signature (so share/ogcapi/templates). All a user needs to do to configure HTML responses is to note the base path of the templates as a metadata value (oga_template_directory) or environment variable (OGCAPI_TEMPLATE_DIRECTORY).
 
 The C++ Inja templating library is used to process HTML responses. Inja depends on nlohman/json so API responses will always be composed first in JSON and then rendered as HTML using Inja. Inja is full-featured and supports expressions, conditionals, loops and includes - amongst other things. Like nlohmann/json, Inja is easy to integrate using a single .hpp file. Again I propose distributing Inja with MapServer.
 
