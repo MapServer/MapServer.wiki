@@ -4,7 +4,7 @@
 **Author:** Tom Kralidis<br>
 **Contact:** tomkralidis@gmail.com<br>
 **Status:** In progress<br>
-**Last update:** 2020-12-15<br>
+**Last update:** 2020-12-16<br>
 **Version:** MapServer 8.0<br>
 
 ## Overview
@@ -14,7 +14,7 @@ OGC is undergoing a revolutionary effort around modernizing their API specificat
 * JSON
 * OpenAPI (and Swagger)
 
-The [https://ogcapi.ogc.org](OGC API) efforts represent a clean break from the first generation WxS specifications. This RFC is an attempt describe MapServer support for (initially) the OGC API - Features server specifications.  The modular nature of OGC API will allow for reuse of shared functionality (landing pages, conformance, collections, queryables, filtering, etc.) across various OGC APIs implemented in MapServer.
+The [OGC API](https://ogcapi.ogc.org) efforts represent a clean break from the first generation WxS specifications. This RFC is an attempt describe MapServer support for (initially) the OGC API - Features server specifications.  The modular nature of OGC API will allow for reuse of shared functionality (landing pages, conformance, collections, queryables, filtering, etc.) across various OGC APIs implemented in MapServer.
 
 OGC API request/response design patterns consist of HTTP operations with GET (KVP) or POST (JSON) methods to specific query parameters.  HTTP methods beyond GET/POST (PUT, DELETE, etc.) are envisioned as optional extensions for transactional capability.
 
