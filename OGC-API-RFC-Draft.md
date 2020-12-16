@@ -1,4 +1,3 @@
-**Date:** 2020-12-04<br>
 **Author:** Steve Lime<br>
 **Contact:** steve.lime@state.mn.us<br>
 **Author:** Tom Kralidis<br>
