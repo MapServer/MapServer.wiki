@@ -2,6 +2,8 @@
 **Contact:** steve.lime@state.mn.us<br>
 **Author:** Tom Kralidis<br>
 **Contact:** tomkralidis@gmail.com<br>
+**Author:** Jeff McKenna<br>
+**Contact:** jmckenna@gatewaygeomatics.com<br>
 **Status:** In progress<br>
 **Last update:** 2020-12-16<br>
 **Version:** MapServer 8.0<br>
@@ -64,6 +66,10 @@ While not required, HTML support is strongly encouraged. Instead of somehow tryi
 The C++ Inja templating library is used to process HTML responses. Inja depends on nlohman/json so API responses will always be composed first in JSON and then rendered as HTML using Inja. Inja is full-featured and supports expressions, conditionals, loops and includes - amongst other things. Like nlohmann/json, Inja is easy to integrate using a single .hpp file. Again I propose distributing Inja with MapServer.
 
 Inja also has a MIT license.
+
+### MapScript Support
+
+For consideration: should the SWIG MapScript [OWSRequest class](https://mapserver.org/mapscript/mapscript.html#owsrequest) be enhanced to also allow to dynamically modify OGC API services ?
 
 ### New Source Files
 * _mapogcapi.cpp/mapogcapi.h:_ core implementation.
