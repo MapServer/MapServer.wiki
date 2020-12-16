@@ -71,7 +71,7 @@ Inja also has a MIT license.
 
 ### MapScript Support
 
-For consideration: should the SWIG MapScript [OWSRequest class](https://mapserver.org/mapscript/mapscript.html#owsrequest) be enhanced to also allow to dynamically modify OGC API services ?
+For consideration: should the SWIG MapScript class [OWSRequest](https://mapserver.org/mapscript/mapscript.html#owsrequest) be enhanced to also allow to dynamically modify OGC API services ?
 
 ### New Source Files
 * _mapogcapi.cpp/mapogcapi.h:_ core implementation.
