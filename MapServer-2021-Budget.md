@@ -10,5 +10,5 @@ The MapServer PSC requests a 2021 budget of up to $X,XXX from OSGeo to fund oper
 | Emergency operations support (e.g. vulnerability management)                                                                                                  | Low        | $1,000 |
 | **Total**                                                                                                                                                        |            | **$X,XXX** |
 
-Voting results: +1 from Steve, Jukka, Seth, Jérome, Even, Tom, Jeff, Stephan, Daniel<br> 
-[Budget Motion Thread](https://lists.osgeo.org/pipermail/mapserver-dev/2020-February/016068.html)
+Voting results: +1 from ... <br> 
+[Budget Motion Thread](xxxx)
