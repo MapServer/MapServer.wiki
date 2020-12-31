@@ -1,4 +1,4 @@
-The MapServer PSC requests a 2021 budget of up to $X,XXX to fund operational activities that includes:
+The MapServer PSC requests a 2021 budget of up to $X,XXX from OSGeo to fund operational activities that includes:
 
 
 | Activity                                                                                                                                                      | Likelihood | Amount |
