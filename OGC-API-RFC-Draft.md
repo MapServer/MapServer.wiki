@@ -76,7 +76,7 @@ For consideration: should the SWIG MapScript class [OWSRequest](https://mapserve
 ### New Source Files
 * _mapogcapi.cpp/mapogcapi.h:_ core implementation.
 * _third-party/include_nlohmann_json.hpp:_ wrapper for nhlohmann/json library.
-* _third-party/include_pantor_inja.hpp:_ wrapper for Inja library.
+* _third-party/include_pantor_inja.hpp:_ wrapper for Inja library. Note: need to edit to reference the local instance of nlohmann/json.
 
 ### Source Files Changed
 * _mapserv.c/mapserv.h:_ add call to msCGIIsAPIRequest() to main CGI workflow. Added function prototypes for msIsAPIRequest() and msCGIDispatchAPIRequest().
