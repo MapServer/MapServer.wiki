@@ -64,10 +64,10 @@ New metadata keys (oga namespace):
 | onlineresource         | Map                 | API root url, can't reuse WxS values |
 | template_directory     | Map                 | full path of html template directory |
 | description            | Map                 | service description, fall back to ows/wfs_abstract |
-| links                  | Map, Layer          | comma delimited list of link keys, so references to other metadata |
+| links                  | Map, Layer          | comma delimited list of link keys - so references to other metadata |
 | link_{key}             | Map, Layer          | link encoded as JSON object, added to JSON data in links array |
-| html_tags              | Map                 | comma delimited list of tag keys, so references to other metadata |
-| tag_{key}              | Map                 | value associated with the tag, added to template JSON data in template.tags object |
+| html_tags              | Map                 | comma delimited list of tag keys to expose to HTML templates - references to other metadata |
+| tag_{key}              | Map                 | value associated with the tag, added to JSON data in template.tags object |
 | keywords               | Layer               | comma delimited list of keywords, fall back to ows/wfs_keywordlist |
 
 _For consideration: would the metadata "oga_enable_request" (or "ows_enable_request") be applied to handle specific OGC API requests?_
