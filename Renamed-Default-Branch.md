@@ -16,7 +16,7 @@ Execute the following steps to rename your fork's default branch to 'main':
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/project-settings-updated.png" /></kbd>
 
-**Step 1:  Click on "Branches" in the left panel**
+**Step 2:  Click on "Branches" in the left panel**
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/settings-branches.png" /></kbd>
 
