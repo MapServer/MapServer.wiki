@@ -20,6 +20,10 @@ Execute the following steps to rename your fork's default branch to 'main':
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/settings-branches.png" /></kbd>
 
+**Step 3:  In the "Default Branch" section, click on the edit tool (right-side)**
+
+<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-edit.png" /></kbd>
+
 ## Updating your clone
 
 Locally, execute the following commands 3 git commands to make sure that your clone's origin will be the new 'main' branch:
