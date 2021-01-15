@@ -5,3 +5,6 @@ The MapServer Project Steering Committee (PSC) has [voted](https://lists.osgeo.o
 Github recently made this renaming more straightforward (https://github.com/github/renaming).
 
 ## Updating your clone or fork
+
+If you have forked one of the MapServer project's repositories, you may receive a notice on your Github profile such as:
+![http://download.osgeo.org/mapserver/docs/github-images/renamed-parent-repository-notice.png](renamed parent repository)
