@@ -8,7 +8,7 @@ Github recently made this renaming more straightforward (https://github.com/gith
 
 If you have forked one of the MapServer project's repositories, you may receive a notice on your Github project page such as:
 
-<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/renamed-parent-repository-notice.png" /></kbd>
+<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/renamed-parent-repository-notice.png" align="right"/></kbd>
 
 **Step 1: Rename your fork's default branch to 'main'**
 
