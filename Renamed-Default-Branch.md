@@ -7,15 +7,18 @@ Github recently made this renaming more straightforward (https://github.com/gith
 ## Updating your fork
 
 If you have forked one of the MapServer project's repositories, you may receive a notice on your Github project page such as:
+
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/renamed-parent-repository-notice.png" /></kbd>
 
 **Step 1: Rename your fork's default branch to 'main'**
 
-Click on the "Setting" link (top / right of your fork page)
+Click on the "Settings" link (top / right of your fork page)
+
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/project-settings.png" /></kbd>
 
 ## Updating your clone
 
 Locally, execute the following commands 3 git commands to make sure that your clone's origin will be the new 'main' branch:
+
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-renamed-steps.png" /></kbd>
 
