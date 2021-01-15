@@ -24,11 +24,7 @@ Execute the following steps to rename your fork's default branch to 'main':
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-edit.png" /></kbd>
 
-**Step 4:  In the "Default Branch" section, click on the edit tool (right-side)**
-
-<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-edit.png" /></kbd>
-
-**Step 5:  Type 'main' and click 'Rename branch' button**
+**Step 4:  Type 'main' and click 'Rename branch' button**
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/rename-branch-updated.png" /></kbd>
 
