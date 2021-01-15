@@ -1,6 +1,6 @@
 ## History (of renaming default branch to 'main')
 
-The MapServer Project Steering Committee (PSC) has [voted](https://lists.osgeo.org/pipermail/mapserver-dev/2021-January/016334.html) in January 2021 to rename the default 'master' repository to the less-insensitive name of 'main', for all of the projects under the Github "[MapServer organization](https://github.com/MapServer)" umbrella.
+The MapServer Project Steering Committee (PSC) has [voted](https://lists.osgeo.org/pipermail/mapserver-dev/2021-January/016334.html) in January 2021 to rename the default 'master' repository to the less-insensitive name of 'main', for all of the projects under the Github "[MapServer organization](https://github.com/MapServer)" umbrella.  All repositories were switch to 'main' as the default branch, on 2021-01-15.
 
 Github recently made this renaming more straightforward (https://github.com/github/renaming).
 
