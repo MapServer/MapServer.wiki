@@ -1,4 +1,4 @@
-= History =
+= History (of renaming default branch to 'main')=
 
 The MapServer Project Steering Committee (PSC) has voted to rename the default 'master' repository to the less-insensitive name of 'main', for all of the projects under the Github "MapServer organization" umbrella.
 
