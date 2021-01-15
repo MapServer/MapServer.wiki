@@ -12,11 +12,13 @@ If you have forked one of the MapServer project's repositories, you may receive 
 
 **Step 1: Rename your fork's default branch to 'main'**
 
-Click on the "Settings" link (top / right of your fork page)
+- Click on the "Settings" link (top / right of your fork page)
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/project-settings-updated.png" /></kbd>
 
+- Click on "Branches" in the left panel
 
+<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/settings-branches.png" /></kbd>
 
 ## Updating your clone
 
