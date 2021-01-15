@@ -16,6 +16,8 @@ Click on the "Settings" link (top / right of your fork page)
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/project-settings.png" /></kbd>
 
+
+
 ## Updating your clone
 
 Locally, execute the following commands 3 git commands to make sure that your clone's origin will be the new 'main' branch:
