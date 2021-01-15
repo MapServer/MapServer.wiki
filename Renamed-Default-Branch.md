@@ -11,6 +11,6 @@ If you have forked one of the MapServer project's repositories, you may receive 
 
 ## Updating your clone
 
-Locally, execute the following commands to make sure that your clone's origin will be the new 'main' branch:
+Locally, execute the following commands 3 git commands to make sure that your clone's origin will be the new 'main' branch:
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-renamed-steps.png" /></kbd>
 
