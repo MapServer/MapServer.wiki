@@ -30,7 +30,7 @@ Execute the following steps to rename your fork's default branch to 'main':
 
 **Step 5:  Type 'main' and click 'Rename branch' button**
 
-<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/rename-branch.png" /></kbd>
+<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/rename-branch-updated.png" /></kbd>
 
 ## Updating your local clone or local fork
 
