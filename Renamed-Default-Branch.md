@@ -14,7 +14,7 @@ If you have forked one of the MapServer project's repositories, you may receive 
 
 Click on the "Settings" link (top / right of your fork page)
 
-<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/project-settings2.png" /></kbd>
+<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/project-settings.png" /></kbd>
 
 
 
