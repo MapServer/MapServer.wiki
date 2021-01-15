@@ -12,7 +12,7 @@ If you have forked one of the MapServer project's repositories, you may receive 
 
 Execute the following steps to rename your fork's default branch to 'main':
 
-**Step 1: Click on the "Settings" link (top / right of your fork page)**
+**Step 1: Click on the "Settings" link (top / right of your forked repository page)**
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/project-settings-updated.png" /></kbd>
 
