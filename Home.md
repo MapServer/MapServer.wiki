@@ -28,6 +28,7 @@ This wiki allows [[MapServer|http://mapserver.org]] users to create pages that c
 * [GSoC MapServer Ideas Page](wiki/GSOC-MapServer-Ideas)
 * [Python MapScript Updates 2018](wiki/Python-MapScript-Updates-2018)
 * [OGC API plans for MapServer](wiki/OGC-API)
+* [Updating your clone or fork to the renamed default 'main' branch](wiki/Renamed-Default-Branch)
 
 ## Tricks, Tips, and HowTos
 * [FAQ](/mapserver/mapserver/wiki/FAQ)
