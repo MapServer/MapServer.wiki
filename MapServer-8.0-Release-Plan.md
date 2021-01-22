@@ -14,6 +14,7 @@
 * add option to output error messages through text templates. For example, if you're returning JSON you'd like errors (principally "no features found") to also be returned in JSON. (Steve)
 * resolve MVT issues identified with complex features with holes ([#5877](https://github.com/mapserver/mapserver/issues/5877)) (Steve)
 * PHP 8.x supported through SWIG MapScript ([#6201](https://github.com/mapserver/mapserver/issues/6201)) (Jeff)
+* enable users to set geometry precision for data served through WFS, with new metadata `wfs_geometry_precision` ([#6208](https://github.com/MapServer/MapServer/issues/6208)) (Orbit-GT team)
 
 ## Other notable enhancements include:
 * Use GDAL large file API (UTF-8), handle umlauts in filenames and paths for example ([#6037](https://github.com/mapserver/mapserver/issues/6037)) (Even)
