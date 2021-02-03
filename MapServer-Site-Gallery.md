@@ -26,21 +26,21 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  
  * site: [COINAtlantic Geocontent Generator](https://demo.gatewaygeomatics.com/cgg/)
  * description: Application that allows users to enter and publish their metadata, and assign spatial features to their metadata.
- * specs: MapServer 7.7.0-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt
+ * specs: MapServer 7.7-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
 ----    
  
  * site: [COINAtlantic Search Utility](https://demo.gatewaygeomatics.com/csu/)
  * description: Application that performs a live search for public WMS/KML/ArcREST API services on the web, and loads them on-the-fly, as well as saves search results in a PG database and parses the extents daily; also exports map in various formats.
- * specs: MapServer 7.7.0-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt, PostGIS
+ * specs: MapServer 7.7-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
 ----    
  
  * site: [CTD (Controlled Tile Drainage Tool)](https://demo.gatewaygeomatics.com/ctd/)
  * description: Application that accesses Canada's climate data API and allows users to select their farm location, and then calculates (from the nearest weather station) how much crop yield would increase in fields with controlled tile drainage.  Also generates dynamic charts.
- * specs: MapServer 7.7.0-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt, PostGIS
+ * specs: MapServer 7.7-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
 ----
@@ -155,7 +155,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  
  * site: [OBIS Canada WMS](https://demo.gatewaygeomatics.com/cgi-bin/iptobiscanada?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0)
  * description: Researchers upload metadata (with point locations) in DarwinCore format, across Canada, and daily this WMS service converts the uploaded datasets, uploads them to a PostgreSQL/PostGIS database, checks for version changes, and updates the mapfile through PHP MapScript (including creating dynamic styling, and reordering mapfile layers by wms_title) each night around 01:00h.
- * specs: MapServer 7.7.0-dev, PHP (SWIG) MapScript, GDAL, PostGIS
+ * specs: MapServer 7.7-dev, PHP (SWIG) MapScript, GDAL, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
 ----
