@@ -16,7 +16,7 @@ git checkout -b my-new-feature   # branch off of main
 
 hack on some code, this can take some time. commit often.
 
-When you're ready, prepare your my-feature-branch to be merged back into the up-to-date master.
+When you're ready, prepare your my-feature-branch to be merged back into the up-to-date main.
 This step can be skipped if main has not been updated on the central repo, or if you are positive that your changes will not interfere with the changes that happened on the main repo.
 
 ```bash
@@ -44,10 +44,10 @@ http://www.net-snmp.org/wiki/index.php/Git_Workflow,
 I've setup a script in our repository that changes the way fixes
 should be applied to stable branches. The aim is to simplify the task
 of applying a fix to multiple branches. So, in the case where a fix
-needs to be applied to more than just master, this is the workflow to
+needs to be applied to more than just main, this is the workflow to
 use:
 
-- make sure you have an uptodate clone, and that your master and
+- make sure you have an uptodate clone, and that your main and
 stable branches don't have any uncommited or unpushed changes
 
 - pick the oldest branch your fix applies to (or that you are willing
@@ -85,8 +85,8 @@ sh stablemerge.sh
 ```
 
 - what the script does is iteratively merge 4-10 into 5-0, then 5-0
-into 5-2, etc, up till 6-0 into master. This means your fix is
-propagated to all newer branches down into master.
+into 5-2, etc, up till 6-0 into main. This means your fix is
+propagated to all newer branches down into main.
 
 - for more complex fixes and/or very old branches, the fix will likely
 not always apply cleanly from one branch to the next. You'll be
@@ -101,7 +101,7 @@ script to continue propagating your updated fix to newer branches.
 git push origin branch-5-4
 git push origin branch-5-6
 git push origin branch-6-0
-git push origin master
+git push origin main
 ```
 
 Please try to avoid copy-pasting a fix in multiple branches to
