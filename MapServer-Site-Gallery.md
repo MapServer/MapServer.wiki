@@ -85,6 +85,12 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * GitHub: https://github.com/camptocamp/c2cgeoportal
  * contact: Yves Jacolin [@yjacolin](https://github.com/yjacolin)
 
+---
+ * site: [GeoSphere](https://geosphere.ssec.wisc.edu)
+ * description: CSPP Geo GeoSphere is provides near realtime images of the data observed by the GOES-16 ABI satellite instrument. It takes data directly from the GOES-16 GRB stream and then runs it through a serious of steps to produce high resolution WMTS tiles in the instrument's native geostationary projection. The backend uses various open source tools including CSPP Geo GRB and CSPP Geo Geo2Grid created at the Space Science and Engineering Center (SSEC). GeoSphere was created by a small team at the SSEC through a combination of NOAA and SSEC internal funding.
+ * specs: MapServer 7.4, OpenLayers, Mapcache, CSPP Geo GRB, and CSPP Geo Geo2Grid.
+ * contact: David Hoese [@djhoese](https://github.com/djhoese) and the [GeoSphere team at SSEC](https://www.ssec.wisc.edu/contact-form/?contact-name=GeoSphere_Questions).
+
 ----    
  * site: [Greenwood MapServer](https://greenwoodmap.com/tetonwy/mapserver/map)
  * description: Example of local government multi-departmental integration  
