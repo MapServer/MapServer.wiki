@@ -95,7 +95,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * site: [Meteorological Service of Canada Geospatial web services](https://www.canada.ca/en/environment-climate-change/services/weather-general-tools-resources/weather-tools-specialized-data/geospatial-web-services.html)
    * [weather](https://geo.weather.gc.ca/geomet?service=WMS&version=1.3.0&request=GetCapabilities)
    * [climate](https://geo.weather.gc.ca/geomet-climate?service=WMS&version=1.3.0&request=GetCapabilities)
- * description: Meteorological Service of Canada Geospatial Web Services, providing over 7000 layers of real-time and archivede weather, climate and water data
+ * description: Meteorological Service of Canada Geospatial Web Services, providing over 7000 layers of real-time and archived weather, climate and water data
  * specs: MapServer 7.0.x, Python MapScript, custom code
  * contact: ec.dps-client.ec@canada.ca ([@tomkralidis](https://github.com/tomkralidis), [@alexandreleroux](https://github.com/alexandreleroux))
 
