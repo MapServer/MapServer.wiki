@@ -175,7 +175,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----      
 
  * site: [PostholerCom](https://www.postholer.com)
- * description: Resources for hikers. Largely WMS, WFS services providing maps and a large selection of overlays, such as, weather, climate, SNODAS/MODIS/Sentinnel-2, NDFD, NIFS, VIIRS, USGS, PAD 2.1, user vector data and more. 
+ * description: Resources for hikers. Largely WMS, WFS services providing maps and a large selection of overlays, such as, weather, climate, SNODAS/MODIS/Sentinnel-2, NDFD, NIFS, VIIRS, USGS, PAD 2.1, user vector data and more. This has a zero ArcGIS footprint.
  * specs: MapServer 7.x, PostGIS, MapCache, PHP, Google Maps API 3
  * Services: [WMS,WFS]
  * contact: public@postholer.com
