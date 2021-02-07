@@ -173,6 +173,14 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * contact: banm@vocs.unideb.hu
 
 ----      
+
+ * site: [PostholerCom](https://www.postholer.com)
+ * description: Resources for hikers. Largely WMS, WFS services providing maps and a large selection of overlays, such as, weather, climate, SNODAS/MODIS/Sentinnel-2, NDFD, NIFS, VIIRS, USGS, PAD 2.1, user vector data and more. 
+ * specs: MapServer 7.x, PostGIS, MapCache, PHP, Google Maps API 3
+ * Services: [WMS,WFS]
+ * contact: public@postholer.com
+
+----      
  
  * site: [Quebec Forest Data WMS](https://geoegl.msp.gouv.qc.ca/ws/mffpecofor.fcgi?request=getcapabilities&service=wms&VERSION=1.3.0)
  * description: Interactive map featuring several layers of forest, ecological classification and LiDAR data from Quebec government. Its allows visualization, but also the free download of some products (ex.: LiDAR DTM, 1m resolution). The [interactive map](https://geoegl.msp.gouv.qc.ca/igo/mffpecofor/) also offers users the possibility to create custom maps. This application was launched in 2016 and is updated regularly..
