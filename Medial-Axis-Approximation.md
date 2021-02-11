@@ -6,7 +6,7 @@ Below is a 6-frame animation that shows the process implemented in the pull requ
 2. Compute Thiessen Polygon using GEOS (version 3.5 or higher).
 3. Remove any lines that aren't contained completely in the original feature (edge intersection).
 4. Run GEOS line merge to create new features from fragments created in step 3 (more blue, less green/red).
-5. Run a process to remove dangling lines that aren't main - that is lines that where either the starting or ending vertex is not shared with another line.
+5. Run a process to remove dangling lines that aren't main - that is lines that where either the starting or ending vertex is not shared with another line. We're trying to limit the number of green and red vertices.
 6. Run the process described in 5 again and finally label.
  
 Notes:
