@@ -12,6 +12,6 @@ Below is a 6-frame animation that shows the process implemented in the pull requ
 Notes:
 
 * The process to  lines runs a GEOS line merge at the end of each iteration.
-* The trick seems to be knowing how many times to prune or identifying a different/better algorithm. The current code uses a ratio of the number of lines resulting from step 3 and the number of lines (initially) from step 4 and (subsequently) step 5. As the resulting geometry is simplified by removing dangling lines that ratio move towards 0. The current code sets a threshold of 0.10 (so 10%) to stop the de-dangling process.
+* The trick seems to be knowing how many times to prune or identifying a different/better algorithm. The current code uses a ratio of the number of lines resulting from step 3 and the number of lines (initially) from step 4 and (subsequently) step 5. As the resulting geometry is pruned that ratio moves towards 0. The current code sets a threshold of 0.10 (so 10%) to stop the pruning process.
 
 ![Medial axis approximation animation (6 frames).](http://maps1.dnr.state.mn.us/mapserver/medial-axis-process.gif)
