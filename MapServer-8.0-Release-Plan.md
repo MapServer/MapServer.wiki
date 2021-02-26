@@ -26,11 +26,11 @@
 * Native PHP MapScript will be removed from the 8.0 release.
                                                               
 ## Planned Dates
-* Feature freeze: Fri. March 5, 2021
-* 8.0-beta1: Fri. March 12, 2021
-* 8.0-beta2: Fri. March 19, 2021
-* 8.0-rc1: Fri. March 26, 2021
-* 8.0 (final): Fri. April 2, 2021
+* Feature freeze: Fri. April 9, 2021
+* 8.0-beta1: Fri. April 16, 2021
+* 8.0-beta2: Fri. April 23, 2021
+* 8.0-rc1: Fri. April 30, 2021
+* 8.0 (final): Fri. May 2, 2021
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
