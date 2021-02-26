@@ -30,7 +30,7 @@
 * 8.0-beta1: Fri. April 16, 2021
 * 8.0-beta2: Fri. April 23, 2021
 * 8.0-rc1: Fri. April 30, 2021
-* 8.0 (final): Fri. May 2, 2021
+* 8.0 (final): Fri. May 7, 2021
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
