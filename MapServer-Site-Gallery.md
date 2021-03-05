@@ -212,6 +212,14 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ----
 
+ * site: [Russian embassy in Greece](http://www.greece.mid.ru)
+ * app's urls: Greek version: http://195.251.137.63/cemeteriesgr/ Russian version: http://195.251.137.63/cemeteriesru/ 
+ * description: The official Russian embassy in Greece, in collaboration with the Geographers Association of Greece provides information regarding the locations in which the Russian soldiers of the 2nd world war are buried. For each location there is corresponding material (photos and text).
+ * specs: MapServer, Geomoose v 3.5, PhP mapscript. Server is getting up-to-date frequently. MapServer's and PhP mapscript's versions are up to date.
+ * contact: creator: e.arapostathis@gmail.com
+
+----
+
  * site: [Satellite-Derived Great Lakes Remote Sensing](http://greatlakesremotesensing.org/)
  * description: Developed by [Michigan Tech Research Institute](http://mtri.org) as part of the [Great Lakes Observing System](http://glos.us), this site displays MapServer WMS services of satellite-derived Great Lakes water quality products. Site development was funded under NASA and [Great Lakes Restoration Initiative (GLRI)](https://www.glri.us) grants.
  * specs: MapServer 7.0.0, Leaflet, ExtJS
@@ -245,11 +253,3 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * description: Web site describing and providing access to many data sets produced by the USGS Mineral Resources Program, including mineral resource occurrences, geologic maps, geochemical analyses of earth materials, geophysical surveys, and geochronological data.  Data sets are connected to one another by means of a controlled vocabulary focused on geoscientific information, linked throughout and used to direct users to relevant data sets.  Map interfaces use WMS and WMTS provided by MapServer and MapCache; data query by custom jQuery calling PHP services to draw data from PostgreSQL.
  * specs: MapServer 7.2.2, OpenLayers 5, jQuery, Bootstrap, PHP, PostGIS, USGS and OpenStreetMap data
  * contact:  [@pschweitzerusgsgov](https://github.com/pschweitzerusgsgov)
-
-----
-
- * site: [Russian embassy in Greece](http://www.greece.mid.ru)
- * app's urls: Greek version: 195.251.137.63/cemeteriesgr/ Russian version:195.251.137.63/cemeteriesru/ 
- * description: The official Russian embassy in Greece, in collaboration with the Geographers Association of Greece provides information regarding the locations in which the Russian soldiers of the 2nd world war are buried. For each location there is corresponding material (photos and text).
- * specs: MapServer, Geomoose v 3.5, PhP mapscript. Server is getting up-to-date frequently. MapServer's and PhP mapscript's versions are up to date.
- * contact: creator: e.arapostathis@gmail.com
