@@ -24,14 +24,14 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ----    
  
- * site: [COINAtlantic Geocontent Generator](https://demo.gatewaygeomatics.com/cgg/)
+ * site: [Coastal & Ocean Geocontent Generator](https://demo.gatewaygeomatics.com/cgg/)
  * description: Application that allows users to enter and publish their metadata, and assign spatial features to their metadata.
  * specs: MapServer 7.7-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
 
 ----    
  
- * site: [COINAtlantic Search Utility](https://demo.gatewaygeomatics.com/csu/)
+ * site: [Coastal & Ocean Search Utility](https://demo.gatewaygeomatics.com/csu/)
  * description: Application that performs a live search for public WMS/KML/ArcREST API services on the web, and loads them on-the-fly, as well as saves search results in a PG database and parses the extents daily; also exports map in various formats.
  * specs: MapServer 7.7-dev, PHP (SWIG) MapScript, OpenLayers, GeoExt, PostGIS
  * contact: Jeff McKenna [@jmckenna](https://github.com/jmckenna)
