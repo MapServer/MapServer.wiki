@@ -1,3 +1,4 @@
+* [MapCache 1.12.0 Release Plan](/mapserver/mapserver/wiki/MapCache-1.12.0-Release-Plan)
 * [8.0 Release Plan](/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
 * [7.6 Release Plan](/mapserver/mapserver/wiki/MapServer-7.6-Release-Plan)
 * [MapCache 1.8.0 Release Plan](/mapserver/mapserver/wiki/MapCache-1.8.0-Release-Plan)
