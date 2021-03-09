@@ -34,6 +34,6 @@
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
-jeff
+@jmckenna
                                                           
 
