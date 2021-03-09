@@ -12,6 +12,8 @@
 * 1.12.0-rc: Fri. April 16, 2021
 * 1.12.0 (final): Fri. April 23, 2021
 
+## Associated Milestone
+* full list of associated tickets: [milestone](https://github.com/MapServer/mapcache/milestone/36)
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
