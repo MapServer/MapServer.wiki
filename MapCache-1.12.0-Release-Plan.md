@@ -15,19 +15,4 @@
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
 Jérome
-                                                          
-## Git Tags/Branches
-
-
-## Managing HISTORY.TXT and Release Changelogs
-
-
- 
-## Ticket Conventions
-
-                                                                          
-## QA
-TBD
-
-## Open Tasks
 
