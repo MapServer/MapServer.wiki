@@ -36,18 +36,4 @@
 
 jeff
                                                           
-## Git Tags/Branches
-
-
-## Managing HISTORY.TXT and Release Changelogs
-
-
- 
-## Ticket Conventions
-
-                                                                          
-## QA
-TBD
-
-## Open Tasks
 
