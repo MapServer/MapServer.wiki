@@ -35,7 +35,7 @@
 ## Associated Milestone
 * full list of associated tickets: [milestone](https://github.com/MapServer/MapServer/milestone/54)
 
-## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
+## Release Manager (see [RFC 34](http://mapserver.org/development/rfc/ms-rfc-34.html)) 
 
 @jmckenna
                                                           
