@@ -22,7 +22,7 @@
   * either enhance pixman support, or, remove it as an option (as too many people hit this problem)
 
 ## Deprecated Features
-* Remove various Mapfile keywords which have been deprecated for several versions. A working document (to become a finalised RFC) is currently at [[Mapfile-Syntax-Changes-for-8.0]]. 
+* Remove various Mapfile keywords which have been deprecated for several versions. ([RFC133](https://mapserver.org/development/rfc/ms-rfc-133.html)) (Seth)
 * Native PHP MapScript will be removed from the 8.0 release.
                                                               
 ## Planned Dates
