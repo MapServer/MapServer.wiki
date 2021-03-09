@@ -14,5 +14,5 @@
 
 ## Release Manager (see http://mapserver.org/development/rfc/ms-rfc-34.html) 
 
-Jérome
+@jbo-ads
 
