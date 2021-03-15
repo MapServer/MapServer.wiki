@@ -94,7 +94,7 @@ _For consideration: should the SWIG MapScript class [OWSRequest](https://mapserv
 * _third-party/include_pantor_inja.hpp:_ wrapper for Inja library. Note: need to edit to reference the local instance of nlohmann/json.
 
 ### Source Files Changed
-* _mapserv.c/mapserv.h:_ add call to msCGIIsAPIRequest() to main CGI workflow. Added function prototypes for msIsAPIRequest() and msCGIDispatchAPIRequest().
+* _mapserv.c/mapserv.h:_ add call to msCGIIsAPIRequest() to main CGI workflow. Added function prototypes for msIsAPIRequest() and msCGIDispatchAPIRequest(). Added command-line hook to set PATH_INFO.
 * _mapservutil.c:_ add msIsAPIRequest() and msCGIDispatchAPIRequest() functions. Update msCGILoadMap() to load a mapfile defined by API - basically the environment variable use case.
 * _cgiutil.c:_ updated to use msSetError() rather than writing error messages directly.
 * _maperror.c/maperror.h:_ added OGC API support to msGetVersion(). Added new error code and error message.
