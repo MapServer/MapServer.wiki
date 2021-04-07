@@ -35,7 +35,7 @@
 * 8.0 (final): Fri. May 7, 2021
 
 ## Associated Milestone
-* full list of associated tickets: [milestone](https://github.com/MapServer/MapServer/milestone/54)
+* full list of associated tickets for 8.0: [milestone](https://github.com/MapServer/MapServer/milestone/54)
 
 ## Release Manager (see [RFC 34](http://mapserver.org/development/rfc/ms-rfc-34.html)) 
 
