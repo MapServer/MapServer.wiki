@@ -30,12 +30,13 @@ Execute the following steps to rename your fork's default branch to 'main':
 
 ## Updating your local clone or local fork
 
-Locally, execute the following commands 3 git commands to make sure that your clone's origin will be the new 'main' branch:
+Locally, execute the following 4 git commands to make sure that your clone's origin will be the new 'main' branch:
 
 ```
   git branch -m master main
   git fetch origin
   git branch -u origin/main main
+  git remote set-head origin -a
 ```
 
 <kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-renamed-steps-updated.png" /></kbd>
