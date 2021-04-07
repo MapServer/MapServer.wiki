@@ -37,7 +37,7 @@
 ## Associated GitHub Milestone
 * full list of associated tickets for 8.0: [milestone](https://github.com/MapServer/MapServer/milestone/54)
 
-## Release Manager (see [RFC 34](http://mapserver.org/development/rfc/ms-rfc-34.html)) 
+## Release Manager (following [RFC 34](http://mapserver.org/development/rfc/ms-rfc-34.html)) 
 
 @jmckenna
                                                           
