@@ -39,5 +39,5 @@ Locally, execute the following 4 git commands to make sure that your clone's ori
   git remote set-head origin -a
 ```
 
-<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-renamed-steps-updated.png" /></kbd>
+<kbd><img src="http://download.osgeo.org/mapserver/docs/github-images/default-branch-renamed-steps-updated2.png" /></kbd>
 
