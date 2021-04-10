@@ -105,7 +105,8 @@ _For consideration: should the SWIG MapScript class [OWSRequest](https://mapserv
 * _mapserver-config.h.in:_ added USE_OGCAPI_SVR.
 
 ## Limitations/Caveats
-TBD
+* Input/output SRS are EPSG:4326 only.
+* Feature properties support GML item and constant configuration. Groups are not implemented.
 
 ## Backwards Compatibility Issues
 None anticipated - new functionality.
