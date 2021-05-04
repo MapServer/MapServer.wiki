@@ -55,6 +55,8 @@ This setup also allows for the query string to be utilized by APIs so you can co
 ### Configuration
 Like the other OGC WxS services, OGC API support will be configured via WEB and LAYER object metadata. A new namespace - oga (OGC Geospatial API) will be recognized and wherever possible OGC API support will leverage existing ows|wfs|wms|gml metadata. The oga namespace will take precedence in metadata lookups.
 
+Also like other OGC WxS services, OGC API support would need to be explicitly enabled using the metadata "oga_enable_request" (or "ows_enable_request") value at both the MAP and LAYER levels. Currently all or nothing ("oga_enable_request" "OGCAPI").
+
 Metadata element naming should mirror API specifications to spare a new implementation from legacy naming conventions. However, WxS metadata should also be referenced as a fallback in order to leverage existing configurations. An example the API description where we would look for oga_description at the MAP level and fallback to ows|wfs_abstract if not found.
 
 New metadata keys (oga namespace):
@@ -62,15 +64,13 @@ New metadata keys (oga namespace):
 | Key                    | Level               | Meaning                              |
 |------------------------|---------------------|--------------------------------------|
 | onlineresource         | Map                 | API root url, can't reuse WxS values |
-| html_template_directory| Map                 | full path of html template directory |
+| html_template_directory| Map                 | full path or relative (to mapfile) of html template directory |
 | description            | Map                 | service description, fall back to ows/wfs_abstract |
-| links                  | Map, Layer          | comma delimited list of link keys - so references to other metadata |
-| link_{key}             | Map, Layer          | link encoded as JSON object, added to JSON data in links array |
+| links                  | Map, Layer          | comma delimited list of link keys - references to other metadata |
+| link_{key}_title|href  | Map, Layer          | link components used to create a link object and added to JSON data in the links array |
 | html_tags              | Map                 | comma delimited list of tag keys to expose to HTML templates - references to other metadata |
 | tag_{key}              | Map                 | value associated with the tag, added to JSON data in template.tags object |
 | keywords               | Layer               | comma delimited list of keywords, fall back to ows/wfs_keywordlist |
-
-_For consideration: would the metadata "oga_enable_request" (or "ows_enable_request") be applied to handle specific OGC API requests?_
 
 ### JSON Support
 OGC API specifications rely heavily on JSON. The excellent nlohmann/json C++ library will be used to construct response objects for each request type. The library is best-of-breed and widely used - by other OSGeo projects such as Proj. More importantly, integration is simple - just include a single .hpp file. I propose actually distributing nlohmann/json.hpp file with MapServer and then upgrading it as necessary. No complicated cmake configuration is necessary in that case.
