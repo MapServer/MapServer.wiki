@@ -67,7 +67,8 @@ New metadata keys (oga namespace):
 | html_template_directory| Map                 | full path or relative (to mapfile) of html template directory |
 | description            | Map                 | service description, fall back to ows/wfs_abstract |
 | links                  | Map, Layer          | comma delimited list of link keys - references to other metadata |
-| link_{key}_title|href  | Map, Layer          | link components used to create a link object and added to JSON data in the links array |
+| link_{key}_title       | Map, Layer          | link title |
+| link_{key}_href        | Map, Layer          | link href (url) |
 | html_tags              | Map                 | comma delimited list of tag keys to expose to HTML templates - references to other metadata |
 | tag_{key}              | Map                 | value associated with the tag, added to JSON data in template.tags object |
 | keywords               | Layer               | comma delimited list of keywords, fall back to ows/wfs_keywordlist |
