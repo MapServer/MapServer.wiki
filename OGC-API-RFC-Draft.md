@@ -44,7 +44,7 @@ Where:
 1. /mapfile/api/route = PATH_INFO
 2. mapfile = the environment variable referencing the full-path mapfile name
 3. api = the API signature (e.g. ogcapi), allowing for support of multiple APIs
-4. route = the API route (e.g. /collections/layer/id) 
+4. route = the API route (e.g. /collections/layer/id)
 
 The PATH_INFO variable is part of the CGI standard and (at least with Apache) is already available to MapServer. In addition, MapServer already supports environment variable-based mapfile definition. It turns out to be relatively simple to check for the presence of PATH_INFO and redirect processing to a API dispatcher if necessary. The standard workflow is largely unaffected by this change so there should be no backwards compatibility issues.
 
@@ -112,7 +112,25 @@ _For consideration: should the SWIG MapScript class [OWSRequest](https://mapserv
 None anticipated - new functionality.
 
 ## Security Implementations
-As with any new user-facing functionality the implementation will need to reviewed for security issues. The API specifications are very terse and components must match exactly for processing to happen. In that sense this represents less risk then the WxS services. The mapfile definition is obfuscated via an environment variables which follows a known best practice. Otherwise relatively little unstructured user-based data is being processed with each request. This should limit the attack surface to a large degree.
+
+### API Route Handling
+
+Fixed API route elements must match precisely and are case sensitive. Any deviation will result in error.
+
+Variable API route elements are handled as follows:
+* collection id equates to layer name and must match exactly.
+* feature id...
+
+### Parameter Handling
+
+Relatively few parameters are supported in this initial implementation:
+* f: format of the response, supported values are json and html with straightforward validation. Default is html.
+* bbox:
+* limit:
+
+### Template Handling
+
+### Large Dataset Handling
 
 ## Performance Implications
 There should be very little performance impact. A single function is added to the mapserv.c workflow to detect an API request. The function inspects the PATH_INFO environment variable to see if the value (if any) matches the minimum pattern for an API call as described earlier. If so, two elements in the mapservObj are set and the request is quickly pushed into the OGC API processing workflow once a mapfile is loaded.
