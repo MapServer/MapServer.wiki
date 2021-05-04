@@ -96,9 +96,9 @@ _For consideration: should the SWIG MapScript class [OWSRequest](https://mapserv
 ### Source Files Changed
 * _mapserv.c/mapserv.h:_ add call to msCGIIsAPIRequest() to main CGI workflow. Added function prototypes for msIsAPIRequest() and msCGIDispatchAPIRequest(). Added command-line hook to set PATH_INFO.
 * _mapservutil.c:_ add msIsAPIRequest() and msCGIDispatchAPIRequest() functions. Update msCGILoadMap() to load a mapfile defined by API - basically the environment variable use case.
-* _cgiutil.c:_ updated to use msSetError() rather than writing error messages directly.
-* _maperror.c/maperror.h:_ added OGC API support to msGetVersion(). Added new error code and error message.
-* _maptemplate.c/maptemplate.c:_ add api_path and api_path_length attributes to mapservObj - and alloc/free sections as appropriate.
+* _cgiutil.c:_ updated to use msSetError() rather than writing error messages directly. Extend cgiRequestObj init/free functions as appropriate.
+* _cgiutil.h:_ add path_info, api_path and api_path_length attributes to cgiRequestObj.
+* _maperror.c/maperror.h:_ added OGC API support to msGetVersion(). Added new API error code and error message. Note that specific OGC API error handling is handled locally within mapogcapi.cpp.
 
 ### Build Files Changed
 * _CMakeLists.txt:_ typical integration of new functionality.
@@ -115,25 +115,50 @@ None anticipated - new functionality.
 
 ### API Route Handling
 
+Most complex route:
+```
+/{mapfile}/ogcapi/collection/{collectionId}/item/{itemId}
+```
 Fixed API route elements must match precisely and are case sensitive. Any deviation will result in error.
 
 Variable API route elements are handled as follows:
-* collection id equates to layer name and must match exactly.
-* feature id...
+* _{mapfile}_ references a mapfile defined in the environment. If the mapfile is not found a standard CGI error message is returned.
+* _{collectionId}_ references layer name and must match exactly. If the layer is not found or if the layer is not eligible (e.g. raster) a 404 error is thrown (as JSON).
+* _{itemId}_ references a feature id as defined by gml_featureid metadata. Optionally the value is validated using a regex supplied in the layer validation block. If the validation fails a 404 error is thrown (as JSON).
+
+``` 
+METADATA
+  "gml_featureid" "myid"
+  ...
+END
+VALIDATION
+  "myid" "^[0-9]{2}$" # limit to 2-digit integers
+  ...
+END
+```
+
+_Note: We could consider extending validation like this to OGC services that accept filters._
 
 ### Parameter Handling
 
 Relatively few parameters are supported in this initial implementation:
-* f: format of the response, supported values are json and html with straightforward validation. Default is html.
-* bbox:
-* limit:
+* _f:_ format of the response, supported values are json and html. Error is return with any other value. Default is html.
+* _bbox:_ bounding box filter. Error is returned with malformed values, more/less than 4 numbers, degenerate bounds or if values are not given in lat/lon. Default is the map's default extent is used.
+* _limit:_ number of results to return. Error is returned with malformed value. Other values are clipped to the range 1 to 10,000 (per spec).
+* _start:_ page number. Error is returned with a malformed value.
 
 ### Template Handling
 
+Templates contain Inja template markup. The filenames are fixed in code (e.g. collection-items.html). The directory containing the templates is given in webObj metadata or (optionally) via environment variable. The directory specification is either absolute (e.g. /opt/mapserver/ogcapi/templates) or relative to the location of the mapfile. As present the implementation allows the use of the Inja {{ include "file" }} tag. It's really impractical to maintain templates with common elements (e.g. header, footer, etc...) without that functionality. The current Inja implementation allows any value for the file attribute which represents a security risk if access to the templates is not limited. There are existing enhancement requests for Inja to add this functionality - or we'll need to update the library to limit includes to the specified directory or sub-directories.
+
+There are some practical limitations on how many features you'd want to run through a template before the page would become unusable. Probably should consider per layer, per response type limit customization.
+
 ### Large Dataset Handling
 
+It is not clear how large of datasets can be handled via nlohmann/json and/or Inja (see above). More to do here...
+
 ## Performance Implications
-There should be very little performance impact. A single function is added to the mapserv.c workflow to detect an API request. The function inspects the PATH_INFO environment variable to see if the value (if any) matches the minimum pattern for an API call as described earlier. If so, two elements in the mapservObj are set and the request is quickly pushed into the OGC API processing workflow once a mapfile is loaded.
+There should be very little overall performance impact. A single function is added to the mapserv.c workflow to detect an API request. The function inspects the PATH_INFO environment variable to see if the value (if any) matches the minimum pattern for an API call as described earlier. If so, elements in the cgiRequestObj are set and the request is quickly pushed into the OGC API processing workflow once a mapfile is loaded.
 
 ## Ticket ID and References
 
