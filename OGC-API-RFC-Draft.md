@@ -72,6 +72,7 @@ New metadata keys (oga namespace):
 | html_tags              | Map                 | comma delimited list of tag keys to expose to HTML templates - references to other metadata |
 | tag_{key}              | Map                 | value associated with the tag, added to JSON data in template.tags object |
 | keywords               | Layer               | comma delimited list of keywords, fall back to ows/wfs_keywordlist |
+| max_limit              | Map, Layer          | map or layer-level maximum limit value (integer) |
 
 ### JSON Support
 OGC API specifications rely heavily on JSON. The excellent nlohmann/json C++ library will be used to construct response objects for each request type. The library is best-of-breed and widely used - by other OSGeo projects such as Proj. More importantly, integration is simple - just include a single .hpp file. I propose actually distributing nlohmann/json.hpp file with MapServer and then upgrading it as necessary. No complicated cmake configuration is necessary in that case.
@@ -152,11 +153,9 @@ Relatively few parameters are supported in this initial implementation:
 
 Templates contain Inja template markup. The filenames are fixed in code (e.g. collection-items.html). The directory containing the templates is given in webObj metadata or (optionally) via environment variable. The directory specification is either absolute (e.g. /opt/mapserver/ogcapi/templates) or relative to the location of the mapfile. As present the implementation allows the use of the Inja {{ include "file" }} tag. It's really impractical to maintain templates with common elements (e.g. header, footer, etc...) without that functionality. The current Inja implementation allows any value for the file attribute which represents a security risk if access to the templates is not limited. There are existing enhancement requests for Inja to add this functionality - or we'll need to update the library to limit includes to the specified directory or sub-directories.
 
-There are some practical limitations on how many features you'd want to run through a template before the page would become unusable. Probably should consider per layer, per response type limit customization.
-
 ### Large Dataset Handling
 
-It is not clear how large of datasets can be handled via nlohmann/json and/or Inja (see above). More to do here...
+It is not clear how large of datasets can be handled via nlohmann/json and/or Inja (see above). The default maximum limit value of 10,000 may not be appropriate in many cases. It is possible to set a map and/or layer limit using oga_max_limit metadata. The layer value takes precedence. Paging is available for drivers the support it - leveraging the work done for WFS.
 
 ## Performance Implications
 There should be very little overall performance impact. A single function is added to the mapserv.c workflow to detect an API request. The function inspects the PATH_INFO environment variable to see if the value (if any) matches the minimum pattern for an API call as described earlier. If so, elements in the cgiRequestObj are set and the request is quickly pushed into the OGC API processing workflow once a mapfile is loaded.
