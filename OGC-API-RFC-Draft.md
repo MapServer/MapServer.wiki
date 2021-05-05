@@ -113,7 +113,7 @@ _For consideration: should the SWIG MapScript class [OWSRequest](https://mapserv
 ## Backwards Compatibility Issues
 None anticipated - new functionality.
 
-## Security Implementations
+## Security Considerations
 
 ### API Route Handling
 
