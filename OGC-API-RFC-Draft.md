@@ -5,7 +5,7 @@
 **Author:** Jeff McKenna<br>
 **Contact:** jmckenna@gatewaygeomatics.com<br>
 **Status:** In progress<br>
-**Last update:** 2021-05-10<br>
+**Last update:** 2021-05-12<br>
 **Version:** MapServer 8.0<br>
 
 ## Overview
@@ -126,7 +126,7 @@ Fixed API route elements must match precisely and are case sensitive. Any deviat
 Variable API route elements are handled as follows:
 * _{mapfile}_ references a mapfile defined in the environment. If the mapfile is not found a standard CGI error message is returned.
 * _{collectionId}_ references layer name and must match exactly. If the layer is not found or if the layer is not eligible (e.g. raster) a 404 error is thrown (as JSON).
-* _{itemId}_ references a feature id as defined by gml_featureid metadata. Optionally the value is validated using a regex supplied in the layer validation block. If the validation fails a 404 error is thrown (as JSON).
+* _{itemId}_ references a feature id as defined by gml_featureid metadata. Optionally the value is validated using a regex supplied in the layer validation block. If the validation fails a 404 error is thrown (as JSON). (the namepaces oga, ows, and wfs are also checked, such as oga_featureid)
 
 ``` 
 METADATA
