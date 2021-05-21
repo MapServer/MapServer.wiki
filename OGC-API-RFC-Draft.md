@@ -178,7 +178,7 @@ There should be very little overall performance impact. A single function is add
 | Features: Landing page| :white_check_mark: |
 | Features: JSON & HTML output| ✔️  |
 | Features: Collections (layer listing) | :white_check_mark: |
-| Features: Collections (single layer summary) | :white_check_mark: |
+| Features: Collections (single layer links (summary) | :white_check_mark: |
 | Features: Collections (single layer query) | :white_check_mark: |
 | Features: Collections (list queryable fields) | ❌  |
 | Features: Collections (single layer map) | ❌  |
@@ -196,5 +196,6 @@ There should be very little overall performance impact. A single function is add
 * **task:** add ows_contact* information to the landing page (from the associated values set in the mapfile)
 * **wishlist:** include MapServer logo on landing page
 * **wishlist:** set MapServer favicon for all HTML pages
+* **wishlist:** allow other link types for collection item (set through mimetype or outputformats in mapfile?)
 
 
