@@ -199,5 +199,10 @@ There should be very little overall performance impact. A single function is add
 * **wishlist:** set MapServer favicon for all HTML pages
 * **wishlist:** allow other link types for collection item (set through mimetype/outputformats in mapfile?)
 * **wishlist:** instead of text links, use a dropdown for types (JSON, HTML, KML, etc.)
-* **wishlist:** for the single layer map, include a dropdown to set the default number of features displayed in map (10 [default], 100, 1000) 
+* **wishlist:** for the single layer map, include a dropdown to set the default number of features displayed in the map: 
+  ```
+    10 [default]
+    100
+    1000 
+  ```
 
