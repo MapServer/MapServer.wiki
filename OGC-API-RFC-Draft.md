@@ -168,6 +168,9 @@ There should be very little overall performance impact. A single function is add
 * [nlohmann/json](https://github.com/nlohmann/json)
 * [Inja C++ Templating Library](https://github.com/pantor/inja)
 
+---
+---
+
 ## Current Status
 
 | Support               | Status             | 
@@ -177,7 +180,12 @@ There should be very little overall performance impact. A single function is add
 
 ## Tasks / Issues / Wishlist
 
+* task: change "ogcapi" namespace for Features support, to "features", for example:
+  ```
+   http://127.0.0.1/cgi-bin/mapserv.exe/demo-ogcapi/features
+  ```
 * task: cleaning the onlineresource of "?" and other characters, as it causes problems in HTML landing pages
 * wishlist: include MapServer logo on landing page
 * wishlist: set MapServer favicon for all HTML pages
+
 
