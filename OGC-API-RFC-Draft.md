@@ -205,4 +205,5 @@ There should be very little overall performance impact. A single function is add
     100
     1000 
   ```
+* **wishlist:** for the single layer map, display the current MapServer scale value below the map (as user zooms in, update the scale with the CGI [scale] value)
 
