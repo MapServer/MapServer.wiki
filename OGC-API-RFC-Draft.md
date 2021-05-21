@@ -185,16 +185,16 @@ There should be very little overall performance impact. A single function is add
 | Features: API docs    | ❌                 |
 | Features: user docs on mapserver.org   | ❌                 |
 
-## Tasks / Issues / Wishlist
+## Issues / Tasks / Wishlist
 
-* task: change "ogcapi" API signature for Features support, to "features", for example:
+* **issue:** cleaning the onlineresource of "?" or "/" ending characters, as it causes problems in HTML landing pages (double-slashes in links, or the "?" will actually break all links)
+* **issue:** compile fails without enabling `-DUSE_WFS_SVR` (as well as the obvious `-DUSE_OGCAPI_SVR`)
+* **task:** change "ogcapi" API signature for Features support, to "features", for example:
   ```
    http://127.0.0.1/cgi-bin/mapserv.exe/demo-ogcapi/features
   ```
-* issue: cleaning the onlineresource of "?" or "/" ending characters, as it causes problems in HTML landing pages (double-slashes in links, or the "?" will actually break all links)
-* issue: compile fails without enabling `-DUSE_WFS_SVR` (as well as the obvious `-DUSE_OGCAPI_SVR`)
-* task: add ows_contact* information to the landing page (from the associated values set in the mapfile)
-* wishlist: include MapServer logo on landing page
-* wishlist: set MapServer favicon for all HTML pages
+* **task:** add ows_contact* information to the landing page (from the associated values set in the mapfile)
+* **wishlist:** include MapServer logo on landing page
+* **wishlist:** set MapServer favicon for all HTML pages
 
 
