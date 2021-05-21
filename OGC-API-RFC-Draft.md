@@ -196,6 +196,6 @@ There should be very little overall performance impact. A single function is add
 * **task:** add ows_contact* information to the landing page (from the associated values set in the mapfile)
 * **wishlist:** include MapServer logo on landing page
 * **wishlist:** set MapServer favicon for all HTML pages
-* **wishlist:** allow other link types for collection item (set through mimetype or outputformats in mapfile?)
-
+* **wishlist:** allow other link types for collection item (set through mimetype/outputformats in mapfile?)
+* **wishlist:** instead of text links, use a dropdown for types (JSON, HTML, KML, etc.)
 
