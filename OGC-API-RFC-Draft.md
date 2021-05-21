@@ -183,6 +183,7 @@ There should be very little overall performance impact. A single function is add
 | Features: Collections (single layer: list queryable fields) | ❌  |
 | Features: Collections (single layer: map) | ❌  |
 | Features: API docs    | ❌                 |
+| Features: msautotests    | ❌                 |
 | Features: user docs on mapserver.org   | ❌                 |
 
 ## Issues / Tasks / Wishlist
