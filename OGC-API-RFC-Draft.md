@@ -180,6 +180,7 @@ There should be very little overall performance impact. A single function is add
 | Features: Collections (layer listing) | :white_check_mark: |
 | Features: Collections (single layer summary) | :white_check_mark: |
 | Features: Collections (single layer query) | :white_check_mark: |
+| Features: Collections (list queryable fields) | ❌  |
 | Features: Collections (single layer map) | ❌  |
 | Features: API docs    | ❌                 |
 | Features: user docs on mapserver.org   | ❌                 |
