@@ -180,7 +180,7 @@ There should be very little overall performance impact. A single function is add
 
 ## Tasks / Issues / Wishlist
 
-* task: change "ogcapi" namespace for Features support, to "features", for example:
+* task: change "ogcapi" API signature for Features support, to "features", for example:
   ```
    http://127.0.0.1/cgi-bin/mapserv.exe/demo-ogcapi/features
   ```
