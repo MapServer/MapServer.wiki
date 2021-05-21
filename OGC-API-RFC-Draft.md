@@ -176,7 +176,12 @@ There should be very little overall performance impact. A single function is add
 | Support               | Status             | 
 |-----------------------|--------------------|
 | Features: Landing page| :white_check_mark: |
-| Features: Collections | :white_check_mark: |
+| Features: Collections (layer listing) | :white_check_mark: |
+| Features: Collections (single layer summary) | :white_check_mark: |
+| Features: Collections (single layer query) | :white_check_mark: |
+| Features: Collections (single layer map) | ❌  |
+| Features: API docs    | ❌                 |
+| Features: user docs on mapserver.org   | ❌                 |
 
 ## Tasks / Issues / Wishlist
 
