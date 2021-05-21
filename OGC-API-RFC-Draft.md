@@ -189,7 +189,7 @@ There should be very little overall performance impact. A single function is add
   ```
    http://127.0.0.1/cgi-bin/mapserv.exe/demo-ogcapi/features
   ```
-* task: cleaning the onlineresource of "?" or "/" ending characters, as it causes problems in HTML landing pages (double-slashes in links, or the "?" will actually break all links)
+* issue: cleaning the onlineresource of "?" or "/" ending characters, as it causes problems in HTML landing pages (double-slashes in links, or the "?" will actually break all links)
 * task: add ows_contact* information to the landing page (from the associated values set in the mapfile)
 * wishlist: include MapServer logo on landing page
 * wishlist: set MapServer favicon for all HTML pages
