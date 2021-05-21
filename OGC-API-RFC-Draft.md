@@ -167,3 +167,17 @@ There should be very little overall performance impact. A single function is add
 * [OGC API Implementation Notes](https://github.com/mapserver/mapserver/wiki/OGC-API-implementation)
 * [nlohmann/json](https://github.com/nlohmann/json)
 * [Inja C++ Templating Library](https://github.com/pantor/inja)
+
+## Current Status
+
+| Support               | Status             | 
+|-----------------------|--------------------|
+| Features: Landing page| :white_check_mark: |
+| Features: Collections | :white_check_mark: |
+
+## Tasks / Issues / Wishlist
+
+* task: cleaning the onlineresource of "?" and other characters, as it causes problems in HTML landing pages
+* wishlist: include MapServer logo on landing page
+* wishlist: set MapServer favicon for all HTML pages
+
