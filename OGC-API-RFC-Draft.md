@@ -176,6 +176,7 @@ There should be very little overall performance impact. A single function is add
 | Support               | Status             | 
 |-----------------------|--------------------|
 | Features: Landing page| :white_check_mark: |
+| Features: JSON & HTML output| ✔️  |
 | Features: Collections (layer listing) | :white_check_mark: |
 | Features: Collections (single layer summary) | :white_check_mark: |
 | Features: Collections (single layer query) | :white_check_mark: |
