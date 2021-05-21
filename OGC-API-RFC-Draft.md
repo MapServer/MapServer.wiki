@@ -178,10 +178,10 @@ There should be very little overall performance impact. A single function is add
 | Features: Landing page| :white_check_mark: |
 | Features: JSON & HTML output| ✔️  |
 | Features: Collections (layer listing) | :white_check_mark: |
-| Features: Collections (single layer links (summary) | :white_check_mark: |
-| Features: Collections (single layer query) | :white_check_mark: |
-| Features: Collections (list queryable fields) | ❌  |
-| Features: Collections (single layer map) | ❌  |
+| Features: Collections (single layer: links (summary) | :white_check_mark: |
+| Features: Collections (single layer: query) | :white_check_mark: |
+| Features: Collections (single layer: list queryable fields) | ❌  |
+| Features: Collections (single layer: map) | ❌  |
 | Features: API docs    | ❌                 |
 | Features: user docs on mapserver.org   | ❌                 |
 
