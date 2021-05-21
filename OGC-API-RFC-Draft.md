@@ -5,7 +5,7 @@
 **Author:** Jeff McKenna<br>
 **Contact:** jmckenna@gatewaygeomatics.com<br>
 **Status:** In progress<br>
-**Last update:** 2021-05-12<br>
+**Last update:** 2021-05-21<br>
 **Version:** MapServer 8.0<br>
 
 ## Overview
