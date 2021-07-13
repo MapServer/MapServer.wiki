@@ -215,7 +215,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * site: [Russian embassy in Greece](http://www.greece.mid.ru)
  * app's urls: Greek version: http://195.251.137.63/cemeteriesgr/ Russian version: http://195.251.137.63/cemeteriesru/ 
  * description: The official Russian embassy in Greece, in collaboration with the Geographers Association of Greece provides information regarding the locations in which the Russian soldiers of the 2nd world war are buried. For each location there is corresponding material (photos and text).
- * specs: MapServer, Geomoose v 3.5, PhP mapscript. Server is getting up-to-date frequently. MapServer's and PhP mapscript's versions are up to date.
+ * specs: MapServer, Geomoose v 3.5, PHP mapscript. Server is getting up-to-date frequently. MapServer's and PHP mapscript's versions are up to date.
  * contact: creator: e.arapostathis@gmail.com
 
 ----
