@@ -16,7 +16,7 @@
     * 8.0-beta2: Fri. August 20, 2021
     * 8.0-rc1: Fri. August 27, 2021
     * 8.0 (final): Fri. September 3, 2021
-* other updates
+* community feedback / discussions
 * proposal: have regular PSC meetings once per month (last Thursday of every month, at this time)
 * *your items here*
 * next meeting date
