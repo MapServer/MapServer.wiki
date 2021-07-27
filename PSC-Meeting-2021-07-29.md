@@ -9,8 +9,15 @@
 # Meeting Agenda
 
 * 8.0.0 release plan discussions
-  * Dec 4th?
-  * release manager: jmckenna
+  * review major items outlined on [release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
+  * do we modify proposed release schedule?
+    * Feature freeze: Fri. August 6, 2021
+    * 8.0-beta1: Fri. August 13, 2021
+    * 8.0-beta2: Fri. August 20, 2021
+    * 8.0-rc1: Fri. August 27, 2021
+    * 8.0 (final): Fri. September 3, 2021
+* other updates
+* proposal: have regular PSC meetings once per month (last Thursday of every month, at this time)
 * *your items here*
 * next meeting date
 
