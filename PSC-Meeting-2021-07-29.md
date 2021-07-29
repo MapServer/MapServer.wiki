@@ -32,4 +32,15 @@
 * Agenda item: discuss the 8.0 release plan and timeline (plan: https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
   * jeff: will begin the change from shp2img to map2img 
   * steve: fine
+  * steve: I have todo: config file, RFC44 opt in patch, misc ogcapi fixes
+  * jeff: do we keep the feature freeze date of Fri Aug 6 ?
+  * steve: we should delay one month
+  * jeff: ok, propose 9/3 freeze, 10/1 release (keeping with Friday release schedule)
+  * jeff: asks Jerome about possible MapCache next release
+  * jerome: agrees that release with MapServer 8.0 is good plan
+  * 
+
+* Agenda item: propose monthly PSC meeting
+  * jeff: proposes to use this timeslot (last Thursday of every month) for regular PSC meetings
+  * all in favor
   
