@@ -27,4 +27,9 @@
 
 # Minutes
 
-* 
+* Attending: Steve, Daniel, Jérome, Jeff
+
+* Agenda item: discuss the 8.0 release plan and timeline (plan: https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
+  * jeff: will begin the change from shp2img to map2img 
+  * steve: fine
+  
