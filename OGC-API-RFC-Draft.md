@@ -1,3 +1,5 @@
+🔔 This page is now obsolete and was replaced with the official OGCAPI [RFC 134](https://mapserver.org/development/rfc/ms-rfc-134.html) document
+
 **Author:** Steve Lime<br>
 **Contact:** steve.lime@state.mn.us<br>
 **Author:** Tom Kralidis<br>
