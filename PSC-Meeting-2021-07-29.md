@@ -31,6 +31,11 @@
   * jeff: do we keep the feature freeze date of Fri Aug 6 ?
   * steve: we should delay one month
   * jeff: ok, propose 9/3 freeze, 10/1 release (keeping with Friday release schedule)
+    * Feature freeze: Fri. September 3, 2021
+    * 8.0-beta1: Fri. September 10, 2021
+    * 8.0-beta2: Fri. September 17, 2021
+    * 8.0-rc1: Fri. September 24, 2021
+    * 8.0 (final): Fri. October 1, 2021
   * jeff: asks Jerome about possible MapCache next release
   * jerome: agrees that release with MapServer 8.0 is good plan
   * 
