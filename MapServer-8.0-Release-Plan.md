@@ -5,7 +5,7 @@
   *  possibly add an "Edit in Github" link to every page
 * rename shp2img utility to map2img (Jeff)
 * fully support PROJ 6+ ([#5888](https://github.com/MapServer/MapServer/pull/5888)) (Even)
-* initial support for the upcoming "OGC API" standard, also called "WFS 3" / [RFC 134](https://mapserver.org/development/rfc/ms-rfc-134.html)([#6180](https://github.com/MapServer/MapServer/pull/6180)) (Steve)
+* initial support for the upcoming "OGC API" standard, also called "WFS 3" / [RFC 134](https://mapserver.org/development/rfc/ms-rfc-134.html ([#6180](https://github.com/MapServer/MapServer/pull/6180)) (Steve)
 * MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) ([#6024](https://github.com/mapserver/mapserver/issues/6024)) (Daniel)
 * change WMS GetMap STYLES parameter to mandatory ([#6012](https://github.com/mapserver/mapserver/issues/6012))
 * add metadataurl_list metadata parameter for WMS/WFS/WCS ([#6031](https://github.com/mapserver/mapserver/issues/6031)) (Even)
