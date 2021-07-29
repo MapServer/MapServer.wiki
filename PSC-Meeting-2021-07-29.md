@@ -38,9 +38,15 @@
     * 8.0 (final): Fri. October 1, 2021
   * jeff: asks Jerome about possible MapCache next release
   * jerome: agrees that release with MapServer 8.0 is good plan
-  * 
+  * steve: we should send note to dev list about config work status
+  * daniel: are we turning RFC drafts into official docs?
+  * jeff: did this for OGCAPI
+  * steve: we should do for Config draft also
+  * jeff: volunteers to convert
 
 * Agenda item: propose monthly PSC meeting
   * jeff: proposes to use this timeslot (last Thursday of every month) for regular PSC meetings
   * all in favor
+
+* Next meeting: Aug 26th, same time
   
