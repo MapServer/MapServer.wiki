@@ -1,6 +1,6 @@
 🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔
 
-**This page is now obsolete** and was replaced with the official OGCAPI [RFC 134 document](https://mapserver.org/development/rfc/ms-rfc-134.html)
+**THIS PAGE IS OBSOLETE** and was replaced with the official OGCAPI [RFC 134 document](https://mapserver.org/development/rfc/ms-rfc-134.html)
 
 🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔🔔
 
