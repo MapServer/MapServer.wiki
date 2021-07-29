@@ -21,6 +21,10 @@
 * *your items here*
 * next meeting date
 
+# Log
+
+* https://gatewaygeomatics.com/irc-mapserver/2021-07-29.html
+
 # Minutes
 
 * 
