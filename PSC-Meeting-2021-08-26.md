@@ -12,7 +12,6 @@
   * review major items outlined on [release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
   * do we modify proposed release schedule?
 * community feedback / discussions
-* proposal: have regular PSC meetings once per month (last Thursday of every month, at this time)
 * *your items here*
 * next meeting date
 
