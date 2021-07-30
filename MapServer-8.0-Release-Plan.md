@@ -16,7 +16,6 @@
 * PHP 8.x supported through SWIG MapScript ([#6201](https://github.com/mapserver/mapserver/issues/6201)) (Jeff)
 * enable users to set geometry precision for data served through WFS, with new metadata `wfs_geometry_precision` ([#6208](https://github.com/MapServer/MapServer/issues/6208)) (Orbit-GT team)
 * add new MapServer Config file requirement ([RFC draft](https://github.com/sdlime/mapserver/wiki/MapServer-8.0-Config-File)) ([#6303](https://github.com/MapServer/MapServer/pull/6303)) (Steve)
-* require Limiting Mapfile Access ([RFC draft](https://github.com/sdlime/mapserver/wiki/MapServer-8.0-Require-Limiting-Mapfile-Access)) (Steve)
 
 ## Other notable enhancements include:
 * Use GDAL large file API (UTF-8), handle umlauts in filenames and paths for example ([#6037](https://github.com/mapserver/mapserver/issues/6037)) (Even)
