@@ -37,7 +37,23 @@
       * 8.0 (final): Fri. October 8, 2021
   * Config file RFC
     * steve: missing forcing plugins to reference the config file
-    *  
+    * seth: do all users have to use config file, with 8.0 ?
+    * steve: yes
+    * even: will config file be searched in /etc/ on Unix?
+    * steve: no default location at moment
+    * jeff: what about wildcards, searching for multiple mapfiles through the config file?
+    * steve: MS_MAP_PATTERN must be set in config file
+    * daniel: MS_MAP_PATTERN can be a regex
+    * steve: will update wiki RFC, jeff to publish
+    * even: use the make install target of cmake, to find config in /etc
+    * steve: thanks Even for msautotest passing with the config changes
+  * OGCAPI
+    * steve and jeff to meet to cleanup final parts
+
+* Agenda item: SECURITY.md feedback
+    * even: only support current stable release, and the previous branch
+    * daniel: patch the last release branch of the two most recent major releases
+    * jeff: that is what was my initial suggestion in thread, current stable release plus previous branch (so after the 8.0 release this will mean we support 8.0.x and 7.6.x)
 
 * Other items:
 
