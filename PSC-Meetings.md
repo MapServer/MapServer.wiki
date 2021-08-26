@@ -2,7 +2,7 @@
 
 ### Goal
 
-The MapServer PSC will aim to meet once a month, to discuss upcoming release plans, and other important issues.
+The MapServer PSC will aim to meet once a month (on the last Thursday of the month), to discuss upcoming release plans, and other important issues.
 
 ### Members
 
@@ -14,10 +14,11 @@ The MapServer PSC uses the `mapserver-dev` mailing list for all discussions ([*s
 
 ### Next Meeting
 
-* [PSC Meeting 2021-08-26](PSC-Meeting-2021-08-26)
+* [PSC Meeting 2021-09-30](PSC-Meeting-2021-09-30)
 
 ### Minutes
 
+* [PSC Meeting 2021-08-26](PSC-Meeting-2021-08-26)
 * [PSC Meeting 2021-07-29](PSC-Meeting-2021-07-29)
 * [PSC Meeting 2020-11-19](PSC-Meeting-2020-11-19)
 * [OGC API planning Meeting 2020-09-11](PSC-Meeting-2020-09-11)
