@@ -2,7 +2,7 @@
 
 ### Goal
 
-The MapServer PSC will aim to meet once a month (on the last Thursday of the month), to discuss upcoming release plans, and other important issues.
+The MapServer PSC will aim to meet once a month (on the last Thursday of the month), to discuss upcoming release plans, and other important issues.  Community members are encouraged to attend.
 
 ### Members
 
