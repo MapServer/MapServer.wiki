@@ -58,3 +58,5 @@
 * Other items:
 
   * seth: working on MapServer slide for the FOSS4G presentation
+
+* Next meeting: September 30th
