@@ -25,14 +25,20 @@
 * Attending: Steve, Jeff, Seth, Even, Daniel
 
 * Agenda item: discuss the 8.0 release plan and timeline (plan: https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
-  * jeff: will begin the change from shp2img to map2img 
-  * steve: fine
-  * steve: I have todo: config file, RFC44 opt in patch, misc ogcapi fixes
-  * jeff: do we keep the feature freeze date of Fri Aug 6 ?
-  * steve: we should delay one month
-  * jeff: ok, propose 9/3 freeze, 10/1 release (keeping with Friday release schedule)
-    * Feature freeze: Fri. September 3, 2021
-    * 8.0-beta1: Fri. September 10, 2021
-    * 8.0-beta2: Fri. September 17, 2021
-    * 8.0-rc1: Fri. September 24, 2021
-    * 8.0 (final): Fri. October 1, 2021
+
+  * timing:
+    * steve: would like to move feature freeze a week or 2
+    * even: only one beta is needed
+    * steve: maybe FF on 9/17, 8.0 final on 10/8
+    * jeff: ok, proposal:
+      * Feature freeze: Fri. September 17, 2021
+      * 8.0-beta: Fri. September 24, 2021
+      * 8.0-rc1: Fri. October 1, 2021
+      * 8.0 (final): Fri. October 8, 2021
+  * Config file RFC
+    * steve: missing forcing plugins to reference the config file
+    *  
+
+* Other items:
+
+  * seth: working on MapServer slide
