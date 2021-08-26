@@ -57,4 +57,4 @@
 
 * Other items:
 
-  * seth: working on MapServer slide
+  * seth: working on MapServer slide for the FOSS4G presentation
