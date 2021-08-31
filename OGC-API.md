@@ -1,3 +1,7 @@
+>
+> Please see the official RFC for OGC API support at https://mapserver.org/development/rfc/ms-rfc-134.html
+>
+
 # OGC API and MapServer
 
 ## Overview
