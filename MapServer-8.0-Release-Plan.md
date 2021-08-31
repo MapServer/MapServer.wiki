@@ -15,7 +15,7 @@
 * resolve MVT issues identified with complex features with holes ([#5877](https://github.com/mapserver/mapserver/issues/5877)) (Steve: defer)
 * PHP 8.x supported through SWIG MapScript ([#6201](https://github.com/mapserver/mapserver/issues/6201)) (Jeff)
 * enable users to set geometry precision for data served through WFS, with new metadata `wfs_geometry_precision` ([#6208](https://github.com/MapServer/MapServer/issues/6208)) (Orbit-GT team)
-* add new MapServer Config file requirement ([RFC #135](https://mapserver.org/development/rfc/ms-rfc-135.html)) ([#6303](https://github.com/MapServer/MapServer/pull/6303)) (Steve)
+* add new MapServer Config file requirement ([RFC 135](https://mapserver.org/development/rfc/ms-rfc-135.html)) ([#6303](https://github.com/MapServer/MapServer/pull/6303)) (Steve)
 
 ## Other notable enhancements include:
 * Use GDAL large file API (UTF-8), handle umlauts in filenames and paths for example ([#6037](https://github.com/mapserver/mapserver/issues/6037)) (Even)
