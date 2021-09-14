@@ -3,7 +3,7 @@
   * possibly new Sphinx theme
   *  change from .txt to .rst as browsers now display rst
   *  possibly add an "Edit in Github" link to every page
-* rename shp2img utility to map2img (Jeff)
+* rename shp2img utility to map2img [RFC 136](https://mapserver.org/development/rfc/ms-rfc-136.html) ([#6409](https://github.com/mapserver/mapserver/issues/6409)) (Jeff)
 * fully support PROJ 6+ ([#5888](https://github.com/MapServer/MapServer/pull/5888)) (Even)
 * initial support for the upcoming "OGC API" standard, also called "WFS 3" / [RFC 134](https://mapserver.org/development/rfc/ms-rfc-134.html) ([#6180](https://github.com/MapServer/MapServer/pull/6180)) (Steve)
 * MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) ([#6024](https://github.com/mapserver/mapserver/issues/6024)) (Daniel)
