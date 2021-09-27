@@ -12,7 +12,6 @@
   * review major items outlined on [release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
   * do we modify proposed release schedule?
 * *your items here*
-* community feedback / discussions
 * next meeting date
 
 # Minutes
