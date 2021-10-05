@@ -122,12 +122,11 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ----
 
 * site: [Lantmäteriet](https://www.lantmateriet.se/en/#)
-    * [Topographic map, orthophotos](https://kso.etjanster.lantmateriet.se/?lang=en#)
+    * [Topographic map, orthophotos](https://minkarta.lantmateriet.se)
     * [Create printouts/atlas of the topographic map / PDF downloads](https://kartutskrift.lantmateriet.se/), not available in English. Click "Skapa karta" and then "OK" to create a printout.
-    * [Additional map clients](https://www.lantmateriet.se/sv/Kartor-och-geografisk-information/Kartor/)
 * description: Mainly topographic maps and orthophotos covering Sweden. Running stable on Mapserver since 2011
 * services: WMS, WCS
-* specs: Mapserver 6 and 7, Mapcache, PostGIS, RIAK, OpenLayers
+* specs: Mapserver 6 and 7, Mapcache, PostGIS, RIAK
 * contact: Erik Gustafson <erik.gustafson@lm.se>
 ---- 
    
