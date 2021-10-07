@@ -23,6 +23,9 @@
 * handle "experimental" pixman support, which when enabled kills opacity ([#5343](https://github.com/mapserver/mapserver/issues/5343)) (need lead)
   * either enhance pixman support, or, remove it as an option (as too many people hit this problem)
 
+## Security Fixes
+* Prevent use of hostile shapefiles ([#6419](https://github.com/MapServer/MapServer/pull/6419)) (@MaxKellermann )
+
 ## Deprecated Features
 * Remove various Mapfile keywords which have been deprecated for several versions. ([RFC133](https://mapserver.org/development/rfc/ms-rfc-133.html)) (Seth)
 * Native PHP MapScript will be removed from the 8.0 release.
