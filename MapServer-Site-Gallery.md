@@ -88,7 +88,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 ---
  * site: [GeoSphere](https://geosphere.ssec.wisc.edu)
  * description: CSPP Geo GeoSphere is provides near realtime images of the data observed by the GOES-16 ABI satellite instrument. It takes data directly from the GOES-16 GRB stream and then runs it through a serious of steps to produce high resolution WMTS tiles in the instrument's native geostationary projection. The backend uses various open source tools including CSPP Geo GRB and CSPP Geo Geo2Grid created at the Space Science and Engineering Center (SSEC). GeoSphere was created by a small team at the SSEC through a combination of NOAA and SSEC internal funding.
- * specs: MapServer 7.4, OpenLayers, Mapcache, CSPP Geo GRB, and CSPP Geo Geo2Grid.
+ * specs: MapServer 7.4, OpenLayers, MapCache, CSPP Geo GRB, and CSPP Geo Geo2Grid.
  * contact: David Hoese [@djhoese](https://github.com/djhoese) and the [GeoSphere team at SSEC](https://www.ssec.wisc.edu/contact-form/?contact-name=GeoSphere_Questions).
 
 ----    
@@ -116,7 +116,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 * site: [Internet Map Services City of Munich](http://maps.muenchen.de)
 * description: Internet maps of the administration of the City of Munich. This is a collection of 25+ maps of various aspects of the city (city plan, cycling lanes, groundwater etc.) The interface is in German, the links "Karte >" lead to the maps
-* specs: MapServer 7.0.1, mapcache
+* specs: MapServer 7.0.1, MapCache
 * contact: Markus Spring <markus.spring@muenchen.de>
 
 ----
@@ -126,13 +126,13 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
     * [Create printouts/atlas of the topographic map / PDF downloads](https://kartutskrift.lantmateriet.se/), not available in English. Click "Skapa karta" and then "OK" to create a printout.
 * description: Mainly topographic maps and orthophotos covering Sweden. Running stable on MapServer since 2011
 * services: WMS, WCS
-* specs: MapServer 6 and 7, Mapcache, PostGIS, RIAK
+* specs: MapServer 6 and 7, MapCache, PostGIS, RIAK
 * contact: Erik Gustafson <erik.gustafson@lm.se>
 ---- 
    
  * site: [LANIS WebGIS](http://map1.naturschutz.rlp.de/)
  * description: Environmental Information System of the Nature Conservation Administration Rhineland-Palatinate  Germany with a WebGIS Client and a PHP MapServer Wrapper for OGC Services (WMS and WFS)
- * specs: MapServer, PHP MapScript, OpenLayers, Mapcache, PostGIS
+ * specs: MapServer, PHP MapScript, OpenLayers, MapCache, PostGIS
  * contact: Sven Schroeter  <schroeter@netgis.de>
 
 ---- 
