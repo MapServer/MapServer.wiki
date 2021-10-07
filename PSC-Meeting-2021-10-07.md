@@ -11,6 +11,7 @@
 * 8.0.0 release plan discussions
   * review major items outlined on [release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
   * do we modify proposed release schedule?
+* 7.6.5 security release with [#6418](https://github.com/MapServer/MapServer/pull/6418)
 * *your items here*
 * next meeting date
 
