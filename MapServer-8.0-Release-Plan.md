@@ -36,9 +36,12 @@
 * 8.0-rc1: Fri. November 4, 2021
 * 8.0 (final): Fri. November 11, 2021
 
-
 ## Associated GitHub Milestone
 * full list of associated tickets for 8.0: [milestone](https://github.com/MapServer/MapServer/milestone/54)
+
+## Followup Releases
+
+* 8.0.1 -> 8.0.2 -> 8.2.0 -> 8.2.1
 
 ## Release Manager (following [RFC 34](http://mapserver.org/development/rfc/ms-rfc-34.html)) 
 
