@@ -39,7 +39,7 @@
 ## Associated GitHub Milestone
 * full list of associated tickets for 8.0: [milestone](https://github.com/MapServer/MapServer/milestone/54)
 
-## Followup Releases
+## Followup Releases Planned
 
 * 8.0.1 -> 8.0.2 -> 8.2.0 -> 8.2.1
 
