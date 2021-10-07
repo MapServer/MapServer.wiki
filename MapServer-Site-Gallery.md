@@ -1,4 +1,4 @@
-The MapServer Gallery is a community-driven page :+1: where you can list your MapServer application (including MapServer-driven WMS, WFS,OGC..services, MapCache, TinoyOWS), and details, to help show new users the power of MapServer.  Please share your application by adding it below, using the same ([Markdown](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)) format, and respecting the alphabetical order of the sites:
+The MapServer Gallery is a community-driven page :+1: where you can list your MapServer application (including MapServer-driven WMS, WFS,OGC..services, MapCache, TinyOWS), and details, to help show new users the power of MapServer.  Please share your application by adding it below, using the same ([Markdown](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)) format, and respecting the alphabetical order of the sites:
 
 
 ---- 
