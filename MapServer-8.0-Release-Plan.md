@@ -6,7 +6,7 @@
 * rename shp2img utility to map2img [RFC 136](https://mapserver.org/development/rfc/ms-rfc-136.html) ([#6409](https://github.com/mapserver/mapserver/issues/6409)) (Jeff) :heavy_check_mark:
 * fully support PROJ 6+ ([#5888](https://github.com/MapServer/MapServer/pull/5888)) (Even) :heavy_check_mark:
 * initial support for the upcoming "OGC API" standard, also called "WFS 3" / [RFC 134](https://mapserver.org/development/rfc/ms-rfc-134.html) ([#6180](https://github.com/MapServer/MapServer/pull/6180)) (Steve) :heavy_check_mark:
-* MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) ([#6024](https://github.com/mapserver/mapserver/issues/6024)) (Daniel)
+* MapML Support / [RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html) ([#6024](https://github.com/mapserver/mapserver/issues/6024)) (Daniel) (Daniel: **defer to 8.1**)
 * change WMS GetMap STYLES parameter to mandatory ([#6012](https://github.com/mapserver/mapserver/issues/6012)) :heavy_check_mark:
 * add metadataurl_list metadata parameter for WMS/WFS/WCS ([#6031](https://github.com/mapserver/mapserver/issues/6031)) (Even) :heavy_check_mark:
 * improve label conformance for SLD ([#6017](https://github.com/mapserver/mapserver/pull/6017)) (Jérome) :heavy_check_mark:
