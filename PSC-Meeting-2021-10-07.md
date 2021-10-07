@@ -13,7 +13,7 @@
   * do we modify proposed release schedule?
 * 7.6.5 security release with [#6418](https://github.com/MapServer/MapServer/pull/6418)
 * must decide on supported versions ([SECURITY.md](https://github.com/MapServer/MapServer/blob/main/SECURITY.md))
-* *your items here*
+* OSS-Fuzz participation
 * next meeting date
 
 # Minutes
