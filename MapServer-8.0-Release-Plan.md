@@ -27,7 +27,7 @@
 * Prevent use of malicious shapefiles ([#6419](https://github.com/MapServer/MapServer/pull/6419)) (@MaxKellermann ) :heavy_check_mark:
 
 ## Deprecated Features
-* Remove various Mapfile keywords which have been deprecated for several versions. ([RFC133](https://mapserver.org/development/rfc/ms-rfc-133.html)) (Seth)
+* Remove various Mapfile keywords which have been deprecated for several versions. ([RFC133](https://mapserver.org/development/rfc/ms-rfc-133.html)) (Seth) :heavy_check_mark:
 * Native PHP MapScript will be removed from the 8.0 release.
                                                               
 ## Planned Dates
