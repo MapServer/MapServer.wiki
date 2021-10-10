@@ -14,10 +14,11 @@ The MapServer PSC uses the `mapserver-dev` mailing list for all discussions and 
 
 ### Next Meeting
 
-* [PSC Meeting 2021-10-07](PSC-Meeting-2021-10-07)
+* [PSC Meeting 2021-10-07](PSC-Meeting-2021-10-28)
 
 ### Minutes
 
+* [PSC Meeting 2021-10-07](PSC-Meeting-2021-10-07)
 * [PSC Meeting 2021-08-26](PSC-Meeting-2021-08-26)
 * [PSC Meeting 2021-07-29](PSC-Meeting-2021-07-29)
 * [PSC Meeting 2020-11-19](PSC-Meeting-2020-11-19)
