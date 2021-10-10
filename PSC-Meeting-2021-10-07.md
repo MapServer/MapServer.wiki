@@ -16,6 +16,6 @@
 * OSS-Fuzz participation
 * next meeting date
 
-# Minutes
+# Log
 
-* 
+* https://gatewaygeomatics.com/irc-mapserver/mapserver-irc-log-2021-10-07.txt
