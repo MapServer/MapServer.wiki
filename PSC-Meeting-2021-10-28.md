@@ -10,6 +10,7 @@
 
 * 8.0.0 release plan discussions
   * review major items outlined on [release plan](https://github.com/mapserver/mapserver/wiki/MapServer-8.0-Release-Plan)
+* *your items here*
 * next meeting date
 
 # Log
