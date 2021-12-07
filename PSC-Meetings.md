@@ -10,7 +10,7 @@ See the current list PSC members at: https://mapserver.org/psc.html
 
 ### Communication
 
-The MapServer PSC uses the `mapserver-dev` mailing list for all discussions and meeting planning ([*subscribe*](https://lists.osgeo.org/mailman/listinfo/mapserver-dev)).  Meetings take place on the #mapserver channel of [libera.chat](https://libera.chat/) through IRC.
+The MapServer PSC uses the `mapserver-dev` mailing list for all discussions and meeting planning ([*subscribe*](https://lists.osgeo.org/mailman/listinfo/mapserver-dev)).  Meetings take place on the `#mapserver` channel of [libera.chat](https://libera.chat/) through IRC.
 
 ### Next Meeting
 
