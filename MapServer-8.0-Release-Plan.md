@@ -31,10 +31,10 @@
 * Native PHP MapScript will be removed from the 8.0 release.
                                                               
 ## Planned Dates
-* Feature freeze: Fri. October 22, 2021
-* 8.0-beta: Fri. October 29, 2021
-* 8.0-rc1: Fri. November 5, 2021
-* 8.0 (final): Fri. November 12, 2021
+* Feature freeze: Fri. January 7, 2022
+* 8.0-beta: Fri. January 14, 2022
+* 8.0-rc1: Fri. January 21, 2022
+* 8.0 (final): Fri. January 28, 2022
 
 ## Associated GitHub Milestone
 * full list of associated tickets for 8.0: [milestone](https://github.com/MapServer/MapServer/milestone/54)
