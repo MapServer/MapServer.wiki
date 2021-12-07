@@ -18,7 +18,7 @@
 
 # Log
 
-* https://gatewaygeomatics.com/irc-mapserver/2021-08-26.html
+* https://gatewaygeomatics.com/dl/irc-mapserver/2021-08-26.html
 
 # Minutes
 
