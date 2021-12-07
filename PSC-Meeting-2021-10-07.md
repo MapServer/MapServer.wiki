@@ -18,4 +18,4 @@
 
 # Log
 
-* https://gatewaygeomatics.com/irc-mapserver/mapserver-irc-log-2021-10-07.txt
+* https://gatewaygeomatics.com/dl/irc-mapserver/mapserver-irc-log-2021-10-07.txt
