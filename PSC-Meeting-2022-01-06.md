@@ -15,4 +15,4 @@
 
 # Log
 
-* 
+* https://gatewaygeomatics.com/dl/irc-mapserver/mapserver-irc-log-2022-01-06.txt
