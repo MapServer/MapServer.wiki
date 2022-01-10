@@ -38,7 +38,7 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 * [GRID Object Use](/mapserver/mapserver/wiki/MapServerGrid)
 * [Rendering OpenStreetMap data on Ubuntu with MapServer](/mapserver/mapserver/wiki/RenderingOsmDataUbuntu)  (deprecated)
 * [Rendering OpenStreetMap data on Ubuntu 12.04 with MapServer](/mapserver/mapserver/wiki/Rendering-OSM-data-on-Ubuntu-12.04)
-* [Rendering OpenStreetMap data on Windows with MapServer](/mapserver/mapserver/wiki/RenderingOsmDataWindows)
+* [Rendering OpenStreetMap data on Windows with MapServer](/MapServer/MapServer/wiki/RenderingOsmDataWindows)
 * [Rendering OpenStreetMap data with MapServer](/mapserver/mapserver/wiki/RenderingOsmData) (deprecated)
 * [Setting up Windows for Projections Support](/mapserver/mapserver/wiki/WindowsProjHowto)
 * [Producing Rotated Maps](/mapserver/mapserver/wiki/MapRotation)
