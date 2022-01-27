@@ -18,6 +18,7 @@
 * add new MapServer Config file requirement ([RFC 135](https://mapserver.org/development/rfc/ms-rfc-135.html)) ([#6303](https://github.com/MapServer/MapServer/pull/6303)) (Steve) :grey_question:
 * add new GEOMTRANSFORM "centerline" labeling method for polygons (labels that follow the shape of the feature, along the center of the feature) ([#6417](https://github.com/MapServer/MapServer/pull/6417)) (Steve) :grey_question:
 * improved numerical validation of mapfile entries ([#6458](https://github.com/MapServer/MapServer/pull/6458)) (Steve) :heavy_check_mark:
+* remove ability to modify mapfile parameters through url ([#6426](https://github.com/MapServer/MapServer/pull/6426)) (Steve) :grey_question:
 
 ## Other notable enhancements include:
 * Use GDAL large file API (UTF-8), handle umlauts in filenames and paths for example ([#6037](https://github.com/mapserver/mapserver/issues/6037)) (Even) :heavy_check_mark:
