@@ -30,7 +30,7 @@
 
 ## Deprecated Features
 * Remove various Mapfile keywords which have been deprecated for several versions. ([RFC133](https://mapserver.org/development/rfc/ms-rfc-133.html)) (Seth) :heavy_check_mark:
-* Native PHP MapScript will be removed from the 8.0 release.
+* Native PHP MapScript will be removed from the 8.0 release. ([#6430](https://github.com/MapServer/MapServer/pull/6430)) (Jeff) :grey_question:
                                                               
 ## Planned Dates
 * Feature freeze: Fri. January 7, 2022
