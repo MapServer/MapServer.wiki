@@ -50,7 +50,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 * [MS4W](https://ms4w.com/)
   * follow the instructions in Step 4 below.
 * [osm2pgsql](https://osm2pgsql.org/)
-  * note that osm2pgsql is included in MS4W version 4.0 👍 and will be now included in all MS4W releases (simply execute 'setenv.bat' first)
+  * note that osm2pgsql is included in MS4W as of version 4.0 👍 and will be included in all MS4W releases (simply execute 'setenv.bat' first)
   * for MS4W < 4 
     * download the [Windows binaries](https://osm2pgsql.org/download/windows/) (3MB) (or see repository for other links https://github.com/openstreetmap/osm2pgsql)
     * extract inside your "Program Files" directory
