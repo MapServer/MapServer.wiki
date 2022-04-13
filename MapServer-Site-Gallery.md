@@ -137,6 +137,13 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ---- 
 
+ * site: [Lincoln County, Oregon Interactive Maps](https://maps.co.lincoln.or.us)
+ * description: Website for accessing Lincoln County, GIS data in an interactive map interface. 
+ * specs: MapServer, GeoMoose 3, PostGIS
+ * contact: chughes@co.lincoln.or.us
+
+----
+
  * site: [Maptell](http://www.maptell.com/maps.html)     
  * description: Maptell is an interactive mapping platform for providing Indian maps. The site is one of India's first mapping portals providing online maps and geocoding service. The geocoding service is implemented using a custom PostGIS function.
  * specs: MapServer (6.4.x), Modified KaMap, OpenLayers, PostGIS
