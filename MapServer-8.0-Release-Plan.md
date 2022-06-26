@@ -26,7 +26,7 @@
 ## Other notable enhancements include:
 * Use GDAL large file API (UTF-8), handle umlauts in filenames and paths for example ([#6037](https://github.com/mapserver/mapserver/issues/6037)) (Even) :heavy_check_mark:
 * handle "experimental" pixman support, which when enabled kills opacity ([#5343](https://github.com/mapserver/mapserver/issues/5343)) (need lead)
-  * either enhance pixman support, or, remove it as an option (as too many people hit this problem)
+  * either enhance pixman support, or, remove it as an option (as too many people hit this problem) :x:
 
 ## Security Fixes
 * Prevent use of malicious shapefiles ([#6419](https://github.com/MapServer/MapServer/pull/6419)) (@MaxKellermann ) :heavy_check_mark:
