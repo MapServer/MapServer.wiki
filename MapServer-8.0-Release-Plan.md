@@ -13,10 +13,10 @@
 * add option for point queries to find the closest feature in a layer. Currently finds first feature but may not be the closest when using tolerance values for points and lines. (Steve: **needs more research but I don't think this is actually an issue, defer**)
 * add option to output error messages through text templates. For example, if you're returning JSON you'd like errors (principally "no features found") to also be returned in JSON. (Steve: **defer**)
 * resolve MVT issues identified with complex features with holes ([#5877](https://github.com/mapserver/mapserver/issues/5877)) (Steve: defer)
-* PHP 8.x supported through SWIG MapScript ([#6201](https://github.com/mapserver/mapserver/issues/6201)) (Jeff)
+* PHP 8.x supported through SWIG MapScript ([#6201](https://github.com/mapserver/mapserver/issues/6201)) (Jeff) :heavy_check_mark:
 * enable users to set geometry precision for data served through WFS, with new metadata `wfs_geometry_precision` ([#6208](https://github.com/MapServer/MapServer/issues/6208)) (Orbit-GT team) :heavy_check_mark:
-* add new MapServer Config file requirement ([RFC 135](https://mapserver.org/development/rfc/ms-rfc-135.html)) ([#6303](https://github.com/MapServer/MapServer/pull/6303)) (Steve) :grey_question:
-* add new GEOMTRANSFORM "centerline" labeling method for polygons (labels that follow the shape of the feature, along the center of the feature) ([#6417](https://github.com/MapServer/MapServer/pull/6417)) (Steve) :grey_question:
+* add new MapServer Config file requirement ([RFC 135](https://mapserver.org/development/rfc/ms-rfc-135.html)) ([#6303](https://github.com/MapServer/MapServer/pull/6303)) (Steve) :heavy_check_mark:
+* add new GEOMTRANSFORM "centerline" labeling method for polygons (labels that follow the shape of the feature, along the center of the feature) ([#6417](https://github.com/MapServer/MapServer/pull/6417)) (Steve) :heavy_check_mark:
 * improved numerical validation of mapfile entries ([#6458](https://github.com/MapServer/MapServer/pull/6458)) (Steve) :heavy_check_mark:
 * remove ability to modify mapfile parameters through url ([#6426](https://github.com/MapServer/MapServer/pull/6426)) (Steve) :grey_question:
 * handle PROJ>=6 invalid coordinates errors filling up the MapServer log ([#6485](https://github.com/MapServer/MapServer/pull/6485)) (Jeff) :heavy_check_mark:
