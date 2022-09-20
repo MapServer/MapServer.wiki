@@ -1,5 +1,5 @@
 # Meeting time
-* 2022-09-22 @ [14:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=22&hour=14&min=0&sec=0&msg=MapServer+PSC+Meeting)
+* 2022-09-29 @ [14:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2022&month=09&day=29&hour=14&min=0&sec=0&msg=MapServer+PSC+Meeting)
 * 1 hour in length
 
 # Meeting Location
