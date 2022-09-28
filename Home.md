@@ -62,4 +62,4 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 * [PHPMapScript](http://trac.osgeo.org/mapserver/wiki/PHPMapScript) notes on old Trac wiki (and examples)
 * [Reproject PostGIS layer](/mapserver/mapserver/wiki/Reproject-PostGIS-Layer) (and working mapfile example)
 * [MapServer cutting off symbol close to tile edges](/mapserver/mapserver/wiki/Mapserver-cutting-off-symbol-close-to-tile-edges)
-* [Compiling SWIG from source]/mapserver/mapserver/wiki/Compiling-SWIG-from-source)
+* [Compiling SWIG from source](/MapServer/MapServer/wiki/Compiling-SWIG-from-source)
