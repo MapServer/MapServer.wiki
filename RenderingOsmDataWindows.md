@@ -539,16 +539,18 @@ We should make some minor adjustments to the generated mapfile.  Open /basemaps/
 
 ## <a name="map-test"></a>Step 10. Test the OSM Mapfile
 
-## Testing with shp2img
+## Testing with map2img
 
-shp2img is a simple commandline tool, that requires a mapfile and can output a map image, or display an error.  After reviewing its [documentation page](https://mapserver.org/utilities/shp2img.html), try the following:
+_Note:_ As of the MapServer 8.0 release the utility 'shp2img' was renamed to 'map2img'
+
+map2img is a simple commandline tool, that requires a mapfile and can output a map image, or display an error.  After reviewing its [documentation page](https://mapserver.org/utilities/map2img.html), try the following:
 * in a command prompt window, cd to C:/ms4w and execute the following command:
 ```
           setenv.bat
 ```
-* then cd to the C:/ms4w/apps/osm/basemaps directory, and try a shp2img command:
+* then cd to the C:/ms4w/apps/osm/basemaps directory, and try a map2img command:
 ```
-          shp2img -m osm-google.map -o output.png -map_debug 3
+          map2img -m osm-google.map -o output.png -map_debug 3
 ```
 
   which should generate a map imagefile named 'output.png', and display layer draw speeds, such as:
