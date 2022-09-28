@@ -535,7 +535,7 @@ We should make some minor adjustments to the generated mapfile.  Open /basemaps/
 ```
   * This mapfile uses "List expressions", new with MapServer 6.4. For older MapServer versions you need to modify the mapfile by replacing the expressions as explained [here](https://mapserver.org/mapfile/expressions.html#list-expressions)
 
-  * If you are using a MapServer version below 6.2, you need to modify the TYPE of "placesX" layers. The TYPE of theses layers should be ANNOTATION instead of POINT. [See this issue](https://github.com/mapserver/basemaps/issues/9)
+  * If you are using a MapServer version below 6.2, you need to modify the TYPE of "placesX" layers. The TYPE of these layers should be ANNOTATION instead of POINT. [See this issue](https://github.com/mapserver/basemaps/issues/9)
 
 ## <a name="map-test"></a>Step 10. Test the OSM Mapfile
 
