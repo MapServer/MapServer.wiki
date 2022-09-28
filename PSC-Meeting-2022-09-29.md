@@ -9,7 +9,7 @@
 # Meeting Agenda
 
 * OSS-Fuzz proposed changes
-* 8.0.1 release plan discussions
+* 8.0.1 / 7.6.5 release plan discussions
 * *your items here*
 * next meeting date
 
