@@ -21,7 +21,7 @@ swig -version
 # macOS
 
 
-## install Developer Tools
+### install Developer Tools
 ````
 # open Terminal, execute:
 xcode-select --install
@@ -35,7 +35,7 @@ brew install autoconf automake libtool
 autoconf --version
 gcc --version
 ````
-## upgrade to recent SWIG
+### upgrade to recent SWIG
 ````
 git clone https://github.com/swig/swig.git swig-git-master
 cd swig-git-master
@@ -48,7 +48,7 @@ sudo make install
 cd ..
 ````
 
-## check SWIG version
+### check SWIG version
 ````
 swig -version
 ````
