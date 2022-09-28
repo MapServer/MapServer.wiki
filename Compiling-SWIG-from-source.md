@@ -26,7 +26,7 @@ swig -version
 # open Terminal, execute:
 xcode-select --install
 
-# then install [Homebrew](https://brew.sh/) and then:
+# then install Homebrew (https://brew.sh/) and then:
 brew install autoconf automake libtool
 ````
 
