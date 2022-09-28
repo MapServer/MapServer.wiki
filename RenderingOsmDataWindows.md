@@ -541,7 +541,7 @@ We should make some minor adjustments to the generated mapfile.  Open /basemaps/
 
 ## Testing with map2img
 
-_Note:_ As of the MapServer 8.0 release the utility 'shp2img' was renamed to 'map2img'
+_Note: As of the MapServer 8.0 release the utility 'shp2img' was renamed to 'map2img'_
 
 map2img is a simple commandline tool, that requires a mapfile and can output a map image, or display an error.  After reviewing its [documentation page](https://mapserver.org/utilities/map2img.html), try the following:
 * in a command prompt window, cd to C:/ms4w and execute the following command:
