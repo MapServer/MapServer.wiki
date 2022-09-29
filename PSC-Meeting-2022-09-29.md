@@ -17,4 +17,4 @@
 
 # Log
 
-* 
+* https://gatewaygeomatics.com/dl/irc-mapserver/mapserver-meeting-log-2022-09-29.txt
