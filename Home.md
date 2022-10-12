@@ -7,11 +7,11 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 >
 
 ## Community
-* [Conferences](/mapserver/mapserver/wiki/MapServer-Conferences)
-* [Users Groups](/mapserver/mapserver/wiki/MUGs)
-* [Service Providers](/mapserver/mapserver/wiki/MapServer-Service-Providers)
-* [Site Gallery](/mapserver/mapserver/wiki/MapServer-Site-Gallery)
-* [Google Code-In](/mapserver/mapserver/wiki/MapServer-Google-Code-In)
+* [Conferences](/MapServer/MapServer/wiki/MapServer-Conferences)
+* [Users Groups](/MapServer/MapServer/wiki/MUGs)
+* [Service Providers](/MapServer/MapServer/wiki/MapServer-Service-Providers)
+* [Site Gallery](/MapServer/MapServer/wiki/MapServer-Site-Gallery)
+* [Google Code-In](/MapServer/MapServer/wiki/MapServer-Google-Code-In)
 
 ## Developer Notes
 * [Release Plans](wiki/Release-Plans)
@@ -39,8 +39,8 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 * [Rendering OpenStreetMap data on Ubuntu with MapServer](/mapserver/mapserver/wiki/RenderingOsmDataUbuntu)  (deprecated)
 * [Rendering OpenStreetMap data on Ubuntu 12.04 with MapServer](/mapserver/mapserver/wiki/Rendering-OSM-data-on-Ubuntu-12.04)
 * [Rendering OpenStreetMap data on Windows with MapServer](/MapServer/MapServer/wiki/RenderingOsmDataWindows)
-* [Rendering OpenStreetMap data with MapServer](/mapserver/mapserver/wiki/RenderingOsmData) (deprecated)
-* [Setting up Windows for Projections Support](/mapserver/mapserver/wiki/WindowsProjHowto)
+* [Rendering OpenStreetMap data with MapServer](/MapServer/MapServer/wiki/RenderingOsmData) (deprecated)
+* [Setting up Windows for Projections Support](/MapServer/MapServer/wiki/WindowsProjHowto)
 * [Producing Rotated Maps](/mapserver/mapserver/wiki/MapRotation)
 * [shptree Utility](/mapserver/mapserver/wiki/ShpTree)
 * [Raster Query](/mapserver/mapserver/wiki/RasterQuery)
