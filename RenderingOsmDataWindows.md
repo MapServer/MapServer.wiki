@@ -255,7 +255,8 @@ _Note:_ During the creation of this document the file used was the .osm.bz2 file
 ```
          C:\ms4w\setenv.bat
 ```
-  * Execute the following in that same command window, but substitute the bz2 filename with either your .osm file or your own .bz2 file ( use the password: postgres ):
+  * Execute the following in that same command window, but substitute the bz2 filename with either your .osm file or your own .bz2 file ( use the password: postgres ): Note:(cd to where the osm file is located)
+
 ```
          osm2pgsql -U postgres -W -m -d osm -p osm -E 3857 -S "C:\Program Files\osm2pgsql\default.style" rhode_island.osm.bz2
 ```
