@@ -1,5 +1,5 @@
 # Meeting time
-* 2023-01-26 @ [14:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=26&hour=14&min=0&sec=0&msg=MapServer+PSC+Meeting)
+* 2023-01-26 @ [15:00 UTC](https://www.timeanddate.com/worldclock/fixedtime.html?year=2023&month=01&day=26&hour=15&min=0&sec=0&msg=MapServer+PSC+Meeting)
 * 1 hour in length
 
 # Meeting Location
