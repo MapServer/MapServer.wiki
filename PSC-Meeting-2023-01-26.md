@@ -9,7 +9,30 @@
 # Meeting Agenda
 
 * 8.0.1 / 7.6.5 release plan discussions
+  * Backport https://github.com/MapServer/MapServer/pull/6652 or not?
+  * https://github.com/MapServer/MapServer/pull/6786 - only add to a 8.2 release (with betas)?
+* MapScaping podcast - see note [1] below
+* OSGeoLive demo
+* OGC compliance - see note [2] below. Is there interest in updating compliancy for MapServer 8.0?
 * *your items here*
 * next meeting date
+
+[1]
+> The Marketing Committee supported podcasts about OSGeo projects in the
+last years in collaboration with the MapScaping Podcast. Several
+episodes about OSGeo Projects were produced already
+https://www.osgeo.org/resources/the-mapscaping-podcast/ [1] . We have
+allocated a budget in 2022 for 4 projects to be represented. We are
+looking for volunteers to do a podcast episode on additional OSGeo
+projects. Projects wishing to take part please contact the marketing
+committee mailing list http://lists.osgeo.org/mailman/listinfo/marketing
+
+[2]
+See https://lists.osgeo.org/pipermail/board/2023-January/013202.html
+> MapServer 6.2
+> Specification(s)     Original Certification
+> OpenGIS Web Map Service (WMS) Implementation Specification 1.3.0
+> (OGC Reference Implementation)     2016-01-12
+
 
 # Log
