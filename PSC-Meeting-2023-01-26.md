@@ -14,6 +14,7 @@
 * MapScaping podcast - see note [1] below
 * OSGeoLive demo
 * OGC compliance - see note [2] below. Is there interest in updating compliancy for MapServer 8.0?
+* MapCache lead handover
 * *your items here*
 * next meeting date
 
