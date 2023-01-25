@@ -11,6 +11,7 @@
 * 8.0.1 / 7.6.5 release plan discussions
   * Backport https://github.com/MapServer/MapServer/pull/6652 or not?
   * https://github.com/MapServer/MapServer/pull/6786 - only add to a 8.2 release (with betas)?
+  * 8.0.1 milestone: https://github.com/MapServer/MapServer/milestone/56
 * MapScaping podcast - see note [1] below
 * OSGeoLive demo
 * OGC compliance - see note [2] below. Is there interest in updating compliancy for MapServer 8.0?
