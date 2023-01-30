@@ -41,3 +41,4 @@ See https://lists.osgeo.org/pipermail/board/2023-January/013202.html
 
 
 # Log
+https://gatewaygeomatics.com/dl/irc-mapserver/mapserver-meeting-log-2023-01-26.txt
