@@ -17,7 +17,7 @@
 * OGC compliance - see note [2] below. Is there interest in updating compliancy for MapServer 8.0?
 * MapCache lead handover
   * MapCache 1.14.0 release plan
-  * changes since 1.12.0: https://github.com/MapServer/mapcache/compare/rel-1-12-0...main
+  * changes since 1.12.1: https://github.com/MapServer/mapcache/compare/rel-1-12-1...main
 * MS4W release
 * *your items here*
 * next meeting date
