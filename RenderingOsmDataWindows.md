@@ -172,7 +172,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 
 ## <a name="ms4w"></a>Step 4. Install MapServer for Windows (MS4W)
 
-* download the latest [MS4W zip archive](https://ms4w.com/download.html#download) developed by Gateway Geomatics (such as 'ms4w_4.0.5.zip')
+* download the latest [MS4W zip archive](https://ms4w.com/download.html#download) developed by GatewayGeo (such as 'ms4w_4.0.5.zip')
 * extract the contents to the root of a drive (so you have something like C:/ms4w)
 * open a command prompt window and cd to the ms4w directory
 * execute the following command:
