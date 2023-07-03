@@ -14,7 +14,7 @@ The MapServer PSC uses the `mapserver-dev` mailing list for all discussions and 
 
 ### Next Meeting
 
-* [PSC Meeting 2023-01-26](PSC-Meeting-2023-07-27)
+* [PSC Meeting 2023-07-27](PSC-Meeting-2023-07-27)
 
 ### Minutes
 
