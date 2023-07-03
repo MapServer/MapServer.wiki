@@ -5,11 +5,11 @@
 # Meeting Location
 
 * IRC channel: #mapserver on irc.libera.chat ([connect in browser](https://web.libera.chat/#mapserver) or see other [connection methods](https://libera.chat/guides/clients))
-  * (release plan)[MapServer-8.2-Release-Plan]
 
 # Meeting Agenda
 
 * 8.2.0 release plan discussions
+  * (release plan)[MapServer-8.2-Release-Plan]
 
 # Log
 
