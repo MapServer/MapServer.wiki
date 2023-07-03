@@ -9,7 +9,7 @@
 # Meeting Agenda
 
 * 8.2.0 release plan discussions
-  * (release plan)[https://github.com/MapServer/MapServer/wiki/MapServer-8.2-Release-Plan]
+  * [release plan](MapServer-8.2-Release-Plan)
 
 # Log
 
