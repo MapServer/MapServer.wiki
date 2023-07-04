@@ -7,3 +7,4 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 * handle EMPTY query response ([#6907](https://github.com/MapServer/MapServer/issues/6907))
 * remove support for GDAL < 3 ([#6901](https://github.com/MapServer/MapServer/pull/6901)) :heavy_check_mark:
 * remove support for PROJ < 6 ([#6900](https://github.com/MapServer/MapServer/pull/6900)) :heavy_check_mark:
+* OGC API Features: implement Part 2 - CRS ([#6893](https://github.com/MapServer/MapServer/pull/6893)) :heavy_check_mark:
