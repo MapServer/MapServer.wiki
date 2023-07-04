@@ -5,4 +5,4 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 * MapML support ([RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html))
 * handle templates + Includes ([#6113](https://github.com/MapServer/MapServer/issues/6113))
 * handle EMPTY query response ([#6907](https://github.com/MapServer/MapServer/issues/6907))
-* remove support for GDAL < 3 ([#6901](https://github.com/MapServer/MapServer/pull/6901))
+* remove support for GDAL < 3 ([#6901](https://github.com/MapServer/MapServer/pull/6901)) :heavy_check_mark:
