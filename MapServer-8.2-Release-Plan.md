@@ -8,4 +8,5 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 * remove support for GDAL < 3 ([#6901](https://github.com/MapServer/MapServer/pull/6901)) :heavy_check_mark:
 * remove support for PROJ < 6 ([#6900](https://github.com/MapServer/MapServer/pull/6900)) :heavy_check_mark:
 * OGC API Features: implement Part 2 - CRS ([#6893](https://github.com/MapServer/MapServer/pull/6893)) :heavy_check_mark:
-* Allow custom projections to be requested via WMS ([#6795](https://github.com/MapServer/MapServer/pull/6795)) :heavy_check_mark:
+* allow custom projections to be requested via WMS ([#6795](https://github.com/MapServer/MapServer/pull/6795)) :heavy_check_mark:
+* allow Mapfiles to be accessed via URL Keys ([#6862](https://github.com/MapServer/MapServer/pull/6862)) :heavy_check_mark:
