@@ -13,4 +13,4 @@
 
 # Log
 
-* 
+* https://gatewaygeomatics.com/dl/irc-mapserver/mapserver-irc-log-2023-07-27.txt
