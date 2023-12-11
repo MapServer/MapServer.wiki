@@ -2,7 +2,6 @@
 _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 * restructure repository, to move all source code into /src folder ([#6837](https://github.com/MapServer/MapServer/issues/6837)) :heavy_check_mark:
 * remove sym2img.c from codebase ([#6593](https://github.com/MapServer/MapServer/issues/6593)) :heavy_check_mark:
-* MapML support ([RFC 123](https://mapserver.org/development/rfc/ms-rfc-123.html))
 * handle templates + Includes ([#6113](https://github.com/MapServer/MapServer/issues/6113))
 * handle EMPTY query response ([#6907](https://github.com/MapServer/MapServer/issues/6907))
 * remove support for GDAL < 3 ([#6901](https://github.com/MapServer/MapServer/pull/6901)) :heavy_check_mark:
