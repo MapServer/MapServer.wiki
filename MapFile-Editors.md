@@ -2,7 +2,7 @@ The following tools allow you to create and manage MapServer .map files (please 
 
 - Crowmap: https://github.com/Maptell/crowmap
 
-- GeoCat Bridge: https://github.com/GeoCat/qgis-bridge-plugin
+- GeoCat Bridge StyleViewer: https://github.com/GeoCat/qgis-bridge-plugin
 
 - gvSIG Export: http://www.gvsig.com/es/web/guest/productos/gvsig-desktop/descargas
 
