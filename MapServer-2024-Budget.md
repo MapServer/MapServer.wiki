@@ -8,7 +8,8 @@ The MapServer PSC requests a 2024 budget of up to $4,500 from OSGeo to fund oper
 | Emergency operations support (e.g. vulnerability management) | Low        | $1,000 |
 | **Total** | | **$4,500** |
 
-See [Budget Discussions Thread](https://lists.osgeo.org/pipermail/mapserver-dev/2023-November/017034.html)
+Sponsorship opportunities to support the OSGeo Budget are listed at [MapServer 2024 Sponsorship Opportunities](https://github.com/MapServer/MapServer/wiki/MapServer-2024-Sponsorship-Opportunities). 
 
-Voting results: +1 from ... <br>
-[Budget Motion Thread](xxxx)
+Voting results: +1 from SethG, TomK, JeromeB, JukkaR, EvenR, SteveL, and DanielM
+
+See [Budget Discussions Thread](https://lists.osgeo.org/pipermail/mapserver-dev/2023-November/017034.html)
