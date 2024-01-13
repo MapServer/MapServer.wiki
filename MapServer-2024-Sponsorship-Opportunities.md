@@ -1,5 +1,3 @@
-# MapServer 2024 Sponsorship Opportunities
-
 MapServer is one of the founding [OSGeo Projects](https://www.osgeo.org/projects/mapserver/), and is overseen by the MapServer [project steering commitee](https://mapserver.org/psc.html). We are looking for your help in 2024, through financial support, to help fund the items listed on this page. 
 
 You can sponsor us through [GitHub Sponsors](https://github.com/sponsors/OSGeo) or through the [OSGeo foundation](https://www.osgeo.org/), from which we can request an annual budget.
