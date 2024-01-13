@@ -1,5 +1,3 @@
-## Sponsorship
-
 [![](https://github.com/MapServer/MapServer/assets/490840/602002f2-6292-4c1c-bb6b-229eb484042f)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=KRJ2X44N3HA6U&source=url)
 
 The MapServer [Project Steering Committee](https://mapserver.org/psc.html) manages an annual [budget](Budget) used to fund maintenance activities, code sprints, and research and development that is beyond the reach of an individual contributor.  The project will also announce specific activities throughout the year, being sure to thank sponsors when describing functionality in release notes and presentations.
