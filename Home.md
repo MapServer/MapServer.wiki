@@ -13,10 +13,15 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 * [Site Gallery](/MapServer/MapServer/wiki/MapServer-Site-Gallery)
 * [Google Code-In](/MapServer/MapServer/wiki/MapServer-Google-Code-In)
 
+## Project Steering Committee
+* [PSC Meetings](/MapServer/MapServer/wiki/PSC-Meetings)
+* [OSGeo Budgets](/MapServer/MapServer/wiki/Budget)
+* [Sponsorship](/MapServer/MapServer/wiki/Sponsorship)
+* [2024 Sponsorship Opportunities](/MapServer/MapServer/wiki/MapServer-2024-Sponsorship-Opportunities)
+
 ## Developer Notes
 * [Release Plans](wiki/Release-Plans)
 * [Release Instructions](wiki/MapServerReleasePackagingHowTo)
-* [PSC Meetings](wiki/PSC-Meetings)
 * [Test Suite](wiki/Test-Suite)
 * [Coding Style](wiki/CodingStyle)
 * [Coding Guidelines - Memory Management](wiki/CodingGuidelines)
