@@ -12,7 +12,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 * allow expressions in LABEL PRIORITY ([#6884](https://github.com/MapServer/MapServer/pull/6884)) :heavy_check_mark:
 
 ### Release Schedule
-* Feature freeze:  Fri. January 5, 2024
-* 8.2-beta: Fri. January 12, 2024
-* 8.2-rc1: Fri. January 19, 2024
-* 8.2 (final): Fri. January 26, 2024
+* Feature freeze:  Fri. March 8, 2024
+* 8.2-beta: Fri. March 15, 2024
+* 8.2-rc1: Fri. March 22, 2024
+* 8.2 (final): Fri. March 29, 2024
