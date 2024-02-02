@@ -11,6 +11,6 @@
 
 * 8.2.0 release plan discussions
   * [release plan](MapServer-8.2-Release-Plan)
-  * review recent workflow changes
+* review recent workflow changes
 
 # Log
