@@ -4,7 +4,8 @@
 
 # Meeting Location
 
-* IRC channel: `#mapserver` on irc.libera.chat ([connect in browser](https://web.libera.chat/#mapserver) or see other [connection methods](https://libera.chat/guides/clients))
+* IRC channel: `#mapserver` on irc.libera.chat
+  * connect [in browser](https://web.libera.chat/#mapserver) or see other [connection methods](https://libera.chat/guides/clients)
 
 # Meeting Agenda
 
