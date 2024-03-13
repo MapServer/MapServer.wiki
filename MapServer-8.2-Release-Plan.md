@@ -10,6 +10,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 * allow custom projections to be requested via WMS ([#6795](https://github.com/MapServer/MapServer/pull/6795)) :heavy_check_mark:
 * allow mapfiles to be accessed via URL Keys ([#6862](https://github.com/MapServer/MapServer/pull/6862)) :heavy_check_mark:
 * allow expressions in LABEL PRIORITY ([#6884](https://github.com/MapServer/MapServer/pull/6884)) :heavy_check_mark:
+* RFC 138 Implementation - Reference SLD files in Mapfiles ([#7034](https://github.com/MapServer/MapServer/pull/7034)) :heavy_check_mark:
 
 ### Release Schedule
 * Feature freeze:  Fri. March 8, 2024
