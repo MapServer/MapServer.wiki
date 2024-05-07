@@ -92,7 +92,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
  * contact: David Hoese [@djhoese](https://github.com/djhoese) and the [GeoSphere team at SSEC](https://www.ssec.wisc.edu/contact-form/?contact-name=GeoSphere_Questions).
 
 ----    
- * site: [Greenwood MapServer](https://greenwoodmap.com/tetonwy/mapserver/map)
+ * site: [Greenwood MapServer](https://greenwoodmap.com/sublette/mapserver/map)
  * description: Example of local government multi-departmental integration  
  * specs: MapServer, OpenLayers, PostGIS
  * contact: [Greenwood Mapping, Inc. ](https://greenwoodmap.com)
