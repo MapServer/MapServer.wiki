@@ -7,11 +7,11 @@ VSI file handlers
 =================
 Before configuring Mapserver to render imagery stored in an S3 bucket, ensure that `gdalinfo` can access the files on the command line.
 
-- [/vsicurl/](http://gdal.org/cpl__vsi_8h.html#a4f791960f2d86713d16e99e9c0c36258) can read from a static website, for example one hosted on S3.  For example, [this Landsat scene](http://landsat-pds.s3.amazonaws.com/L8/001/003/LC80010032014272LGN00/index.html) can be accessed via its /vsicurl/ driver.
+- [/vsicurl/](https://gdal.org/user/virtual_file_systems.html#vsicurl) can read from a static website, for example one hosted on S3.  For example, [this Landsat scene](http://landsat-pds.s3.amazonaws.com/L8/001/003/LC80010032014272LGN00/index.html) can be accessed via its /vsicurl/ driver.
 
         gdalinfo /vsicurl/http://landsat-pds.s3.amazonaws.com/L8/001/003/LC80010032014272LGN00/LC80010032014272LGN00_B1.TIF
 
-- [/vsis3/](http://www.gdal.org/cpl__vsi_8h.html#a5b4754999acd06444bfda172ff2aaa16) can be used to read from buckets which require AWS credentials.  This driver uses credentials stored in the environment variables `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` and optionally `AWS_SESSION_TOKEN`.  Here is an example trying to read from the private file at `s3://pschmitt-test/121210221200.tif`:
+- [/vsis3/](https://gdal.org/user/virtual_file_systems.html#vsis3) can be used to read from buckets which require AWS credentials.  This driver uses credentials stored in the environment variables `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` and optionally `AWS_SESSION_TOKEN`.  Here is an example trying to read from the private file at `s3://pschmitt-test/121210221200.tif`:
 
         env AWS_ACCESS_KEY_ID=foo AWS_SECRET_ACCESS_KEY=baz AWS_SESSION_TOKEN=bam gdalinfo /vsis3/pschmitt-test/121210221200.tif
 
