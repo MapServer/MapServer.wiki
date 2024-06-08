@@ -14,6 +14,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 
 ### Release Schedule
 * Feature freeze:  Fri. March 8, 2024
-* 8.2-beta: Thurs. June 6, 2024
+* 8.2-beta1: Thurs. June 6, 2024
+* 8.2-beta2: Sat. June 8, 2024
 * 8.2-rc1: Fri. June 14, 2024
 * 8.2 (final): Fri. June 21, 2024
