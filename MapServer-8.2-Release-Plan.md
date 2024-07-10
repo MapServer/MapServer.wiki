@@ -1,4 +1,7 @@
 ## Issues to tackle for 8.2:
+
+> :warning: MapServer 8.2.0 was released on 2024-07-08
+
 _(see [milestone](https://github.com/MapServer/MapServer/milestone/60))_
 * restructure repository, to move all source code into /src folder ([#6837](https://github.com/MapServer/MapServer/issues/6837)) :heavy_check_mark:
 * remove sym2img.c from codebase ([#6593](https://github.com/MapServer/MapServer/issues/6593)) :heavy_check_mark:
