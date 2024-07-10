@@ -5,3 +5,5 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/62))_
 
 ### Release Schedule
 (likely 4 months after 8.2.0-final release)
+
+> :warning: MapServer 8.2.0 was released on 2024-07-08
