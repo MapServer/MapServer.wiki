@@ -1,4 +1,7 @@
 ## New feature ideas for 8.0:
+
+> :warning: MapServer 8.0.0 was released on 2022-09-12
+
 * refresh the website (Jeff)
   * possibly new Sphinx theme
   *  change from .txt to .rst as browsers now display rst
