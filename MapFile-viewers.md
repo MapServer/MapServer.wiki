@@ -1,7 +1,7 @@
 🔔 Please also check the [Mapfile editors](/mapserver/mapserver/wiki/MapFile-editors) page
 
 ## Built-in viewer
-Since MapServer 6.0 you can use the [built-in OpenLayers viewer](http://mapserver.org/cgi/openlayers.html).
+Since MapServer 6.0 you can use the [built-in OpenLayers viewer](https://mapserver.org/cgi/openlayers.html).
 
 ## Mapfile developer script
 Minimalistic HTML viewer for UMN MapServer mapfiles in simple
