@@ -4,6 +4,8 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/62))_
 * CMake: set BUILD_TESTING to OFF by default
 
 ### Release Schedule
-(likely 4 months after 8.2.0-final release)
-
-> :warning: MapServer 8.2.0 was released on 2024-07-08
+* Feature freeze:  Fri. Nov 1, 2024
+* 8.4-beta1: Fri. Nov 8, 2024
+* 8.4-beta2: Fri Nov 15, 2024
+* 8.4-rc1: Fri. Nov 22, 2024
+* 8.4 (final): Fri. Nov 29, 2024
