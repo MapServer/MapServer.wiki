@@ -1,5 +1,6 @@
 ## Issues to tackle for 8.4:
 _(see [milestone](https://github.com/MapServer/MapServer/milestone/62))_
+* Raster labelling ([#7135](https://github.com/MapServer/MapServer/pull/7135))
 * PCRE2 support ([#7073](https://github.com/MapServer/MapServer/pull/7073))
 * CMake: set BUILD_TESTING to OFF by default
 
