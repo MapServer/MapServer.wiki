@@ -6,6 +6,7 @@
 
 * IRC channel: `#mapserver` on irc.libera.chat
   * connect [in browser](https://web.libera.chat/#mapserver) or see other [connection methods](https://libera.chat/guides/clients)
+* bridged to Matrix (see [steps](https://mapserver.org/community/matrix-irc.html#id2) to connect)
 
 # Meeting Agenda
 
