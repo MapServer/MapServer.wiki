@@ -6,7 +6,7 @@
 
 * IRC channel: `#mapserver` on irc.libera.chat
   * connect [in browser](https://web.libera.chat/#mapserver) or see other [connection methods](https://libera.chat/guides/clients)
-* bridged to Matrix, so you can use apps on your phone such as Element (see [steps](https://mapserver.org/community/matrix-irc.html#id2) to connect)
+* bridged to Matrix, so you can use apps on your phone such as Element (see [steps](https://mapserver.org/community/matrix-irc.html#id2) to connect) and chat with those in the IRC room, seamlessly.
 
 # Meeting Agenda
 
