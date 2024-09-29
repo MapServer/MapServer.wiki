@@ -11,8 +11,8 @@
 
 * 8.4.0 release plan discussions
   * [release plan](MapServer-8.4-Release-Plan)
-* review recent workflow changes
-* Discuss [OSGeo Budget for 2025](MapServer-2025-Budget). The [OSGeo Board meeting notes](https://wiki.osgeo.org/wiki/Board_Meeting_2024-01-30) suggest the maximum budget available will be 2.5k USD for each project.
+* MapServer social media presence - see [mailing list discussion](https://lists.osgeo.org/pipermail/mapserver-dev/2024-September/017172.html). 
+* Discuss [OSGeo Budget for 2025](MapServer-2025-Budget). In 2024 OSGeo granted 2.5k USD for each project.
 * Discuss call for sponsors for MapServer. See new [sponsors wiki page](Sponsorship), [sponsors list](https://mapserver.org/community/contributors.html#sponsors-past-and-present) and [MapServer 2024 Sponsorship Opportunities](MapServer-2024-Sponsorship-Opportunities). Email mapserver-users mailing list to ask for support?
 
 # Log
