@@ -18,3 +18,4 @@
 * Discuss call for sponsors for MapServer. See new [sponsors wiki page](Sponsorship), [sponsors list](https://mapserver.org/community/contributors.html#sponsors-past-and-present) and [MapServer 2024 Sponsorship Opportunities](MapServer-2024-Sponsorship-Opportunities). Email mapserver-users mailing list to ask for support?
 
 # Log
+* https://view.matrix.org/alias/%23mapserver:osgeo.org
