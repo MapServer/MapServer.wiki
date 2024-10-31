@@ -12,8 +12,9 @@
 
 * 8.4.0 release plan discussions
   * [release plan](MapServer-8.4-Release-Plan)
+* Removing old documentation files - see https://github.com/MapServer/MapServer-documentation/pull/966
 * MapServer social media presence - see [mailing list discussion](https://lists.osgeo.org/pipermail/mapserver-dev/2024-September/017172.html). 
-* Discuss [OSGeo Budget for 2025](MapServer-2025-Budget). In 2024 OSGeo granted 2.5k USD for each project.
+* Discuss [OSGeo Budget for 2025](MapServer-2025-Budget). In 2024 OSGeo granted 2.5k USD for each project. See board mailing list request at https://lists.osgeo.org/pipermail/board/2024-October/013570.html
 * Discuss call for sponsors for MapServer. See new [sponsors wiki page](Sponsorship), [sponsors list](https://mapserver.org/community/contributors.html#sponsors-past-and-present) and [MapServer 2024 Sponsorship Opportunities](MapServer-2024-Sponsorship-Opportunities). Email mapserver-users mailing list to ask for support?
 
 # Log
