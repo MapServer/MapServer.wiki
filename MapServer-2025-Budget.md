@@ -6,7 +6,7 @@ The maximum OSGeo project budget for 2024 was set at $2,500 USD - see [here](htt
 | MapServer Workshop - materials preparation and costs towards presenting at FOSS4G Europe 2025 | High       | $1,250 |
 | **Total** | | **$2,500** |
 
-If the funds provided to OSGeo Projects are increased, or budget is obtained via sponsorship, the following activities are proposed:
+If the funds provided to OSGeo Projects are increased, or budget is obtained via sponsorship, the following additional activities are proposed:
 
 | Activity                                                                                                                                                      | Likelihood | Amount |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-------:|
