@@ -6,8 +6,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/62))_
 * CMake: install OGCAPI templates ([#7101](https://github.com/MapServer/MapServer/pull/7101))
 
 ### Release Schedule
-* Feature freeze:  Fri. Nov 1, 2024
-* 8.4-beta1: Fri. Nov 8, 2024
-* 8.4-beta2: Fri Nov 15, 2024
-* 8.4-rc1: Fri. Nov 22, 2024
-* 8.4 (final): Fri. Nov 29, 2024
+* Feature freeze:  Mon. Dec 9, 2024
+* 8.4-beta1: Mon. Dec 9, 2024
+* 8.4-rc1: Fri. Dec 13, 2024
+* 8.4 (final): Fri. Dec 20, 2024
