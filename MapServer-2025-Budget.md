@@ -1,4 +1,4 @@
-The maximum OSGeo project budget for 2024 was set at $2,500 USD - see [here](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024#OSGeo_Projects). Assuming this is once again the limit for 2025 the following two activities are proposed:
+The maximum OSGeo project budget for 2024 was set at $2,500 USD - see [here](https://wiki.osgeo.org/wiki/OSGeo_Budget_2024#OSGeo_Projects), in previous years the maximum budget was $5000. This budget assumes the latter, but may need to be revised or topped-up with funds from sponsorship. 
 
 | Activity                                                                                                                                                      | Likelihood | Amount |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-------:|
