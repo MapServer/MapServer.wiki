@@ -11,6 +11,5 @@ Please share your application by adding it below, using the same ([Markdown](htt
    managed by the Local Government Management Agency (LGMA). See [case study](https://compass.ie/case-studies/maproad-pms-lgma/) for
    further details.
  * specs: MapServer 8.2.2, ExtJS, MS SQL Server
- * contact: Pablo Cecconi [@pcecconi](https://github.com/pcecconi)
 
 ---- 
