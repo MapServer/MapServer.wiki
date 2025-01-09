@@ -17,9 +17,7 @@ Please share your application by adding it below, using the same ([Markdown](htt
  
  * link: [Public Lighting System](https://publiclighting.ie/)
  * organisation: Local Government Management Agency (LGMA), Ireland
- * description:  An advanced road pavement management solution for use by local authorities (County Councils) across Ireland and 
-   managed by the Local Government Management Agency (LGMA). See [case study](https://compass.ie/case-studies/maproad-pms-lgma/) for
-   further details.
+ * description:  A web GIS to record the location of Ireland’s 480,000 public lights, and to support the rollout of retrofitting light units with LED bulbs, to save over 50% of the €56m a year energy bill spent by local authorities.  
  * specs: MapServer 8.2.2, ExtJS, MS SQL Server
 
 ---- 
