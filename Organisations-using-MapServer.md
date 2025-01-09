@@ -6,6 +6,15 @@ Please share your application by adding it below, using the same ([Markdown](htt
 
 ---- 
  
+ * link: [Norwegian meteorological institute](https://met.no/en)
+ * organisation: MET NORWAY
+ * description: WMS backend for relevant meteorological data for the opengeoweb client.
+ * specs: MapServer 8.2.2, Postgis
+
+---- 
+
+---- 
+ 
  * link: [Pavement Management System](http://www.maproadpms.ie/pms.html)
  * organisation: Local Government Management Agency (LGMA), Ireland
  * description: An advanced road pavement management solution for use by local authorities (County Councils) across Ireland. See [case study](https://compass.ie/case-studies/maproad-pms-lgma/) for further details.
