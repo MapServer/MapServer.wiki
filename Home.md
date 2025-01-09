@@ -11,6 +11,7 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 * [Users Groups](/MapServer/MapServer/wiki/MUGs)
 * [Service Providers](/MapServer/MapServer/wiki/MapServer-Service-Providers)
 * [Site Gallery](/MapServer/MapServer/wiki/MapServer-Site-Gallery)
+* [Organisations using MapServer](/MapServer/MapServer/wiki/Organisations-using-MapServer)
 * [Google Code-In](/MapServer/MapServer/wiki/MapServer-Google-Code-In)
 
 ## Project Steering Committee
