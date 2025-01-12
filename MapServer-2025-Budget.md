@@ -10,4 +10,15 @@ The maximum OSGeo project budget for 2024 was set at $2,500 USD - see [here](htt
 | **Total** | | **$5,000** |
 
 
-Sponsorship opportunities to support the OSGeo Budget are listed at [MapServer 2024 Sponsorship Opportunities](https://github.com/MapServer/MapServer/wiki/MapServer-2024-Sponsorship-Opportunities). 
+Sponsorship opportunities to support the OSGeo Budget are listed at [MapServer Sponsorship Opportunities](https://github.com/MapServer/MapServer/wiki/MapServer-2024-Sponsorship-Opportunities). 
+
+## Funding and Sponsorship Efforts
+
+In addition to funding from OSGeo, the MapServer PSC actively tries to raise funds from other sources. 
+
+- In 2024 an application was made to https://nlnet.nl/bluehatsprize/2024/ (unfortunately without a successful response)
+- In January 2025, a proposal for a grant application was sent to NLnet Foundation (https://nlnet.nl). We should know if this has been successful or not in early February, 2025.
+- The [mapserver-users](https://lists.osgeo.org/pipermail/mapserver-users/) group was emailed with a request for sponsorship and a link to the [MapServer Sponsorship Opportunities](https://github.com/MapServer/MapServer/wiki/MapServer-2024-Sponsorship-Opportunities) page. 
+
+
+
