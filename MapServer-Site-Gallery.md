@@ -144,7 +144,7 @@ The MapServer Gallery is a community-driven page :+1: where you can list your Ma
 
 ----
 
- * site: [map.geo.admin.ch](http://map.geo.admin.ch/)
+ * site: [map.geo.admin.ch](https://map.geo.admin.ch/)
  * description: geo.admin.ch is the geographical information platform of the Swiss Confederation within the Federal Administration. As a user, you can directly access federal geographical information, data, services and metadata. With the interactive map viewer map.geo.admin.ch, you have access to a wide range of federal geodata. In addition to maps of all scales, these include current and historical aerial photographs, landscape models, elevation models and geological maps. Data on reference systems, boundaries, geographical names and property information is also available. With the "Journey through time" function, you can follow changes in Switzerland's landscape based on maps and aerial photographs. Powered by MapServer, the platform's core geospatial services (WMS/WMTS) provide access to over 800 raster and vector data layers.
  * specs: MapServer 8.x, PostGIS, Python, Openlayers 10, VueJS, Bootstrap
  * contact: Stefan Biegger [@stebie](https://github.com/stebie), Marcel Clausen [@ltclm](https://github.com/ltclm)
