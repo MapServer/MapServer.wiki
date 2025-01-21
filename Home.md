@@ -6,6 +6,8 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 > The old Trac wiki is still [[accessible|http://trac.osgeo.org/mapserver/wiki#MapServerWikiPages]], but is read-only.
 >
 
+**All MapServer community members are welcome to add to the Wiki.** :earth_asia: :earth_africa: :earth_americas:
+
 ## Community
 * [Conferences](/MapServer/MapServer/wiki/MapServer-Conferences)
 * [Users Groups](/MapServer/MapServer/wiki/MUGs)
