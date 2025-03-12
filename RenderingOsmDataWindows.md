@@ -146,7 +146,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
 
          psql.exe -U postgres -d osm -f "C:\Program Files\PostgreSQL\9.1\share\contrib\postgis-2.0\legacy.sql"
 ```
-* also for older PostGIS version 2.x you must also apply a patch (you can read the discussion [here](https://trac.osgeo.org/postgis/ticket/1287).  Download the patch file to your local machine: [legacy-postgis-gist.sql](https://download.osgeo.org/mapserver/docs/legacy-postgis-gist.sql) (you might have to "File/Save Page As" in your browser).  Then execute in the directory that you downloaded the file to:
+* also for older PostGIS version 2.x you must also apply a patch (you can read the discussion [here](https://trac.osgeo.org/postgis/ticket/1287)).  Download the patch file to your local machine: [legacy-postgis-gist.sql](https://download.osgeo.org/mapserver/docs/legacy-postgis-gist.sql) (you might have to "File/Save Page As" in your browser).  Then execute in the directory that you downloaded the file to:
 ```
          psql.exe -U postgres -d osm -f "legacy-postgis-gist.sql"
 ```
