@@ -20,5 +20,7 @@ The following tools allow you to create and manage MapServer .map files (please 
 
 - ScribeUI: http://scribeui.org/
 
+- Visual Studio Code syntax coloring: https://marketplace.visualstudio.com/items?itemName=chicoff.mapfile
+
 
 🔔 *As this is a wiki page, please edit it as you wish*
