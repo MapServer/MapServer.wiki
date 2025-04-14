@@ -62,7 +62,7 @@ swig -version
 
 ### clone and setup MapServer 8.0
 ````
-git clone https://github.com/mapserver/mapserver.git
+git clone https://github.com/MapServer/MapServer.git
 # then point to MapServer directory
 cd mapserver
 # checkout branch you want (example using 8.0)
