@@ -1,12 +1,12 @@
 # Ubuntu
 
-- follow the commands at https://github.com/MapServer/MapServer/blob/main/ci/travis/before_install.sh#L38-L47
+- follow the commands at https://github.com/MapServer/MapServer/blob/main/ci/ubuntu/setup.sh#L45
 - similar to:
 
 ```
 git clone https://github.com/swig/swig.git swig-git-master
 cd swig-git-master
-wget https://github.com/PhilipHazel/pcre2/releases/download/pcre2-10.39/pcre2-10.39.tar.gz
+wget https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.44/pcre2-10.44.tar.gz
 ./Tools/pcre-build.sh
 ./autogen.sh
 ./configure --prefix=/usr
