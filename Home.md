@@ -71,3 +71,4 @@ This wiki allows [[MapServer|https://mapserver.org]] users to create pages that 
 * [Reproject PostGIS layer](/mapserver/mapserver/wiki/Reproject-PostGIS-Layer) (and working mapfile example)
 * [MapServer cutting off symbol close to tile edges](/mapserver/mapserver/wiki/Mapserver-cutting-off-symbol-close-to-tile-edges)
 * [Compiling SWIG from source](/MapServer/MapServer/wiki/Compiling-SWIG-from-source)
+* [Using systemd to launch mapserver for NGINX](/MapServer/MapServer/wiki/Using-systemd-to-launch-mapserver-for-NGINX)
