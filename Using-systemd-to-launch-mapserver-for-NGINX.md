@@ -46,7 +46,7 @@ Note: The file `/usr/local/etc/env` contains the details of your mapserver.conf:
 ```
 MAPSERVER_CONFIG_FILE=/usr/local/etc/mapserver.conf
 ```
-### Step 4: As `root` enable and start sockets
+### Step 4: As `root` enable and start services
 
 ```for i in 1 2 3 4; do systemctl enable --now mapserver@$i.service; done ```
 
