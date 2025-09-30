@@ -9,7 +9,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/65))_
 * update embedded OL to version 10.4 ([#7218](https://github.com/MapServer/MapServer/issues/7218)) :heavy_check_mark:
 
 ### Release Schedule
-* Feature freeze:  Fri. Mar 7, 2025
-* 8.6-beta1: Fri. Mar 14, 2025
-* 8.6-rc1: Fri. Mar 21, 2025
-* 8.6 (final): Mon. Mar 31, 2025
+* Feature freeze:  Fri. Oct 10, 2025
+* 8.6-beta1: Fri. Oct 17, 2025
+* 8.6-rc1: Fri. Oct 24, 2025
+* 8.6 (final): Fri. Oct 31, 2025
