@@ -6,6 +6,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/65))_
 * homepage ([#7350](https://github.com/MapServer/MapServer/issues/7350))
 * Bootstrap 5 templates ([#7338](https://github.com/MapServer/MapServer/issues/7338)) :heavy_check_mark:
 * OGCAPI: add vendorSpecificParameters ([#7295](https://github.com/MapServer/MapServer/issues/7295))
+* update embedded OL to version 10.4 ([#7218](https://github.com/MapServer/MapServer/issues/7218)) :heavy_check_mark:
 
 ### Release Schedule
 * Feature freeze:  Fri. Mar 7, 2025
