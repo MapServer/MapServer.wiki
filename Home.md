@@ -2,10 +2,6 @@
 
 This wiki allows [[MapServer|https://mapserver.org]] users to create pages that could be helpful for other users and developers.  Please feel free to add pages and link them below :+1:  To edit this wiki you will need to create a free [[open source/personal account|https://github.com/pricing]] at github.  For general background on this type of wiki you might want to read the [[gollum wiki README|https://github.com/github/gollum/blob/master/README.md]] page.  The [[basic-writing-and-formatting-syntax|https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax]] page is a helpful guide.
 
->
-> The old Trac wiki is still [[accessible|http://trac.osgeo.org/mapserver/wiki#MapServerWikiPages]], but is read-only.
->
-
 **All MapServer community members are welcome to add to the Wiki.** :earth_asia: :earth_africa: :earth_americas:
 
 ## Community
