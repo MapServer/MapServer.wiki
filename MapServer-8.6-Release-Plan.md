@@ -5,6 +5,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/65))_
 * centerline GEOS issues ([#7058](https://github.com/MapServer/MapServer/issues/7058))
 * homepage ([#7350](https://github.com/MapServer/MapServer/issues/7350))
 * Bootstrap 5 templates ([#7338](https://github.com/MapServer/MapServer/issues/7338)) :heavy_check_mark:
+* OGCAPI: add vendorSpecificParameters ([#7295](https://github.com/MapServer/MapServer/issues/7295))
 
 ### Release Schedule
 * Feature freeze:  Fri. Mar 7, 2025
