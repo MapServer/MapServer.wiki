@@ -3,6 +3,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/65))_
 * CMake: set BUILD_TESTING to OFF by default
 * CMake: install OGCAPI templates ([#7101](https://github.com/MapServer/MapServer/pull/7101))
 * centerline GEOS issues ([#7058](https://github.com/MapServer/MapServer/issues/7058))
+* API homepage ([#7350](https://github.com/MapServer/MapServer/issues/7350))
 
 ### Release Schedule
 * Feature freeze:  Fri. Mar 7, 2025
