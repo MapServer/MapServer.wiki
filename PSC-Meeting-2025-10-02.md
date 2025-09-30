@@ -16,7 +16,6 @@
 * Discuss possible Switch from vagrant to Docker for msautotest output and generation 
 * Discuss [OSGeo Budget for 2025](MapServer-2025-Budget). In 2024 OSGeo granted 2.5k USD for each project. See board mailing list request at https://lists.osgeo.org/pipermail/board/2024-October/013570.html
 * Discuss call for sponsors for MapServer. See new [sponsors wiki page](Sponsorship), [sponsors list](https://mapserver.org/community/contributors.html#sponsors-past-and-present) and [MapServer 2024 Sponsorship Opportunities](MapServer-2024-Sponsorship-Opportunities). Email mapserver-users mailing list to ask for support?
-* Discuss how to handle new GitHub Action cache limit coming on 15 October (see QGIS-PSC [discussion](https://lists.osgeo.org/pipermail/qgis-psc/2025-September/010649.html))
 
 # Log
 * TODO
