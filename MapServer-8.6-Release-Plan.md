@@ -13,3 +13,6 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/65))_
 * 8.6-beta1: Fri. Oct 17, 2025
 * 8.6-rc1: Fri. Oct 24, 2025
 * 8.6 (final): Fri. Oct 31, 2025
+
+### Release Manager
+jmckenna
