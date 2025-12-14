@@ -21,14 +21,14 @@ The OSGeo budget is only provides a contribution towards the full cost of the ab
 
 ## Updated Budget, December 2025
 
-The OSGeo Board approved an amount of $2000 - see https://wiki.osgeo.org/wiki/OSGeo_Budget_2025#OSGeo_Projects.
+The OSGeo Board approved an amount of $2000 - see https://wiki.osgeo.org/wiki/OSGeo_Budget_2025#OSGeo_Projects. Only 2 of the original items budgeted for were completed in 2025. Amounts in brackets show the original amounts reduced by 20% to fit within the budget. 
 
 Below is a summary of the proposed items that were completed. 
 
 | Activity                                                                                                                                                      | Likelihood | Amount |
 |---------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-------:|
-| Contribution to Release manager role support<br>   - MapServer 8.6 | Completed | $1,500 |
-| Contribution to MapServer Workshop - materials preparation and costs towards presenting at FOSS4G Europe 2025 | Completed | $1,000 |
+| Contribution to Release manager role support<br>   - MapServer 8.6 | Completed | $1,500 ($1,200)  |
+| Contribution to MapServer Workshop - materials preparation and costs towards presenting at FOSS4G Europe 2025 | Completed | $1,000 ($800) |
 | **Total** | | **$2,500** |
 
 ### MapServer workshop notes
