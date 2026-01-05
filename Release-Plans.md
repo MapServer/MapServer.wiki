@@ -1,3 +1,4 @@
+* [8.8 Release Plan](/MapServer/MapServer/wiki/MapServer-8.8-Release-Plan)
 * [8.6 Release Plan](/MapServer/MapServer/wiki/MapServer-8.6-Release-Plan)
 * [8.4 Release Plan](/MapServer/MapServer/wiki/MapServer-8.4-Release-Plan)
 * [8.2 Release Plan](/MapServer/MapServer/wiki/MapServer-8.2-Release-Plan)
