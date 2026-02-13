@@ -3,6 +3,7 @@ _(see [milestone](https://github.com/MapServer/MapServer/milestone/66))_
 * CMake: set BUILD_TESTING to OFF by default
 * centerline GEOS issues ([#7058](https://github.com/MapServer/MapServer/issues/7058))
 * re-enable `LABEL MAXLENGTH 0`, that was RFC 40 ([#7160](https://github.com/MapServer/MapServer/issues/7160))
+* add support for OGCAPI Features Part 3 Filtering [([#7433](https://github.com/MapServer/MapServer/issues/7058))](https://github.com/MapServer/MapServer/pull/7433)
 
 ### Release Schedule
 * 
