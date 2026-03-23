@@ -40,7 +40,7 @@ This wiki page will be used to create a Cookbook Recipe for sharing freely avail
       * **python** (in the "Python" category)
     * click "Next"
     * click "Finish"
-* [Git](https://git-scm.com/downloads)
+* [Git](https://git-scm.com/install/windows)
   * install Windows binaries
   * select "Run Git from the Windows Command Prompt" (leave the rest as default)
   * after install, open a new command window and type: git
