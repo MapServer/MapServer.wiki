@@ -9,7 +9,7 @@
 
 ### Screencapture of Network Logger in action
 
-![QGIS Network Logger (thanks RichardD !)](https://gatewaygeomatics.com/dl/qgis-network-logger2.png)
+![QGIS Network Logger (thanks RichardD !)](https://gatewaygeomatics.com/dl/qgis/qgis-network-logger3.png)
 
  - **Or, here is an alternative method to capture requests:**
 
