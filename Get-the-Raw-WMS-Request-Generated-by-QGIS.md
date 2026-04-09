@@ -1,12 +1,15 @@
- - **since QGIS Pi / 3.14 you just press F12 for the "QGIS Network Logger" (no plugins needed!)**
+### How to open the Network Logger in QGIS 
 
- - **From QGIS 3.6 upto 3.14 you would use the "QGIS Network Logger" plugin:** https://plugins.qgis.org/plugins/qgisnetworklogger/
+ - since QGIS Pi / 3.14 you just **press F12** for the "QGIS Network Logger" (no plugins needed!)
 
+ - from QGIS 3.6 upto 3.14 you would use the "QGIS Network Logger" plugin: https://plugins.qgis.org/plugins/qgisnetworklogger/
     - once you install the plugin, you can open it through the menu: Plugins / QGIS Network Logger 
 
-    ![QGIS Network Logger (thanks RichardD !)](https://gatewaygeomatics.com/dl/qgis-network-logger2.png)
+### Screencapture of Network Logger in action
 
- - **Or, here is an alternative method:**
+![QGIS Network Logger (thanks RichardD !)](https://gatewaygeomatics.com/dl/qgis-network-logger2.png)
+
+ - **Or, here is an alternative method to capture requests:**
 
    - download and install the software "Fiddler" (Google will help you find its current 
 download location)
