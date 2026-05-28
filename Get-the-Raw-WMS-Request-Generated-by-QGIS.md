@@ -1,6 +1,6 @@
 ### How to open the Network Logger in QGIS 
 
- - since QGIS Pi / 3.14 you just **press F12** to open the "Debugging/Development Tools" panel (no plugins needed!)
+ - since QGIS Pi / 3.14 you just **press F12** on your keyboard to open the "Debugging/Development Tools" panel (no plugins needed!)
    - click on the "Network Logger" icon on the left-side of that panel
    - make sure to click on the "Record Log" button in the top of that panel
 
