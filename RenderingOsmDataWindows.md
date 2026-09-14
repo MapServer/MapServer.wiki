@@ -591,7 +591,7 @@ Since MapServer 6.0, you can now display your mapfile in an OpenLayers template,
 ## <a name="osm-add"></a>Step 11. Adding More OSM Data
 
 This document showed how to download and process one single file (for the state of Rhode Island); but what if you want to add another state?
-* Good news: you can append your new OSM data files.  Once you have downloaded a new file (such as Connecticut downloaded from [Geofabrik](http://download.geofabrik.de/north-america/us/connecticut.html)), restart the process with the osm2pgsql command, but add the "-a" switch:
+* Good news: you can append your new OSM data files.  Once you have downloaded a new file (such as Connecticut downloaded from [Geofabrik](https://download.geofabrik.de/north-america/us/connecticut.html)), restart the process with the osm2pgsql command, but add the "-a" switch:
 ```
          osm2pgsql -U postgres -W -m -d osm -p osm -E 3857 -a -S "C:\Program Files\osm2pgsql\default.style" connecticut.osm.bz2
 ```
