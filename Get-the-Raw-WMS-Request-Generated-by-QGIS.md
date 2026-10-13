@@ -8,7 +8,7 @@
    - once you install the plugin, you can open it through the menu: Plugins / QGIS Network Logger
 
 This is a handy trick especially when debugging MapServer services. 
-(beware that QGIS caches the service though, see previous [warnings by me](https://lists.osgeo.org/pipermail/qgis-developer/2016-August/044000.html) for that - you can clear your Network cache in QGIS by going to _Settings/Options/Network_ & click the garbage can button).
+(beware that QGIS caches the service though, see previous [warnings by me](https://lists.osgeo.org/pipermail/qgis-developer/2016-August/044000.html) for that - you can clear your Network cache in QGIS by going to _Settings/Options/Network_ & click the trash button).
 
 ### Screencapture of Network Logger in action
 
