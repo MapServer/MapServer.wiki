@@ -29,4 +29,4 @@ and then select 'Raw'
    - then you can copy the raw url into a new browser window, load it, and examine the error and the url parameters
 
 This is a handy trick especially when debugging MapServer services. 
-(beware that QGIS caches the service though, see previous [warnings by me](https://lists.osgeo.org/pipermail/qgis-developer/2016-August/044000.html) for that).
+(beware that QGIS caches the service though, see previous [warnings by me](https://lists.osgeo.org/pipermail/qgis-developer/2016-August/044000.html) for that - you can clear your Network cache in QGIS by going to _Settings/Options/Network_ & click the garbage can button).
